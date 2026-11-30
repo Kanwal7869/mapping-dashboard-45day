@@ -1,224 +1,340 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>45-Day Topical Mapping Dashboard</title>
   <style>
-    :root {
-      --bg: #f4f6f9;
-      --surface: #ffffff;
-      --border: #e2e8f0;
-      --text: #1e293b;
-      --muted: #64748b;
-      --accent: #2563eb;
-      --done: #16a34a;
-      --remain: #d97706;
-      --danger: #dc2626;
-      --chip-bg: #f1f5f9;
-      --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
-    }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: var(--font);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 14px;
-      line-height: 1.5;
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      background: #f5f3ef;
+      color: #222;
+      display: flex;
+      min-height: 100vh;
     }
-  header {
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    padding: 20px 24px;
-    box-shadow: var(--shadow);
-  }
-  header h1 { margin: 0 0 6px; font-size: 1.35rem; font-weight: 650; }
-  .meta-row { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; color: var(--muted); font-size: 13px; }
-  .day-pill {
-    background: #eff6ff;
-    color: var(--accent);
-    font-weight: 600;
-    padding: 4px 10px;
-    border-radius: 999px;
+    aside {
+      width: 248px;
+      background: #4a1c24;
+      color: #f6efe9;
+      padding: 24px 16px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    aside h1 {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 0 0 16px;
+      letter-spacing: 0.3px;
+      line-height: 1.35;
+    }
+  aside .day-strip {
     font-size: 12px;
+    background: rgba(255,255,255,.1);
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    line-height: 1.45;
   }
-  .site-progress { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 14px; }
-  .site-progress-item { flex: 1 1 280px; min-width: 0; }
-  .site-progress-item .label { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; font-weight: 600; }
-  .bar-track { height: 10px; background: #e2e8f0; border-radius: 5px; overflow: hidden; display: flex; }
-  .bar-done { background: var(--done); }
-  .bar-rem { background: #fbbf24; }
-  main { max-width: 1320px; margin: 0 auto; padding: 20px 20px 40px; }
-  section { margin-bottom: 24px; }
-  section > h2 {
-    font-size: 12px;
+  aside .day-strip strong { display: block; font-size: 14px; margin-bottom: 2px; }
+  aside button.nav {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: #f6efe9;
+    border: 0;
+    padding: 11px 14px;
+    margin-bottom: 4px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  aside button.nav.active,
+  aside button.nav:hover { background: rgba(255,255,255,.14); }
+  aside .site-mini { margin-top: auto; padding-top: 16px; font-size: 11px; color: rgba(246,239,233,.75); }
+  aside .site-mini .bar-track {
+    height: 5px;
+    background: rgba(255,255,255,.15);
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    margin-top: 4px;
+  }
+  aside .site-mini .bar-done { background: #c9e4a5; }
+  aside .site-mini .bar-rem { background: #e8c9a0; }
+  aside .site-mini + .site-mini { margin-top: 10px; }
+  main {
+    flex: 1;
+    padding: 28px 32px 48px;
+    min-width: 0;
+    max-width: 1200px;
+  }
+  main h2 { font-size: 20px; margin: 0 0 6px; font-weight: 600; }
+  p.note { color: #666; margin: 0 0 22px; font-size: 14px; line-height: 1.45; }
+  section.group { margin-bottom: 28px; }
+  section.group h3 {
+    font-size: 13px;
     text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: var(--muted);
+    letter-spacing: 0.8px;
+    color: #6b4b52;
     margin: 0 0 12px;
-    font-weight: 650;
+    font-weight: 600;
   }
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+  .panel { display: none; }
+  .panel.show { display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
   .card {
-    background: var(--surface);
-    border: 1px solid var(--border);
+    background: #fff;
+    border: 1px solid #e3ddd6;
     border-radius: 10px;
-    padding: 14px 16px;
-    box-shadow: var(--shadow);
-  }
-  .focus-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
-  .focus-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 12px 14px;
-    box-shadow: var(--shadow);
+    padding: 16px;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
+  }
+  .card .title { font-weight: 600; font-size: 14px; line-height: 1.35; }
+  .card .kind { font-size: 12px; color: #7a6a6f; }
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  .stat-card {
+    background: #fff;
+    border: 1px solid #e3ddd6;
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .stat-card .num { font-size: 26px; font-weight: 700; color: #4a1c24; line-height: 1.1; }
+  .stat-card .lbl { font-size: 12px; color: #666; margin-top: 4px; }
+  .progress-block {
+    background: #fff;
+    border: 1px solid #e3ddd6;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+  }
+  .progress-block .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .progress-block .sub { font-size: 12px; color: #666; font-weight: 500; }
+  .bar-track {
+    height: 10px;
+    background: #ebe5df;
+    border-radius: 5px;
+    overflow: hidden;
+    display: flex;
+  }
+  .bar-done { background: #5a8f3e; }
+  .bar-rem { background: #c9a227; }
+  .focus-card {
+    background: #fff;
+    border: 1px solid #e3ddd6;
+    border-radius: 10px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
   }
   .focus-card .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-  .badge { font-size: 10px; font-weight: 650; padding: 2px 7px; border-radius: 4px; background: var(--chip-bg); color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
-  .badge.limo { background: #fef3c7; color: #92400e; }
-  .badge.yacht { background: #dbeafe; color: #1e40af; }
-  .focus-card h3 { margin: 0; font-size: 13px; font-weight: 600; line-height: 1.35; }
-  .focus-meta { font-size: 11px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; }
-  .blocker { font-size: 11px; color: var(--danger); margin-top: 4px; }
-  .kanban { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
-  @media (max-width: 1100px) { .kanban { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 560px) { .kanban { grid-template-columns: 1fr; } }
-  .kanban-col {
-    background: var(--surface);
-    border: 1px solid var(--border);
+  .focus-card h4 { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.35; }
+  .badge {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: #f3eeea;
+    color: #6b4b52;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .badge.limo { background: #f5ebe0; color: #6d4a1a; }
+  .badge.yacht { background: #e8edf5; color: #2c4a6b; }
+  .focus-meta { font-size: 11px; color: #7a6a6f; }
+  .blocker { font-size: 12px; color: #8a2a2a; margin-top: 2px; line-height: 1.4; }
+  .phase-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  @media (max-width: 1000px) { .phase-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .phase-grid { grid-template-columns: 1fr; } }
+  .phase-col {
+    background: #fff;
+    border: 1px solid #e3ddd6;
     border-radius: 10px;
-    padding: 10px 12px;
+    padding: 14px;
     min-width: 0;
   }
-  .kanban-col h3 { margin: 0 0 8px; font-size: 12px; font-weight: 650; }
-  .kanban-count { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
-  .mini-site { font-size: 11px; margin-bottom: 6px; }
+  .phase-col h4 { margin: 0 0 4px; font-size: 13px; font-weight: 600; color: #4a1c24; }
+  .phase-col .count { font-size: 22px; font-weight: 700; margin-bottom: 10px; }
+  .mini-site { font-size: 11px; margin-bottom: 8px; }
   .mini-site .name { font-weight: 600; margin-bottom: 3px; }
-  .waiting-list { display: flex; flex-direction: column; gap: 12px; max-height: 420px; overflow: auto; }
-  .waiting-item { border-left: 3px solid var(--danger); padding-left: 10px; }
-  .waiting-item p { margin: 0 0 6px; font-size: 13px; }
-  .waiting-item .ctx { font-size: 11px; color: var(--muted); }
-  .linked-jobs { font-size: 11px; margin: 6px 0 0; padding: 0; list-style: none; }
-  .linked-jobs li { padding: 2px 0; }
-  .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 10px; }
-  .toolbar label { display: flex; flex-direction: column; gap: 4px; font-size: 11px; color: var(--muted); font-weight: 600; }
-  input[type="search"], select {
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 7px 10px;
-    font-size: 13px;
-    background: var(--surface);
-    color: var(--text);
-    min-width: 140px;
+  .waiting-list { display: flex; flex-direction: column; gap: 14px; max-height: 65vh; overflow: auto; }
+  .waiting-item {
+    background: #fff;
+    border: 1px solid #e3ddd6;
+    border-left: 3px solid #8a2a2a;
+    border-radius: 0 10px 10px 0;
+    padding: 12px 14px;
   }
-  input[type="search"] { min-width: 220px; }
-  .chip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .waiting-item p { margin: 6px 0; font-size: 14px; line-height: 1.4; }
+  .waiting-item .ctx { font-size: 12px; color: #7a6a6f; }
+  .linked-jobs { font-size: 11px; margin: 8px 0 0; padding: 0; list-style: none; }
+  .linked-jobs li { padding: 3px 0; border-top: 1px solid #f0ebe6; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 12px; }
+  .toolbar label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #6b4b52; font-weight: 600; }
+  input[type="search"], select {
+    border: 1px solid #e3ddd6;
+    border-radius: 8px;
+    padding: 9px 11px;
+    font-size: 14px;
+    background: #fff;
+    color: #222;
+    min-width: 200px;
+    font: inherit;
+  }
+  .chip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; align-items: center; }
+  .chip-bar .chip-label { font-size: 11px; color: #7a6a6f; margin-right: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
   .chip {
-    font-size: 11px;
-    padding: 4px 10px;
+    font-size: 12px;
+    padding: 5px 11px;
     border-radius: 999px;
-    border: 1px solid var(--border);
-    background: var(--chip-bg);
+    border: 1px solid #e3ddd6;
+    background: #fff;
     cursor: pointer;
     user-select: none;
-    color: var(--text);
+    color: #444;
   }
-  .chip.active { background: #dbeafe; border-color: #93c5fd; color: #1d4ed8; font-weight: 600; }
-  .chip.dim { opacity: 0.45; }
-  .result-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; font-size: 12px; color: var(--muted); }
+  .chip.active {
+    background: #4a1c24;
+    border-color: #4a1c24;
+    color: #fff;
+    font-weight: 500;
+  }
+  .result-pills { font-size: 13px; color: #666; margin-bottom: 10px; }
   .table-wrap {
-    border: 1px solid var(--border);
+    border: 1px solid #e3ddd6;
     border-radius: 10px;
     overflow: auto;
-    max-height: min(70vh, 640px);
-    background: var(--surface);
-    box-shadow: var(--shadow);
+    max-height: min(68vh, 620px);
+    background: #fff;
   }
   table { width: 100%; border-collapse: collapse; font-size: 12px; }
   th {
     position: sticky;
     top: 0;
-    background: #f8fafc;
+    background: #faf8f5;
     text-align: left;
-    padding: 9px 10px;
-    border-bottom: 1px solid var(--border);
-    font-weight: 650;
+    padding: 10px 11px;
+    border-bottom: 1px solid #e3ddd6;
+    font-weight: 600;
     white-space: nowrap;
     z-index: 2;
     cursor: pointer;
     user-select: none;
+    color: #4a1c24;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
   }
-  th:hover { background: #f1f5f9; }
-  th .sort { opacity: 0.4; font-size: 10px; margin-left: 4px; }
-  th.sorted .sort { opacity: 1; color: var(--accent); }
-  td { padding: 8px 10px; border-bottom: 1px solid #f1f5f9; vertical-align: top; max-width: 200px; }
-  tr:hover td { background: #f8fafc; }
+  th:hover { background: #f3eeea; }
+  th .sort { opacity: 0.35; font-size: 10px; margin-left: 3px; }
+  th.sorted .sort { opacity: 1; }
+  td { padding: 9px 11px; border-bottom: 1px solid #f0ebe6; vertical-align: top; max-width: 200px; }
+  tr:hover td { background: #faf8f5; }
   .status-pill {
     display: inline-block;
     font-size: 10px;
-    font-weight: 650;
-    padding: 2px 8px;
+    font-weight: 600;
+    padding: 3px 8px;
     border-radius: 999px;
     white-space: nowrap;
   }
-  .status-pill.Live { background: #dcfce7; color: #166534; }
-  .status-pill.Draft { background: #d1fae5; color: #047857; }
-  .status-pill.Staging { background: #dbeafe; color: #1d4ed8; }
-  .status-pill.Blocked { background: #fee2e2; color: #b91c1c; }
-  .status-pill.Remaining { background: #fef3c7; color: #b45309; }
-  .status-pill.On-hold, .status-pill.On\ hold { background: #f3e8ff; color: #7e22ce; }
-  .status-pill.Awaiting-approval { background: #ffe4e6; color: #be123c; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .notes-cell details { font-size: 11px; color: var(--muted); }
-  .notes-cell summary { cursor: pointer; color: var(--accent); }
-  footer { margin-top: 16px; font-size: 11px; color: var(--muted); }
+  .status-pill.Live { background: #e2f0d8; color: #2d5016; }
+  .status-pill.Draft { background: #dceee4; color: #1a5c38; }
+  .status-pill.Staging { background: #e3eaf5; color: #2c4a6b; }
+  .status-pill.Blocked { background: #f5e0e0; color: #8a2a2a; }
+  .status-pill.Remaining { background: #f5efe0; color: #7a5a10; }
+  .status-pill.On-hold, .status-pill.On\ hold { background: #ebe5f0; color: #5c3d6b; }
+  .status-pill.Awaiting-approval { background: #f5e5e8; color: #8a2a3a; }
+  a { color: #4a1c24; text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: #6b2a35; }
+  .notes-cell details { font-size: 11px; color: #666; }
+  .notes-cell summary { cursor: pointer; }
+  .foot-rule { margin-top: 12px; font-size: 12px; color: #888; font-style: italic; }
+  .empty { color: #888; font-style: italic; font-size: 14px; }
+  @media (max-width: 720px) {
+    body { flex-direction: column; }
+    aside { width: auto; }
+    main { padding: 20px 16px 40px; }
+  }
   </style>
 </head>
 <body>
-  <header>
-    <h1 id="hdr-title">45-day topical mapping</h1>
-    <div class="meta-row">
-      <span class="day-pill" id="day-pill">Day — of 45</span>
-      <span id="date-range">30 Nov 2026 → 13 Jan 2027</span>
-      <span id="meta-generated"></span>
+  <aside>
+    <h1>45-Day mapping</h1>
+    <div class="day-strip" id="aside-day">
+      <strong>Day — of 45</strong>
+      <span id="aside-dates">30 Nov 2026 → 13 Jan 2027</span>
     </div>
-    <div class="site-progress" id="site-progress"></div>
-  </header>
+    <button type="button" class="nav active" data-panel="overview">Overview</button>
+    <button type="button" class="nav" data-panel="week">This week</button>
+    <button type="button" class="nav" data-panel="phases">Phases</button>
+    <button type="button" class="nav" data-panel="blocked">Blocked on Syed</button>
+    <button type="button" class="nav" data-panel="tasks">All tasks</button>
+    <div id="aside-progress"></div>
+  </aside>
 
   <main>
-    <section aria-label="This week focus">
-      <h2>This week · Week 1</h2>
-      <div class="focus-cards" id="week1-cards"></div>
-    </section>
+    <div class="panel show" id="overview">
+      <h2 id="hdr-title">Kanwal 45-Day Topical Mapping</h2>
+      <p class="note" id="meta-generated"></p>
+      <section class="group">
+        <h3>Progress</h3>
+        <div id="site-progress"></div>
+      </section>
+      <section class="group">
+        <h3>At a glance</h3>
+        <div class="stat-row" id="quick-stats"></div>
+      </section>
+    </div>
 
-    <section aria-label="Phase timeline">
-      <h2>Phase timeline</h2>
-      <div class="kanban" id="kanban"></div>
-    </section>
+    <div class="panel" id="week">
+      <h2 id="week-heading">This week</h2>
+      <p class="note">Focus items for the current plan week, sorted by priority.</p>
+      <section class="group">
+        <h3>Week 1 items</h3>
+        <div class="grid" id="week1-cards"></div>
+      </section>
+    </div>
 
-    <section aria-label="Blocked and waiting" class="grid-2">
-      <div>
-        <h2>Blocked / waiting on Syed</h2>
-        <div class="card">
-          <div class="waiting-list" id="waiting-panel"></div>
-        </div>
-      </div>
-      <div>
-        <h2>Quick stats</h2>
-        <div class="card" id="quick-stats"></div>
-      </div>
-    </section>
+    <div class="panel" id="phases">
+      <h2>Phases</h2>
+      <p class="note">Week 1, Week 2, Weeks 3–4, Weeks 5–6, and Later — progress per site.</p>
+      <section class="group">
+        <div class="phase-grid" id="kanban"></div>
+      </section>
+    </div>
 
-    <section aria-label="Full table">
-      <h2>All rows</h2>
+    <div class="panel" id="blocked">
+      <h2>Blocked / waiting on Syed</h2>
+      <p class="note">Open questions from the sheets that may block mapping work.</p>
+      <section class="group">
+        <div class="waiting-list" id="waiting-panel"></div>
+      </section>
+    </div>
+
+    <div class="panel" id="tasks">
+      <h2>All tasks</h2>
+      <p class="note">Every row from the topical maps and developer jobs. Live or Draft counts as done or in progress.</p>
       <div class="toolbar">
         <label>Search
           <input type="search" id="f-search" placeholder="Title, job ID, URL, notes…" />
@@ -253,8 +369,8 @@
           <tbody id="tbody"></tbody>
         </table>
       </div>
-      <footer id="foot-rule"></footer>
-    </section>
+      <p class="foot-rule" id="foot-rule"></p>
+    </div>
   </main>
 
   <script>
@@ -265,6 +381,15 @@
     let sortAsc = true;
     const filters = { site: new Set(), phase: new Set(), workType: new Set(), priority: new Set(), status: new Set() };
 
+    document.querySelectorAll("aside button.nav").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("aside button.nav").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".panel").forEach((p) => p.classList.remove("show"));
+        btn.classList.add("active");
+        document.getElementById(btn.dataset.panel).classList.add("show");
+      });
+    });
+
     function isDone(status) { return DONE.has(status); }
     function esc(s) {
       if (!s) return "";
@@ -273,7 +398,8 @@
       return d.innerHTML;
     }
     function trunc(s, n) { return s && s.length > n ? s.slice(0, n) + "…" : (s || ""); }
-    function shortSite(s) { return s.includes("Limousines") ? "Limo" : "Yacht"; }
+    function shortSite(s) { return s.includes("Limousines") ? "Limousines" : "Yachts"; }
+    function shortSiteKey(s) { return s.includes("Limousines") ? "Limo" : "Yacht"; }
     function siteOrigin(site) {
       if (site.includes("Limousines")) return "https://limousines.ae";
       if (site.includes("Yacht")) return "https://malayachts.ae";
@@ -291,16 +417,27 @@
       return url ? esc(url) : "";
     }
     function uniq(vals) { return [...new Set(vals.filter((v) => v !== undefined && v !== null))].sort(); }
-
     function priKey(p) { return PR[p] ?? 99; }
+
+    function currentPlanWeek(day) {
+      if (day <= 7) return "Week 1";
+      if (day <= 14) return "Week 2";
+      if (day <= 28) return "Weeks 3-4";
+      if (day <= 42) return "Weeks 5-6";
+      return "Later";
+    }
 
     function renderHeader(data) {
       const s = data.summary;
       document.getElementById("hdr-title").textContent = data.meta.title;
-      document.getElementById("day-pill").textContent = `Day ${s.dayOf45} of 45`;
+      document.getElementById("aside-day").innerHTML =
+        `<strong>Day ${s.dayOf45} of 45</strong><span>${s.planStart} → ${s.planEnd}</span>`;
       document.getElementById("meta-generated").textContent =
-        `Updated ${s.generatedAt} · ${data.rows.length} rows · Plan ends ${s.planEnd}`;
+        `Updated ${s.generatedAt} · ${data.rows.length} rows from sheets · Plan ends ${s.planEnd}.`;
       document.getElementById("foot-rule").textContent = data.meta.statusRule;
+
+      const planWeek = currentPlanWeek(s.dayOf45);
+      document.getElementById("week-heading").textContent = `This week · ${planWeek}`;
 
       const host = document.getElementById("site-progress");
       host.innerHTML = "";
@@ -308,18 +445,39 @@
         const t = s.bySiteTotal[site] || { done: 0, remaining: 0, total: 0 };
         const total = t.total || 1;
         const el = document.createElement("div");
-        el.className = "site-progress-item";
+        el.className = "progress-block";
         el.innerHTML = `
-          <div class="label">
-            <span>${esc(site.replace(/ \(.*\)/, ""))}</span>
-            <span>${t.done} done · ${t.remaining} left (${t.total})</span>
+          <div class="head">
+            <span>${esc(shortSite(site))}</span>
+            <span class="sub">${t.done} done · ${t.remaining} left</span>
           </div>
-          <div class="bar-track" title="Live/Draft ${t.done} · other ${t.remaining}">
+          <div class="bar-track" title="Live/Draft ${t.done} · other ${t.remaining} (${t.total} rows)">
             <div class="bar-done" style="width:${(100 * t.done) / total}%"></div>
             <div class="bar-rem" style="width:${(100 * t.remaining) / total}%"></div>
           </div>`;
         host.appendChild(el);
       });
+
+      const asideP = document.getElementById("aside-progress");
+      asideP.innerHTML = "";
+      data.meta.sites.forEach((site) => {
+        const t = s.bySiteTotal[site] || { done: 0, remaining: 0, total: 0 };
+        const total = t.total || 1;
+        const div = document.createElement("div");
+        div.className = "site-mini";
+        div.innerHTML = `
+          <div>${esc(shortSiteKey(site))} · ${t.done}/${t.total}</div>
+          <div class="bar-track"><div class="bar-done" style="width:${(100 * t.done) / total}%"></div><div class="bar-rem" style="width:${(100 * t.remaining) / total}%"></div></div>`;
+        asideP.appendChild(div);
+      });
+
+      document.getElementById("quick-stats").innerHTML = `
+        <div class="stat-card"><div class="num">${s.openQuestionsCount}</div><div class="lbl">Open Syed questions</div></div>
+        <div class="stat-card"><div class="num">${s.blockedCount}</div><div class="lbl">Blocked items</div></div>
+        <div class="stat-card"><div class="num">${s.awaitingCount || 0}</div><div class="lbl">Awaiting approval</div></div>
+        <div class="stat-card"><div class="num">${s.overdueCount}</div><div class="lbl">Overdue (dev jobs)</div></div>
+        <div class="stat-card"><div class="num">${data.rows.filter((r) => isDone(r.status)).length}</div><div class="lbl">Live/Draft (all sites)</div></div>
+        <div class="stat-card"><div class="num">${data.rows.length}</div><div class="lbl">Total rows</div></div>`;
     }
 
     function blockerText(r) {
@@ -329,13 +487,17 @@
       return "";
     }
 
-    function renderWeek1(data) {
+    function renderWeekFocus(data) {
+      const s = data.summary;
+      const focusPhase = currentPlanWeek(s.dayOf45);
       const cards = data.rows
-        .filter((r) => r.phase === "Week 1")
+        .filter((r) => r.phase === focusPhase)
         .sort((a, b) => priKey(a.priority) - priKey(b.priority) || a.title.localeCompare(b.title));
       const host = document.getElementById("week1-cards");
+      const sectionLabel = document.querySelector("#week section.group h3");
+      if (sectionLabel) sectionLabel.textContent = `${focusPhase} items (${cards.length})`;
       if (!cards.length) {
-        host.innerHTML = `<p style="color:var(--muted);margin:0">No Week 1 items in data.</p>`;
+        host.innerHTML = `<p class="empty">No items in ${esc(focusPhase)}.</p>`;
         return;
       }
       host.innerHTML = cards.map((r) => {
@@ -345,16 +507,12 @@
         return `
           <article class="focus-card">
             <div class="top">
-              <span class="badge ${siteCls}">${esc(shortSite(r.site))}</span>
+              <span class="badge ${siteCls}">${esc(shortSiteKey(r.site))}</span>
               <span class="status-pill ${esc(pill)}">${esc(r.status || "Remaining")}</span>
             </div>
-            <h3 title="${esc(r.title)}">${esc(trunc(r.title, 72))}</h3>
-            <div class="focus-meta">
-              <span>${esc(r.workType)}</span>
-              ${r.priority ? `<span>· ${esc(r.priority)}</span>` : ""}
-              ${r.rowJobId ? `<span>· ${esc(r.rowJobId)}</span>` : ""}
-            </div>
-            ${blk ? `<div class="blocker">⛔ ${esc(trunc(blk, 90))}</div>` : ""}
+            <h4 title="${esc(r.title)}">${esc(trunc(r.title, 80))}</h4>
+            <div class="focus-meta">${esc(r.workType)}${r.priority ? ` · ${esc(r.priority)}` : ""}${r.rowJobId ? ` · ${esc(r.rowJobId)}` : ""}</div>
+            ${blk ? `<div class="blocker">${esc(trunc(blk, 100))}</div>` : ""}
           </article>`;
       }).join("");
     }
@@ -369,18 +527,18 @@
           total += p.total;
           const all = p.total || 1;
           return `<div class="mini-site">
-            <div class="name">${esc(shortSite(site))} · ${p.total}</div>
+            <div class="name">${esc(shortSiteKey(site))} · ${p.total}</div>
             <div class="bar-track" style="height:6px">
               <div class="bar-done" style="width:${(100 * p.done) / all}%"></div>
               <div class="bar-rem" style="width:${(100 * p.remaining) / all}%"></div>
             </div>
-            <div style="font-size:10px;color:var(--muted)">${p.done} done · ${p.remaining} left</div>
+            <div style="font-size:10px;color:#7a6a6f">${p.done} done · ${p.remaining} left</div>
           </div>`;
         }).join("");
-        return `<div class="kanban-col">
-          <h3>${esc(ph)}</h3>
-          <div class="kanban-count">${total}</div>
-          ${siteBits}
+        return `<div class="phase-col">
+          <h4>${esc(ph)}</h4>
+          <div class="count">${total}</div>
+          ${siteBits || '<p class="empty" style="margin:0;font-size:12px">—</p>'}
         </div>`;
       }).join("");
     }
@@ -389,36 +547,30 @@
       const list = data.summary.waitingOnSyed || [];
       const host = document.getElementById("waiting-panel");
       if (!list.length) {
-        host.innerHTML = `<p style="margin:0;color:var(--muted)">No open questions for Syed.</p>`;
+        host.innerHTML = `<p class="empty">No open questions for Syed.</p>`;
         return;
       }
       host.innerHTML = list.map((q) => {
         const linked = (q.linkedItems || []).map(
-          (j) => `<li><strong>${esc(j.rowJobId)}</strong> — ${esc(trunc(j.title, 55))} <span class="status-pill ${esc((j.status||"").replace(/\s/g,"-"))}">${esc(j.status)}</span></li>`
+          (j) => `<li><strong>${esc(j.rowJobId)}</strong> — ${esc(trunc(j.title, 55))} <span class="status-pill ${esc((j.status || "").replace(/\s/g, "-"))}">${esc(j.status)}</span></li>`
         ).join("");
         return `<article class="waiting-item">
-          <div class="ctx">${esc(shortSite(q.site))} · ${esc(q.date || "")} · ${esc(trunc(q.context, 60))}</div>
+          <div class="ctx">${esc(shortSite(q.site))} · ${esc(q.date || "")} · ${esc(trunc(q.context, 70))}</div>
           <p>${esc(q.question)}</p>
           ${q.blocksJobs ? `<div class="ctx">Blocks: ${esc(q.blocksJobs)}</div>` : ""}
           ${linked ? `<ul class="linked-jobs">${linked}</ul>` : ""}
         </article>`;
       }).join("");
-
-      const s = data.summary;
-      document.getElementById("quick-stats").innerHTML = `
-        <p style="margin:0 0 8px;font-size:28px;font-weight:700">${s.openQuestionsCount} <span style="font-size:13px;font-weight:500;color:var(--muted)">open Syed questions</span></p>
-        <p style="margin:0 0 4px;color:var(--muted)">${s.blockedCount} blocked dev jobs · ${s.awaitingCount || 0} awaiting approval</p>
-        <p style="margin:0;color:var(--muted)">${s.overdueCount} overdue due dates (dev jobs)</p>`;
     }
 
     function makeChips(containerId, key, values, label) {
       const el = document.getElementById(containerId);
-      el.innerHTML = `<span style="font-size:11px;color:var(--muted);align-self:center;margin-right:4px">${label}</span>`;
+      el.innerHTML = `<span class="chip-label">${label}</span>`;
       values.forEach((v) => {
         const chip = document.createElement("button");
         chip.type = "button";
         chip.className = "chip";
-        chip.textContent = v || "(blank)";
+        chip.textContent = key === "site" ? shortSite(v) : (v || "(blank)");
         chip.dataset.value = v;
         chip.addEventListener("click", () => {
           if (filters[key].has(v)) filters[key].delete(v);
@@ -467,9 +619,9 @@
       rows = sortRows(rows);
 
       document.getElementById("result-count").innerHTML =
-        `<span>${rows.length} rows shown</span>` +
-        `<span> · <strong style="color:var(--done)">${rows.filter((r) => isDone(r.status)).length}</strong> Live/Draft</span>` +
-        `<span> · <strong style="color:var(--remain)">${rows.filter((r) => !isDone(r.status)).length}</strong> remaining</span>`;
+        `<strong>${rows.length}</strong> rows shown · ` +
+        `<span style="color:#2d5016">${rows.filter((r) => isDone(r.status)).length} Live/Draft</span> · ` +
+        `<span style="color:#7a5a10">${rows.filter((r) => !isDone(r.status)).length} remaining</span>`;
 
       const tbody = document.getElementById("tbody");
       tbody.innerHTML = rows.map((r) => {
@@ -479,7 +631,7 @@
           ? `<details class="notes-cell"><summary>${esc(trunc(notes, 40))}</summary><div>${esc(notes)}</div></details>`
           : "";
         return `<tr>
-          <td>${esc(shortSite(r.site))}</td>
+          <td>${esc(shortSiteKey(r.site))}</td>
           <td>${esc(r.tab.replace(" Topical Map", ""))}</td>
           <td>${esc(r.rowJobId)}</td>
           <td title="${esc(r.title)}">${esc(trunc(r.title, 44))}</td>
@@ -523,7 +675,7 @@
       .then((data) => {
         DATA = data;
         renderHeader(data);
-        renderWeek1(data);
+        renderWeekFocus(data);
         renderKanban(data);
         renderWaiting(data);
         initTable(data);
