@@ -16,370 +16,247 @@
       min-height: 100vh;
     }
     aside {
-      width: 248px;
+      width: 240px;
       background: #4a1c24;
       color: #f6efe9;
       padding: 24px 16px;
       flex-shrink: 0;
       display: flex;
       flex-direction: column;
-      gap: 8px;
     }
     aside h1 {
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 600;
-      margin: 0 0 16px;
+      margin: 0 0 20px;
       letter-spacing: 0.3px;
       line-height: 1.35;
     }
-  aside .day-strip {
-    font-size: 12px;
-    background: rgba(255,255,255,.1);
-    border-radius: 8px;
-    padding: 10px 12px;
-    margin-bottom: 8px;
-    line-height: 1.45;
-  }
-  aside .day-strip strong { display: block; font-size: 14px; margin-bottom: 2px; }
-  aside button.nav {
-    display: block;
-    width: 100%;
-    text-align: left;
-    background: transparent;
-    color: #f6efe9;
-    border: 0;
-    padding: 11px 14px;
-    margin-bottom: 4px;
-    border-radius: 8px;
-    font-size: 14px;
-    cursor: pointer;
-  }
-  aside button.nav.active,
-  aside button.nav:hover { background: rgba(255,255,255,.14); }
-  aside .site-mini { margin-top: auto; padding-top: 16px; font-size: 11px; color: rgba(246,239,233,.75); }
-  aside .site-mini .bar-track {
-    height: 5px;
-    background: rgba(255,255,255,.15);
-    border-radius: 4px;
-    overflow: hidden;
-    display: flex;
-    margin-top: 4px;
-  }
-  aside .site-mini .bar-done { background: #c9e4a5; }
-  aside .site-mini .bar-rem { background: #e8c9a0; }
-  aside .site-mini + .site-mini { margin-top: 10px; }
-  main {
-    flex: 1;
-    padding: 28px 32px 48px;
-    min-width: 0;
-    max-width: 1200px;
-  }
-  main h2 { font-size: 20px; margin: 0 0 6px; font-weight: 600; }
-  p.note { color: #666; margin: 0 0 22px; font-size: 14px; line-height: 1.45; }
-  section.group { margin-bottom: 28px; }
-  section.group h3 {
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-    color: #6b4b52;
-    margin: 0 0 12px;
-    font-weight: 600;
-  }
-  .panel { display: none; }
-  .panel.show { display: block; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
-  .card {
-    background: #fff;
-    border: 1px solid #e3ddd6;
-    border-radius: 10px;
-    padding: 16px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .card .title { font-weight: 600; font-size: 14px; line-height: 1.35; }
-  .card .kind { font-size: 12px; color: #7a6a6f; }
-  .stat-row {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-    gap: 12px;
-    margin-bottom: 8px;
-  }
-  .stat-card {
-    background: #fff;
-    border: 1px solid #e3ddd6;
-    border-radius: 10px;
-    padding: 14px 16px;
-  }
-  .stat-card .num { font-size: 26px; font-weight: 700; color: #4a1c24; line-height: 1.1; }
-  .stat-card .lbl { font-size: 12px; color: #666; margin-top: 4px; }
-  .progress-block {
-    background: #fff;
-    border: 1px solid #e3ddd6;
-    border-radius: 10px;
-    padding: 16px 18px;
-    margin-bottom: 12px;
-  }
-  .progress-block .head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-size: 14px;
-    font-weight: 600;
-    margin-bottom: 8px;
-  }
-  .progress-block .sub { font-size: 12px; color: #666; font-weight: 500; }
-  .bar-track {
-    height: 10px;
-    background: #ebe5df;
-    border-radius: 5px;
-    overflow: hidden;
-    display: flex;
-  }
-  .bar-done { background: #5a8f3e; }
-  .bar-rem { background: #c9a227; }
-  .focus-card {
-    background: #fff;
-    border: 1px solid #e3ddd6;
-    border-radius: 10px;
-    padding: 14px 16px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .focus-card .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-  .focus-card h4 { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.35; }
-  .badge {
-    font-size: 10px;
-    font-weight: 600;
-    padding: 3px 8px;
-    border-radius: 4px;
-    background: #f3eeea;
-    color: #6b4b52;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-  }
-  .badge.limo { background: #f5ebe0; color: #6d4a1a; }
-  .badge.yacht { background: #e8edf5; color: #2c4a6b; }
-  .focus-meta { font-size: 11px; color: #7a6a6f; }
-  .blocker { font-size: 12px; color: #8a2a2a; margin-top: 2px; line-height: 1.4; }
-  .phase-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
-  @media (max-width: 1000px) { .phase-grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 520px) { .phase-grid { grid-template-columns: 1fr; } }
-  .phase-col {
-    background: #fff;
-    border: 1px solid #e3ddd6;
-    border-radius: 10px;
-    padding: 14px;
-    min-width: 0;
-  }
-  .phase-col h4 { margin: 0 0 4px; font-size: 13px; font-weight: 600; color: #4a1c24; }
-  .phase-col .count { font-size: 22px; font-weight: 700; margin-bottom: 10px; }
-  .mini-site { font-size: 11px; margin-bottom: 8px; }
-  .mini-site .name { font-weight: 600; margin-bottom: 3px; }
-  .waiting-list { display: flex; flex-direction: column; gap: 14px; max-height: 65vh; overflow: auto; }
-  .waiting-item {
-    background: #fff;
-    border: 1px solid #e3ddd6;
-    border-left: 3px solid #8a2a2a;
-    border-radius: 0 10px 10px 0;
-    padding: 12px 14px;
-  }
-  .waiting-item p { margin: 6px 0; font-size: 14px; line-height: 1.4; }
-  .waiting-item .ctx { font-size: 12px; color: #7a6a6f; }
-  .linked-jobs { font-size: 11px; margin: 8px 0 0; padding: 0; list-style: none; }
-  .linked-jobs li { padding: 3px 0; border-top: 1px solid #f0ebe6; }
-  .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 12px; }
-  .toolbar label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #6b4b52; font-weight: 600; }
-  input[type="search"], select {
-    border: 1px solid #e3ddd6;
-    border-radius: 8px;
-    padding: 9px 11px;
-    font-size: 14px;
-    background: #fff;
-    color: #222;
-    min-width: 200px;
-    font: inherit;
-  }
-  .chip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; align-items: center; }
-  .chip-bar .chip-label { font-size: 11px; color: #7a6a6f; margin-right: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
-  .chip {
-    font-size: 12px;
-    padding: 5px 11px;
-    border-radius: 999px;
-    border: 1px solid #e3ddd6;
-    background: #fff;
-    cursor: pointer;
-    user-select: none;
-    color: #444;
-  }
-  .chip.active {
-    background: #4a1c24;
-    border-color: #4a1c24;
-    color: #fff;
-    font-weight: 500;
-  }
-  .result-pills { font-size: 13px; color: #666; margin-bottom: 10px; }
-  .table-wrap {
-    border: 1px solid #e3ddd6;
-    border-radius: 10px;
-    overflow: auto;
-    max-height: min(68vh, 620px);
-    background: #fff;
-  }
-  table { width: 100%; border-collapse: collapse; font-size: 12px; }
-  th {
-    position: sticky;
-    top: 0;
-    background: #faf8f5;
-    text-align: left;
-    padding: 10px 11px;
-    border-bottom: 1px solid #e3ddd6;
-    font-weight: 600;
-    white-space: nowrap;
-    z-index: 2;
-    cursor: pointer;
-    user-select: none;
-    color: #4a1c24;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.3px;
-  }
-  th:hover { background: #f3eeea; }
-  th .sort { opacity: 0.35; font-size: 10px; margin-left: 3px; }
-  th.sorted .sort { opacity: 1; }
-  td { padding: 9px 11px; border-bottom: 1px solid #f0ebe6; vertical-align: top; max-width: 200px; }
-  tr:hover td { background: #faf8f5; }
-  .status-pill {
-    display: inline-block;
-    font-size: 10px;
-    font-weight: 600;
-    padding: 3px 8px;
-    border-radius: 999px;
-    white-space: nowrap;
-  }
-  .status-pill.Live { background: #e2f0d8; color: #2d5016; }
-  .status-pill.Draft { background: #dceee4; color: #1a5c38; }
-  .status-pill.Staging { background: #e3eaf5; color: #2c4a6b; }
-  .status-pill.Blocked { background: #f5e0e0; color: #8a2a2a; }
-  .status-pill.Remaining { background: #f5efe0; color: #7a5a10; }
-  .status-pill.On-hold, .status-pill.On\ hold { background: #ebe5f0; color: #5c3d6b; }
-  .status-pill.Awaiting-approval { background: #f5e5e8; color: #8a2a3a; }
-  a { color: #4a1c24; text-decoration: underline; text-underline-offset: 2px; }
-  a:hover { color: #6b2a35; }
-  .notes-cell details { font-size: 11px; color: #666; }
-  .notes-cell summary { cursor: pointer; }
-  .foot-rule { margin-top: 12px; font-size: 12px; color: #888; font-style: italic; }
-  .empty { color: #888; font-style: italic; font-size: 14px; }
-  @media (max-width: 720px) {
-    body { flex-direction: column; }
-    aside { width: auto; }
-    main { padding: 20px 16px 40px; }
-  }
+    aside button.nav {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      color: #f6efe9;
+      border: 0;
+      padding: 12px 14px;
+      margin-bottom: 6px;
+      border-radius: 8px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    aside button.nav.active,
+    aside button.nav:hover { background: rgba(255,255,255,.14); }
+    aside .site-mini {
+      margin-top: auto;
+      padding-top: 20px;
+      font-size: 11px;
+      color: rgba(246,239,233,.8);
+    }
+    aside .site-mini + .site-mini { margin-top: 12px; }
+    aside .site-mini .bar-track {
+      height: 4px;
+      background: rgba(255,255,255,.15);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      margin-top: 5px;
+    }
+    aside .site-mini .bar-done { background: #c9e4a5; }
+    aside .site-mini .bar-rem { background: rgba(255,255,255,.22); }
+    main {
+      flex: 1;
+      padding: 28px 32px;
+      min-width: 0;
+    }
+    main h2 { font-size: 20px; margin: 0 0 6px; font-weight: 600; }
+    p.note { color: #666; margin: 0 0 22px; font-size: 14px; line-height: 1.45; }
+    p.day-line { color: #444; margin: 0 0 20px; font-size: 15px; font-weight: 500; }
+    section.group { margin-bottom: 30px; }
+    section.group h3 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #6b4b52;
+      margin: 0 0 12px;
+      font-weight: 600;
+    }
+    .panel { display: none; }
+    .panel.show { display: block; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e3ddd6;
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card[hidden] { display: none !important; }
+    .card .title {
+      font-weight: 600;
+      font-size: 15px;
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card .meta {
+      font-size: 12px;
+      color: #7a6a6f;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .card .meta .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: #c9a227;
+    }
+    .dot.Live, .dot.Draft { background: #5a8f3e; }
+    .dot.Staging { background: #4a6fa5; }
+    .dot.Blocked { background: #b44; }
+    .dot.Remaining { background: #c9a227; }
+    .dot.On-hold { background: #888; }
+    .dot.Awaiting-approval { background: #c47; }
+    .card .blocks {
+      font-size: 12px;
+      color: #6b4b52;
+      line-height: 1.4;
+    }
+    .card a.btn-link {
+      margin-top: auto;
+      align-self: flex-start;
+      text-decoration: none;
+      background: #4a1c24;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .card a.btn-link:hover { background: #6b2a35; }
+    .card .no-link {
+      font-size: 12px;
+      color: #999;
+      margin-top: auto;
+    }
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      max-width: 520px;
+    }
+    .stat-card {
+      background: #fff;
+      border: 1px solid #e3ddd6;
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .stat-card .num { font-size: 26px; font-weight: 700; color: #4a1c24; line-height: 1.1; }
+    .stat-card .lbl { font-size: 12px; color: #666; margin-top: 4px; }
+    .search-row { margin-bottom: 22px; max-width: 420px; }
+    input[type="search"] {
+      width: 100%;
+      border: 1px solid #e3ddd6;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 14px;
+      background: #fff;
+      color: #222;
+      font: inherit;
+    }
+    .show-all {
+      margin-top: 10px;
+      border: 1px solid #e3ddd6;
+      background: #fff;
+      color: #4a1c24;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .show-all:hover { background: #faf8f5; }
+    .empty { color: #888; font-style: italic; font-size: 14px; margin: 0; }
+    @media (max-width: 720px) {
+      body { flex-direction: column; }
+      aside { width: auto; }
+      main { padding: 20px 16px; }
+      .stat-row { grid-template-columns: 1fr; max-width: none; }
+    }
   </style>
 </head>
 <body>
   <aside>
     <h1>45-Day mapping</h1>
-    <div class="day-strip" id="aside-day">
-      <strong>Day — of 45</strong>
-      <span id="aside-dates">30 Nov 2026 → 13 Jan 2027</span>
-    </div>
     <button type="button" class="nav active" data-panel="overview">Overview</button>
-    <button type="button" class="nav" data-panel="week">This week</button>
-    <button type="button" class="nav" data-panel="phases">Phases</button>
+    <button type="button" class="nav" data-panel="limo">Limousines</button>
+    <button type="button" class="nav" data-panel="yacht">Mala Yachts</button>
     <button type="button" class="nav" data-panel="blocked">Blocked on Syed</button>
-    <button type="button" class="nav" data-panel="tasks">All tasks</button>
     <div id="aside-progress"></div>
   </aside>
 
   <main>
     <div class="panel show" id="overview">
-      <h2 id="hdr-title">Kanwal 45-Day Topical Mapping</h2>
+      <h2>Overview</h2>
       <p class="note" id="meta-generated"></p>
-      <section class="group">
-        <h3>Progress</h3>
-        <div id="site-progress"></div>
+      <p class="day-line" id="day-line"></p>
+      <section class="group" id="stats-limo-wrap">
+        <h3>Mala Limousines</h3>
+        <div class="stat-row" id="stats-limo"></div>
+      </section>
+      <section class="group" id="stats-yacht-wrap">
+        <h3>Mala Yachts</h3>
+        <div class="stat-row" id="stats-yacht"></div>
       </section>
       <section class="group">
-        <h3>At a glance</h3>
-        <div class="stat-row" id="quick-stats"></div>
-      </section>
-    </div>
-
-    <div class="panel" id="week">
-      <h2 id="week-heading">This week</h2>
-      <p class="note">Focus items for the current plan week, sorted by priority.</p>
-      <section class="group">
-        <h3>Week 1 items</h3>
-        <div class="grid" id="week1-cards"></div>
+        <h3>This week</h3>
+        <div class="grid" id="overview-week1"></div>
       </section>
     </div>
 
-    <div class="panel" id="phases">
-      <h2>Phases</h2>
-      <p class="note">Week 1, Week 2, Weeks 3–4, Weeks 5–6, and Later — progress per site.</p>
-      <section class="group">
-        <div class="phase-grid" id="kanban"></div>
-      </section>
+    <div class="panel" id="limo">
+      <h2>Limousines</h2>
+      <p class="note">All topical map and developer jobs for limousines.ae, grouped by plan phase.</p>
+      <div class="search-row">
+        <input type="search" id="search-limo" placeholder="Search title, ID, URL…" autocomplete="off" />
+      </div>
+      <div id="limo-sections"></div>
+    </div>
+
+    <div class="panel" id="yacht">
+      <h2>Mala Yachts</h2>
+      <p class="note">All topical map and developer jobs for malayachts.ae, grouped by plan phase.</p>
+      <div class="search-row">
+        <input type="search" id="search-yacht" placeholder="Search title, ID, URL…" autocomplete="off" />
+      </div>
+      <div id="yacht-sections"></div>
     </div>
 
     <div class="panel" id="blocked">
-      <h2>Blocked / waiting on Syed</h2>
+      <h2>Blocked on Syed</h2>
       <p class="note">Open questions from the sheets that may block mapping work.</p>
       <section class="group">
-        <div class="waiting-list" id="waiting-panel"></div>
+        <div class="grid" id="blocked-cards"></div>
       </section>
-    </div>
-
-    <div class="panel" id="tasks">
-      <h2>All tasks</h2>
-      <p class="note">Every row from the topical maps and developer jobs. Live or Draft counts as done or in progress.</p>
-      <div class="toolbar">
-        <label>Search
-          <input type="search" id="f-search" placeholder="Title, job ID, URL, notes…" />
-        </label>
-      </div>
-      <div class="chip-bar" id="chip-site"></div>
-      <div class="chip-bar" id="chip-phase"></div>
-      <div class="chip-bar" id="chip-work"></div>
-      <div class="chip-bar" id="chip-priority"></div>
-      <div class="chip-bar" id="chip-status"></div>
-      <div class="result-pills" id="result-count"></div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr id="thead-row">
-              <th data-col="site">Site<span class="sort">↕</span></th>
-              <th data-col="tab">Tab<span class="sort">↕</span></th>
-              <th data-col="rowJobId">ID<span class="sort">↕</span></th>
-              <th data-col="title">Title<span class="sort">↕</span></th>
-              <th data-col="url">URL<span class="sort">↕</span></th>
-              <th data-col="workType">Work type<span class="sort">↕</span></th>
-              <th data-col="priority">Priority<span class="sort">↕</span></th>
-              <th data-col="phase">Phase<span class="sort">↕</span></th>
-              <th data-col="status">Status<span class="sort">↕</span></th>
-              <th data-col="owner">Owner<span class="sort">↕</span></th>
-              <th data-col="due">Due<span class="sort">↕</span></th>
-              <th>Staging</th>
-              <th>Live</th>
-              <th>Notes</th>
-            </tr>
-          </thead>
-          <tbody id="tbody"></tbody>
-        </table>
-      </div>
-      <p class="foot-rule" id="foot-rule"></p>
     </div>
   </main>
 
   <script>
     const DONE = new Set(["Live", "Draft"]);
     const PR = { P0: 0, P1: 1, P2: 2, P3: 3 };
+    const LIMO = "Mala Limousines (limousines.ae)";
+    const YACHT = "Mala Yacht Rental (malayachts.ae)";
+    const CARD_CAP = 12;
     let DATA = null;
-    let sortCol = "priority";
-    let sortAsc = true;
-    const filters = { site: new Set(), phase: new Set(), workType: new Set(), priority: new Set(), status: new Set() };
+    const expanded = new Set();
 
     document.querySelectorAll("aside button.nav").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -397,8 +274,6 @@
       d.textContent = s;
       return d.innerHTML;
     }
-    function trunc(s, n) { return s && s.length > n ? s.slice(0, n) + "…" : (s || ""); }
-    function shortSite(s) { return s.includes("Limousines") ? "Limousines" : "Yachts"; }
     function shortSiteKey(s) { return s.includes("Limousines") ? "Limo" : "Yacht"; }
     function siteOrigin(site) {
       if (site.includes("Limousines")) return "https://limousines.ae";
@@ -411,263 +286,169 @@
       if (url.startsWith("/")) return siteOrigin(site) + url;
       return "";
     }
-    function linkCell(site, url, label) {
-      const href = absUrl(site, url);
-      if (href) return `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(label || url)}</a>`;
-      return url ? esc(url) : "";
-    }
-    function uniq(vals) { return [...new Set(vals.filter((v) => v !== undefined && v !== null))].sort(); }
     function priKey(p) { return PR[p] ?? 99; }
+    function statusClass(st) { return (st || "Remaining").replace(/\s/g, "-"); }
 
-    function currentPlanWeek(day) {
-      if (day <= 7) return "Week 1";
-      if (day <= 14) return "Week 2";
-      if (day <= 28) return "Weeks 3-4";
-      if (day <= 42) return "Weeks 5-6";
-      return "Later";
+    function pickPageUrl(row) {
+      return row.liveUrl || row.stagingUrl || row.url || "";
     }
 
-    function renderHeader(data) {
-      const s = data.summary;
-      document.getElementById("hdr-title").textContent = data.meta.title;
-      document.getElementById("aside-day").innerHTML =
-        `<strong>Day ${s.dayOf45} of 45</strong><span>${s.planStart} → ${s.planEnd}</span>`;
-      document.getElementById("meta-generated").textContent =
-        `Updated ${s.generatedAt} · ${data.rows.length} rows from sheets · Plan ends ${s.planEnd}.`;
-      document.getElementById("foot-rule").textContent = data.meta.statusRule;
+    function itemCard(row) {
+      const st = row.status || "Remaining";
+      const meta = [row.priority, row.workType, st].filter(Boolean).join(" · ");
+      const href = absUrl(row.site, pickPageUrl(row));
+      const link = href
+        ? `<a class="btn-link" href="${esc(href)}" target="_blank" rel="noopener">Open page</a>`
+        : `<span class="no-link">No live URL yet</span>`;
+      return `
+        <article class="card">
+          <div class="title" title="${esc(row.title)}">${esc(row.title)}</div>
+          <div class="meta"><span class="dot ${esc(statusClass(st))}"></span>${esc(meta)}</div>
+          ${link}
+        </article>`;
+    }
 
-      const planWeek = currentPlanWeek(s.dayOf45);
-      document.getElementById("week-heading").textContent = `This week · ${planWeek}`;
+    function rowSearchBlob(r) {
+      return [r.title, r.rowJobId, r.url, r.liveUrl, r.stagingUrl, r.workType, r.notes].join(" ").toLowerCase();
+    }
 
-      const host = document.getElementById("site-progress");
+    function renderSiteStats(site, hostId) {
+      const rows = DATA.rows.filter((r) => r.site === site);
+      const done = rows.filter((r) => isDone(r.status)).length;
+      const blocked = rows.filter((r) => r.status === "Blocked").length;
+      const remaining = rows.length - done;
+      document.getElementById(hostId).innerHTML = `
+        <div class="stat-card"><div class="num">${done}</div><div class="lbl">Done</div></div>
+        <div class="stat-card"><div class="num">${remaining}</div><div class="lbl">Remaining</div></div>
+        <div class="stat-card"><div class="num">${blocked}</div><div class="lbl">Blocked</div></div>`;
+    }
+
+    function renderAsideProgress(data) {
+      const host = document.getElementById("aside-progress");
       host.innerHTML = "";
       data.meta.sites.forEach((site) => {
-        const t = s.bySiteTotal[site] || { done: 0, remaining: 0, total: 0 };
-        const total = t.total || 1;
-        const el = document.createElement("div");
-        el.className = "progress-block";
-        el.innerHTML = `
-          <div class="head">
-            <span>${esc(shortSite(site))}</span>
-            <span class="sub">${t.done} done · ${t.remaining} left</span>
-          </div>
-          <div class="bar-track" title="Live/Draft ${t.done} · other ${t.remaining} (${t.total} rows)">
-            <div class="bar-done" style="width:${(100 * t.done) / total}%"></div>
-            <div class="bar-rem" style="width:${(100 * t.remaining) / total}%"></div>
-          </div>`;
-        host.appendChild(el);
-      });
-
-      const asideP = document.getElementById("aside-progress");
-      asideP.innerHTML = "";
-      data.meta.sites.forEach((site) => {
-        const t = s.bySiteTotal[site] || { done: 0, remaining: 0, total: 0 };
+        const t = data.summary.bySiteTotal[site] || { done: 0, total: 0 };
         const total = t.total || 1;
         const div = document.createElement("div");
         div.className = "site-mini";
         div.innerHTML = `
           <div>${esc(shortSiteKey(site))} · ${t.done}/${t.total}</div>
-          <div class="bar-track"><div class="bar-done" style="width:${(100 * t.done) / total}%"></div><div class="bar-rem" style="width:${(100 * t.remaining) / total}%"></div></div>`;
-        asideP.appendChild(div);
+          <div class="bar-track">
+            <div class="bar-done" style="width:${(100 * t.done) / total}%"></div>
+            <div class="bar-rem" style="width:${(100 * (total - t.done)) / total}%"></div>
+          </div>`;
+        host.appendChild(div);
       });
-
-      document.getElementById("quick-stats").innerHTML = `
-        <div class="stat-card"><div class="num">${s.openQuestionsCount}</div><div class="lbl">Open Syed questions</div></div>
-        <div class="stat-card"><div class="num">${s.blockedCount}</div><div class="lbl">Blocked items</div></div>
-        <div class="stat-card"><div class="num">${s.awaitingCount || 0}</div><div class="lbl">Awaiting approval</div></div>
-        <div class="stat-card"><div class="num">${s.overdueCount}</div><div class="lbl">Overdue (dev jobs)</div></div>
-        <div class="stat-card"><div class="num">${data.rows.filter((r) => isDone(r.status)).length}</div><div class="lbl">Live/Draft (all sites)</div></div>
-        <div class="stat-card"><div class="num">${data.rows.length}</div><div class="lbl">Total rows</div></div>`;
     }
 
-    function blockerText(r) {
-      if (r.blockingQuestion) return r.blockingQuestion;
-      if (r.status === "Blocked") return r.dependsOn || "Blocked";
-      if (r.status === "Awaiting approval") return "Awaiting approval";
+    function renderOverviewWeek1() {
+      const cards = DATA.rows
+        .filter((r) => r.phase === "Week 1")
+        .sort((a, b) => priKey(a.priority) - priKey(b.priority) || a.title.localeCompare(b.title));
+      const host = document.getElementById("overview-week1");
+      if (!cards.length) {
+        host.innerHTML = `<p class="empty">No Week 1 items.</p>`;
+        return;
+      }
+      host.innerHTML = cards.map(itemCard).join("");
+    }
+
+    function sectionKey(siteKey, phase) { return `${siteKey}::${phase}`; }
+
+    function renderSiteSections(site, containerId, siteKey) {
+      const host = document.getElementById(containerId);
+      const q = (document.getElementById(`search-${siteKey}`)?.value || "").trim().toLowerCase();
+      let html = "";
+      DATA.meta.phases.forEach((phase) => {
+        let rows = DATA.rows
+          .filter((r) => r.site === site && r.phase === phase)
+          .sort((a, b) => priKey(a.priority) - priKey(b.priority) || a.title.localeCompare(b.title));
+        if (q) rows = rows.filter((r) => rowSearchBlob(r).includes(q));
+        const key = sectionKey(siteKey, phase);
+        const showAll = expanded.has(key);
+        html += `<section class="group"><h3>${esc(phase)}${rows.length ? ` (${rows.length})` : ""}</h3>`;
+        if (!rows.length) {
+          html += `<p class="empty">No items.</p></section>`;
+          return;
+        }
+        html += `<div class="grid">`;
+        rows.forEach((r, i) => {
+          const hide = !showAll && i >= CARD_CAP;
+          const card = itemCard(r);
+          html += hide
+            ? card.replace('<article class="card">', '<article class="card" hidden>')
+            : card;
+        });
+        html += `</div>`;
+        if (rows.length > CARD_CAP) {
+          const label = showAll ? "Show less" : `Show all (${rows.length})`;
+          html += `<button type="button" class="show-all" data-expand="${esc(key)}">${label}</button>`;
+        }
+        html += `</section>`;
+      });
+      host.innerHTML = html;
+      host.querySelectorAll(".show-all").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const k = btn.dataset.expand;
+          if (expanded.has(k)) expanded.delete(k);
+          else expanded.add(k);
+          renderSiteSections(site, containerId, siteKey);
+        });
+      });
+    }
+
+    function questionMeta(q, index) {
+      const id = (q.context || "").trim() || `Question ${index + 1}`;
+      const date = (q.date || "").trim();
+      const idShort = id.length > 48 ? id.slice(0, 48) + "…" : id;
+      return date ? `${idShort} · ${date}` : idShort;
+    }
+
+    function blocksLine(q) {
+      if (q.blocksJobs) return `Blocks: ${q.blocksJobs}`;
+      const linked = q.linkedItems || [];
+      if (linked.length) {
+        return `Blocks: ${linked.map((j) => j.rowJobId).filter(Boolean).join(", ")}`;
+      }
       return "";
     }
 
-    function renderWeekFocus(data) {
-      const s = data.summary;
-      const focusPhase = currentPlanWeek(s.dayOf45);
-      const cards = data.rows
-        .filter((r) => r.phase === focusPhase)
-        .sort((a, b) => priKey(a.priority) - priKey(b.priority) || a.title.localeCompare(b.title));
-      const host = document.getElementById("week1-cards");
-      const sectionLabel = document.querySelector("#week section.group h3");
-      if (sectionLabel) sectionLabel.textContent = `${focusPhase} items (${cards.length})`;
-      if (!cards.length) {
-        host.innerHTML = `<p class="empty">No items in ${esc(focusPhase)}.</p>`;
-        return;
-      }
-      host.innerHTML = cards.map((r) => {
-        const blk = blockerText(r);
-        const siteCls = r.site.includes("Limousines") ? "limo" : "yacht";
-        const pill = (r.status || "Remaining").replace(/\s/g, "-");
-        return `
-          <article class="focus-card">
-            <div class="top">
-              <span class="badge ${siteCls}">${esc(shortSiteKey(r.site))}</span>
-              <span class="status-pill ${esc(pill)}">${esc(r.status || "Remaining")}</span>
-            </div>
-            <h4 title="${esc(r.title)}">${esc(trunc(r.title, 80))}</h4>
-            <div class="focus-meta">${esc(r.workType)}${r.priority ? ` · ${esc(r.priority)}` : ""}${r.rowJobId ? ` · ${esc(r.rowJobId)}` : ""}</div>
-            ${blk ? `<div class="blocker">${esc(trunc(blk, 100))}</div>` : ""}
-          </article>`;
-      }).join("");
-    }
-
-    function renderKanban(data) {
-      const host = document.getElementById("kanban");
-      const phases = data.meta.phases;
-      host.innerHTML = phases.map((ph) => {
-        let total = 0;
-        const siteBits = data.meta.sites.map((site) => {
-          const p = (data.summary.bySitePhase[site] || {})[ph] || { done: 0, remaining: 0, total: 0 };
-          total += p.total;
-          const all = p.total || 1;
-          return `<div class="mini-site">
-            <div class="name">${esc(shortSiteKey(site))} · ${p.total}</div>
-            <div class="bar-track" style="height:6px">
-              <div class="bar-done" style="width:${(100 * p.done) / all}%"></div>
-              <div class="bar-rem" style="width:${(100 * p.remaining) / all}%"></div>
-            </div>
-            <div style="font-size:10px;color:#7a6a6f">${p.done} done · ${p.remaining} left</div>
-          </div>`;
-        }).join("");
-        return `<div class="phase-col">
-          <h4>${esc(ph)}</h4>
-          <div class="count">${total}</div>
-          ${siteBits || '<p class="empty" style="margin:0;font-size:12px">—</p>'}
-        </div>`;
-      }).join("");
-    }
-
-    function renderWaiting(data) {
+    function renderBlocked(data) {
       const list = data.summary.waitingOnSyed || [];
-      const host = document.getElementById("waiting-panel");
+      const host = document.getElementById("blocked-cards");
       if (!list.length) {
         host.innerHTML = `<p class="empty">No open questions for Syed.</p>`;
         return;
       }
-      host.innerHTML = list.map((q) => {
-        const linked = (q.linkedItems || []).map(
-          (j) => `<li><strong>${esc(j.rowJobId)}</strong> — ${esc(trunc(j.title, 55))} <span class="status-pill ${esc((j.status || "").replace(/\s/g, "-"))}">${esc(j.status)}</span></li>`
-        ).join("");
-        return `<article class="waiting-item">
-          <div class="ctx">${esc(shortSite(q.site))} · ${esc(q.date || "")} · ${esc(trunc(q.context, 70))}</div>
-          <p>${esc(q.question)}</p>
-          ${q.blocksJobs ? `<div class="ctx">Blocks: ${esc(q.blocksJobs)}</div>` : ""}
-          ${linked ? `<ul class="linked-jobs">${linked}</ul>` : ""}
-        </article>`;
+      host.innerHTML = list.map((q, i) => {
+        const bl = blocksLine(q);
+        return `
+          <article class="card">
+            <div class="title">${esc(q.question)}</div>
+            <div class="meta">${esc(questionMeta(q, i))}</div>
+            ${bl ? `<div class="blocks">${esc(bl)}</div>` : ""}
+          </article>`;
       }).join("");
     }
 
-    function makeChips(containerId, key, values, label) {
-      const el = document.getElementById(containerId);
-      el.innerHTML = `<span class="chip-label">${label}</span>`;
-      values.forEach((v) => {
-        const chip = document.createElement("button");
-        chip.type = "button";
-        chip.className = "chip";
-        chip.textContent = key === "site" ? shortSite(v) : (v || "(blank)");
-        chip.dataset.value = v;
-        chip.addEventListener("click", () => {
-          if (filters[key].has(v)) filters[key].delete(v);
-          else filters[key].add(v);
-          chip.classList.toggle("active");
-          applyFilters();
-        });
-        el.appendChild(chip);
-      });
+    function renderHeader(data) {
+      const s = data.summary;
+      document.getElementById("day-line").textContent =
+        `Day ${s.dayOf45} of 45 · ends Jan 13`;
+      document.getElementById("meta-generated").textContent =
+        `Updated ${s.generatedAt}. ${data.meta.statusRule}`;
+      renderAsideProgress(data);
+      renderSiteStats(LIMO, "stats-limo");
+      renderSiteStats(YACHT, "stats-yacht");
     }
 
-    function rowMatches(r, q) {
-      if (filters.site.size && !filters.site.has(r.site)) return false;
-      if (filters.phase.size && !filters.phase.has(r.phase)) return false;
-      if (filters.workType.size && !filters.workType.has(r.workType)) return false;
-      if (filters.priority.size && !filters.priority.has(r.priority)) return false;
-      if (filters.status.size && !filters.status.has(r.status)) return false;
-      if (q) {
-        const blob = [r.site, r.tab, r.rowJobId, r.title, r.url, r.cluster, r.owner, r.notes, r.phase, r.workType].join(" ").toLowerCase();
-        if (!blob.includes(q)) return false;
-      }
-      return true;
-    }
-
-    function sortRows(rows) {
-      const col = sortCol;
-      return [...rows].sort((a, b) => {
-        let va = a[col] ?? "";
-        let vb = b[col] ?? "";
-        if (col === "priority") {
-          va = priKey(va);
-          vb = priKey(vb);
-          return sortAsc ? va - vb : vb - va;
-        }
-        va = String(va).toLowerCase();
-        vb = String(vb).toLowerCase();
-        if (va < vb) return sortAsc ? -1 : 1;
-        if (va > vb) return sortAsc ? 1 : -1;
-        return 0;
-      });
-    }
-
-    function applyFilters() {
-      const q = document.getElementById("f-search").value.trim().toLowerCase();
-      let rows = DATA.rows.filter((r) => rowMatches(r, q));
-      rows = sortRows(rows);
-
-      document.getElementById("result-count").innerHTML =
-        `<strong>${rows.length}</strong> rows shown · ` +
-        `<span style="color:#2d5016">${rows.filter((r) => isDone(r.status)).length} Live/Draft</span> · ` +
-        `<span style="color:#7a5a10">${rows.filter((r) => !isDone(r.status)).length} remaining</span>`;
-
-      const tbody = document.getElementById("tbody");
-      tbody.innerHTML = rows.map((r) => {
-        const pill = (r.status || "Remaining").replace(/\s/g, "-");
-        const notes = (r.notes || "").trim();
-        const notesCell = notes
-          ? `<details class="notes-cell"><summary>${esc(trunc(notes, 40))}</summary><div>${esc(notes)}</div></details>`
-          : "";
-        return `<tr>
-          <td>${esc(shortSiteKey(r.site))}</td>
-          <td>${esc(r.tab.replace(" Topical Map", ""))}</td>
-          <td>${esc(r.rowJobId)}</td>
-          <td title="${esc(r.title)}">${esc(trunc(r.title, 44))}</td>
-          <td>${linkCell(r.site, r.url, trunc(r.url, 32))}</td>
-          <td>${esc(r.workType)}</td>
-          <td>${esc(r.priority)}</td>
-          <td>${esc(r.phase)}</td>
-          <td><span class="status-pill ${esc(pill)}">${esc(r.status || "Remaining")}</span></td>
-          <td>${esc(r.owner)}</td>
-          <td>${esc(r.due || "")}</td>
-          <td>${linkCell(r.site, r.stagingUrl, r.stagingUrl ? "staging" : "")}</td>
-          <td>${linkCell(r.site, r.liveUrl, r.liveUrl ? "live" : "")}</td>
-          <td class="notes-cell">${notesCell}</td>
-        </tr>`;
-      }).join("");
-    }
-
-    function initTable(data) {
-      const rows = data.rows;
-      makeChips("chip-site", "site", data.meta.sites, "Site");
-      makeChips("chip-phase", "phase", data.meta.phases, "Phase");
-      makeChips("chip-work", "workType", uniq(rows.map((r) => r.workType)), "Type");
-      makeChips("chip-priority", "priority", uniq(rows.map((r) => r.priority)), "Priority");
-      makeChips("chip-status", "status", uniq(rows.map((r) => r.status)), "Status");
-
-      document.getElementById("f-search").addEventListener("input", applyFilters);
-      document.querySelectorAll("#thead-row th[data-col]").forEach((th) => {
-        th.addEventListener("click", () => {
-          const col = th.dataset.col;
-          if (sortCol === col) sortAsc = !sortAsc;
-          else { sortCol = col; sortAsc = true; }
-          document.querySelectorAll("#thead-row th").forEach((h) => h.classList.remove("sorted"));
-          th.classList.add("sorted");
-          applyFilters();
-        });
-      });
+    function initSiteViews() {
+      const renderLimo = () => renderSiteSections(LIMO, "limo-sections", "limo");
+      const renderYacht = () => renderSiteSections(YACHT, "yacht-sections", "yacht");
+      document.getElementById("search-limo").addEventListener("input", renderLimo);
+      document.getElementById("search-yacht").addEventListener("input", renderYacht);
+      renderLimo();
+      renderYacht();
     }
 
     fetch("data.json")
@@ -675,11 +456,9 @@
       .then((data) => {
         DATA = data;
         renderHeader(data);
-        renderWeekFocus(data);
-        renderKanban(data);
-        renderWaiting(data);
-        initTable(data);
-        applyFilters();
+        renderOverviewWeek1();
+        renderBlocked(data);
+        initSiteViews();
       })
       .catch((e) => {
         document.getElementById("meta-generated").textContent =
