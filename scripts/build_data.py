@@ -122,8 +122,41 @@ def parse_due(raw: str) -> str | None:
 
 
 def is_done_status(st: str) -> bool:
-    s = (st or "").lower()
-    return "live" in s or "draft" in s
+    s = (st or "").strip()
+    return s in ("Live", "Draft")
+
+
+def work_type_for_url(url: str, staging: str = "") -> str:
+    if norm_url(url) or (staging or "").strip():
+        return "Content"
+    return "Section (no URL)"
+
+
+def parse_blocks_job_ids(raw: str) -> list[str]:
+    if not raw:
+        return []
+    return sorted(set(re.findall(r"DJ\d+", raw.upper(), re.I)))
+
+
+def link_questions_to_items(questions: list[dict], items: list[dict]) -> None:
+    by_job: dict[str, dict] = {}
+    for r in items:
+        jid = (r.get("rowJobId") or "").strip().upper()
+        if re.fullmatch(r"DJ\d+", jid):
+            by_job[jid] = r
+    for q in questions:
+        ids = parse_blocks_job_ids(q.get("blocksJobs", ""))
+        linked = []
+        for jid in ids:
+            if jid in by_job:
+                row = by_job[jid]
+                linked.append({
+                    "rowJobId": jid,
+                    "title": row.get("title", ""),
+                    "status": row.get("status", ""),
+                    "phase": row.get("phase", ""),
+                })
+        q["linkedItems"] = linked
 
 
 def map_dj_work_type(typ: str, action: str) -> str:
@@ -269,7 +302,30 @@ def load_developer_jobs() -> list[dict]:
     path = INPUT / "limousines" / "Developer_Jobs.csv"
     for r in read_csv_rows(path):
         jid = (r.get("Job ID") or "").strip()
-        if not jid or not jid.startswith("DJ"):
+        if not jid.startswith("DJ"):
+            rows.append({
+                "site": "Mala Limousines (limousines.ae)",
+                "tab": "Developer Jobs",
+                "rowJobId": "",
+                "title": jid[:300] if jid else "(empty row)",
+                "url": "",
+                "workType": "Section (no URL)",
+                "cluster": "",
+                "priority": "",
+                "phase": "",
+                "status": "Remaining",
+                "owner": "",
+                "dependsOn": "",
+                "blockingQuestion": "",
+                "protectedPage": False,
+                "stagingUrl": "",
+                "liveUrl": "",
+                "liveApproval": "",
+                "checks": "",
+                "due": "",
+                "lastUpdated": "",
+                "notes": "",
+            })
             continue
         st = map_dj_dashboard_status(r.get("Status", ""))
         rows.append({
@@ -303,23 +359,21 @@ def load_limo_core() -> list[dict]:
     path = INPUT / "limousines" / "Core_Topical_Map.csv"
     for r in read_csv_rows(path):
         child = (r.get("Child") or "").strip()
-        if not child or child.startswith("Added "):
-            continue
-        pr = norm_priority(r.get("Priority", ""))
-        if not pr:
-            continue
+        parent = (r.get("Parent") or "").strip()
+        title = child or parent or "(row)"
         pub = r.get("Status (publication)", r.get("Status (node type)", r.get("Status", "")))
         st = limo_publication_status(pub)
         url = norm_url(r.get("URL (optional)", ""))
+        staging = (r.get("Staging URL") or "").strip()
         rows.append({
             "site": "Mala Limousines (limousines.ae)",
             "tab": "Core Topical Map",
-            "rowJobId": child[:40],
-            "title": child,
+            "rowJobId": (child or parent)[:40],
+            "title": title,
             "url": url,
-            "workType": "Content",
+            "workType": work_type_for_url(url, staging),
             "cluster": r.get("Parent", ""),
-            "priority": pr,
+            "priority": norm_priority(r.get("Priority", "")),
             "phase": "",
             "status": st,
             "owner": r.get("Owner", ""),
@@ -341,23 +395,26 @@ def load_limo_outer() -> list[dict]:
     rows = []
     path = INPUT / "limousines" / "Outer_Topical_Map.csv"
     for r in read_csv_rows(path):
-        title = (r.get("Processed Title") or "").strip()
-        if not title or title.startswith("Added "):
-            continue
-        pr = norm_priority(r.get("Priority", ""))
-        if not pr:
-            continue
+        title = (r.get("Processed Title") or "").strip() or "(row)"
         live = (r.get("Live URL") or "").strip()
-        st = "Live" if live else "Remaining"
+        st_raw = (r.get("Status") or "").strip().lower()
+        if "live" in st_raw or live:
+            st = "Live"
+        elif "draft" in st_raw:
+            st = "Draft"
+        else:
+            st = "Remaining"
+        url = norm_url(r.get("URL (optional)", ""))
+        staging = (r.get("Staging URL") or "").strip()
         rows.append({
             "site": "Mala Limousines (limousines.ae)",
             "tab": "Outer Topical Map",
             "rowJobId": title[:40],
             "title": title,
-            "url": norm_url(r.get("URL (optional)", "")),
-            "workType": "Content",
+            "url": url,
+            "workType": work_type_for_url(url, staging),
             "cluster": r.get("Cluster", ""),
-            "priority": pr,
+            "priority": norm_priority(r.get("Priority", "")),
             "phase": "",
             "status": st,
             "owner": r.get("Owner", ""),
@@ -380,17 +437,13 @@ def load_mala_core() -> list[dict]:
     path = INPUT / "mala" / "Core_Topical_Map.csv"
     for r in read_csv_rows(path):
         child = (r.get("Child") or "").strip()
-        if not child:
-            continue
+        parent = (r.get("Parent") or "").strip()
+        title = (r.get("Processed H1 (optional)", "") or child or parent or "(row)").strip()
         url = norm_url(r.get("URL (optional)", ""))
         staging = (r.get("Staging URL") or "").strip()
         if not url and staging:
             url = norm_url(staging)
         status = mala_status_col(r)
-        if not url and not staging and ("SUBTOPIC" in status.upper() or status.upper() == "SUBTOPIC"):
-            continue
-        if child.startswith("Rules"):
-            continue
         st_raw = status
         st = "Remaining"
         sl = st_raw.lower()
@@ -400,17 +453,19 @@ def load_mala_core() -> list[dict]:
             st = "Staging"
         elif "draft" in sl:
             st = "Draft"
+        elif "blocked" in sl:
+            st = "Blocked"
         elif "brief ready" in sl:
             st = "Remaining"
         rows.append({
             "site": "Mala Yacht Rental (malayachts.ae)",
             "tab": "Core Topical Map",
-            "rowJobId": child[:40],
-            "title": r.get("Processed H1 (optional)", "") or child,
+            "rowJobId": (child or parent or title)[:40],
+            "title": title,
             "url": url,
-            "workType": "Content",
+            "workType": work_type_for_url(r.get("URL (optional)", ""), staging),
             "cluster": r.get("Parent", ""),
-            "priority": "P1" if "CORE" in st_raw.upper() or "OUTER" in st_raw.upper() else "P2",
+            "priority": "",
             "phase": "",
             "status": st,
             "owner": r.get("Owner", ""),
@@ -432,9 +487,7 @@ def load_mala_outer() -> list[dict]:
     rows = []
     path = INPUT / "mala" / "Outer_Topical_Map.csv"
     for r in read_csv_rows(path):
-        title = (r.get("Processed Title") or "").strip()
-        if not title:
-            continue
+        title = (r.get("Processed Title") or "").strip() or "(row)"
         st_raw = (r.get("Status") or "").strip()
         st = "Remaining"
         sl = st_raw.lower()
@@ -444,15 +497,17 @@ def load_mala_outer() -> list[dict]:
             st = "Staging"
         elif "draft" in sl:
             st = "Draft"
+        url = norm_url(r.get("URL (optional)", ""))
+        staging = (r.get("Staging URL") or "").strip()
         rows.append({
             "site": "Mala Yacht Rental (malayachts.ae)",
             "tab": "Outer Topical Map",
             "rowJobId": title[:40],
             "title": title,
-            "url": norm_url(r.get("URL (optional)", "")),
-            "workType": "Content",
+            "url": url,
+            "workType": work_type_for_url(url, staging),
             "cluster": "",
-            "priority": "P1",
+            "priority": "",
             "phase": "",
             "status": st,
             "owner": r.get("Owner", ""),
@@ -498,6 +553,7 @@ def load_questions() -> list[dict]:
 def build_summary(items: list[dict], questions: list[dict]) -> dict:
     open_q = [q for q in questions if (q.get("status") or "").lower() == "open"]
     blocked = [r for r in items if (r.get("status") or "") == "Blocked"]
+    awaiting = [r for r in items if (r.get("status") or "") == "Awaiting approval"]
     overdue = []
     for r in items:
         d = r.get("due")
@@ -510,22 +566,48 @@ def build_summary(items: list[dict], questions: list[dict]) -> dict:
             pass
 
     by_site_phase: dict = {}
+    by_site_total: dict = {}
     for r in items:
         site = r["site"]
         phase = r.get("phase") or "Later"
-        by_site_phase.setdefault(site, {}).setdefault(phase, {"done": 0, "remaining": 0})
+        by_site_phase.setdefault(site, {}).setdefault(phase, {"done": 0, "remaining": 0, "total": 0})
+        by_site_total.setdefault(site, {"done": 0, "remaining": 0, "total": 0})
+        by_site_phase[site][phase]["total"] += 1
+        by_site_total[site]["total"] += 1
         if is_done_status(r.get("status", "")):
             by_site_phase[site][phase]["done"] += 1
+            by_site_total[site]["done"] += 1
         else:
             by_site_phase[site][phase]["remaining"] += 1
+            by_site_total[site]["remaining"] += 1
+
+    waiting_panel = [
+        {
+            "site": q["site"],
+            "date": q.get("date", ""),
+            "context": q.get("context", ""),
+            "question": q.get("question", ""),
+            "blocksJobs": q.get("blocksJobs", ""),
+            "linkedItems": q.get("linkedItems", []),
+        }
+        for q in open_q
+    ]
+
+    plan_start = datetime(2026, 11, 30)
+    day_of_45 = min(45, max(1, (TODAY.date() - plan_start.date()).days + 1))
 
     return {
         "generatedAt": TODAY.strftime("%Y-%m-%d"),
+        "planStart": "2026-11-30",
         "planEnd": "2027-01-13",
+        "dayOf45": day_of_45,
         "openQuestionsCount": len(open_q),
         "blockedCount": len(blocked),
+        "awaitingCount": len(awaiting),
         "overdueCount": len(overdue),
         "bySitePhase": by_site_phase,
+        "bySiteTotal": by_site_total,
+        "waitingOnSyed": waiting_panel,
         "openQuestions": open_q,
         "blocked": [{"rowJobId": b.get("rowJobId"), "title": b.get("title"), "site": b.get("site")} for b in blocked],
         "overdue": [{"rowJobId": o.get("rowJobId"), "title": o.get("title"), "due": o.get("due"), "site": o.get("site")} for o in overdue],
@@ -540,28 +622,11 @@ def main() -> None:
     items.extend(load_mala_core())
     items.extend(load_mala_outer())
 
-    # Scope: all DJ + P1 rows + December events in plan; drop mala inferred P2 subtopics we kept as P2
-    scoped = []
     for r in items:
-        if r["tab"] == "Developer Jobs":
-            scoped.append(r)
-            continue
-        pr = r.get("priority", "")
-        if r["site"].startswith("Mala Limousines"):
-            if pr in ("P0", "P1", "P2", "P3"):
-                scoped.append(r)
-        else:
-            if r["tab"] == "Outer Topical Map":
-                scoped.append(r)
-            elif r["tab"] == "Core Topical Map" and (
-                r.get("url") or r.get("stagingUrl") or r.get("status") in ("Staging", "Draft")
-            ):
-                scoped.append(r)
-
-    for r in scoped:
         r["phase"] = phase_for_row(r)
 
     questions = load_questions()
+    link_questions_to_items(questions, items)
     payload = {
         "meta": {
             "title": "Kanwal 45-Day Topical Mapping Dashboard",
@@ -572,12 +637,12 @@ def main() -> None:
             "phases": PHASES,
             "statusRule": "Live or Draft = done or in progress; all other statuses = remaining.",
         },
-        "summary": build_summary(scoped, questions),
+        "summary": build_summary(items, questions),
         "questions": questions,
-        "rows": scoped,
+        "rows": items,
     }
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Wrote {len(scoped)} rows to {OUT}")
+    print(f"Wrote {len(items)} rows to {OUT}")
 
 
 if __name__ == "__main__":
