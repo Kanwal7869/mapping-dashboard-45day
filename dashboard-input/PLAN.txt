@@ -1,0 +1,9 @@
+45-day plan, Nov 30 2026 - Jan 13 2027. Limousines first.
+Status rule: Live or Draft = done or in progress; every other row is remaining.
+Scope: all Developer Jobs + all P1 rows + December event pages inside 45 days; P2/P3 at a weekly pace.
+Week 1 (Nov 30-Dec 6): Limo DJ33 baseline audit, DJ02 F1 (race Dec 3-6), DJ04, DJ03, DJ41, DJ42, DJ43, DJ50, DJ01 remove test page. Mala: 3 staged corporate pages live after approval, birthday balloons edit. Decision packs for Syed.
+Week 2 (Dec 7-13): Limo DJ35, DJ14, DJ08, DJ26-28, DJ49, Christmas/NYE blogs, link jobs DJ19 DJ34 DJ20 DJ23 DJ46. Mala review-queue blogs.
+Weeks 3-4 (Dec 14-27): Limo Core P1 money pages (8), DJ36/37 rate card and fleet, DJ47, DJ24/25, schema DJ10-13. Mala Abu Dhabi dinner cruise + duration pages.
+Weeks 5-6 (Dec 28-Jan 13): Limo Outer P1 blogs, Core P2 pages. Mala yacht-type and capacity pages, outer blogs.
+Dashboard columns: Site, Tab, Row/Job ID, Title, URL, Work type (Technical/Content/Decision), Cluster, Priority P0-P3, Phase, Status (Remaining/Draft/Staging/Awaiting approval/Live/Blocked/On hold), Owner, Depends on, Blocking question, Protected page, Staging URL, Live URL, Live approval (kanwal's words + time PKT), Checks (200/index/canonical/H1/schema/GSC), Due, Last updated.
+Summary panel: done vs remaining per site and phase, open questions, blocked, overdue.

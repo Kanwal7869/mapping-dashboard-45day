@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280" />
+  <title>45-Day Topical Mapping Dashboard</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #1a2332;
+      --border: #2d3a4f;
+      --text: #e8edf4;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --done: #22c55e;
+      --remain: #f59e0b;
+      --danger: #ef4444;
+      --font: "Segoe UI", system-ui, sans-serif;
+    }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.45;
+    min-width: 1280px;
+  }
+  header {
+    padding: 20px 24px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  header h1 { margin: 0 0 4px; font-size: 1.35rem; font-weight: 600; }
+  header p { margin: 0; color: var(--muted); font-size: 12px; }
+  .wrap { padding: 16px 24px 32px; max-width: 1280px; }
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .card h2 {
+    margin: 0 0 8px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .stat-big { font-size: 1.75rem; font-weight: 700; }
+  .stat-big.warn { color: var(--danger); }
+  .phase-bars { display: flex; flex-direction: column; gap: 6px; }
+  .phase-row {
+    display: grid;
+    grid-template-columns: 88px 1fr 52px 52px;
+    gap: 8px;
+    align-items: center;
+    font-size: 11px;
+  }
+  .bar-wrap {
+    height: 8px;
+    background: #111827;
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+  }
+  .bar-done { background: var(--done); }
+  .bar-rem { background: var(--remain); }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+    align-items: end;
+  }
+  .filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  select, input[type="search"] {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 6px;
+    padding: 6px 10px;
+    min-width: 140px;
+    font-size: 13px;
+  }
+  input[type="search"] { min-width: 200px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .pill {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #243044;
+    border: 1px solid var(--border);
+  }
+  .table-wrap {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: auto;
+    max-height: calc(100vh - 420px);
+    background: var(--panel);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+  }
+  th {
+    position: sticky;
+    top: 0;
+    background: #151d2b;
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+    white-space: nowrap;
+    z-index: 1;
+  }
+  td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #1e293b;
+    vertical-align: top;
+    max-width: 220px;
+  }
+  tr:hover td { background: rgba(59, 130, 246, 0.06); }
+  .st-Live { color: var(--done); }
+  .st-Draft { color: #86efac; }
+  .st-Blocked, .st-Remaining { color: var(--remain); }
+  .st-Staging { color: #60a5fa; }
+  .st-Blocked { color: var(--danger); }
+  a { color: #7dd3fc; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .site-split { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .list-compact { margin: 0; padding-left: 16px; max-height: 120px; overflow: auto; }
+  .list-compact li { margin-bottom: 4px; }
+  footer {
+    margin-top: 16px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kanwal — 45-day topical mapping (30 Nov 2026 → 13 Jan 2027)</h1>
+    <p id="meta-line">Loading…</p>
+  </header>
+  <div class="wrap">
+    <div class="summary-grid">
+      <div class="card">
+        <h2>Done vs remaining</h2>
+        <div class="site-split" id="site-phase-summary"></div>
+      </div>
+      <div class="card">
+        <h2>Open questions (Syed)</h2>
+        <div class="stat-big" id="open-q-count">—</div>
+        <ul class="list-compact" id="open-q-list"></ul>
+      </div>
+      <div class="card">
+        <h2>Blocked</h2>
+        <div class="stat-big warn" id="blocked-count">—</div>
+        <ul class="list-compact" id="blocked-list"></ul>
+      </div>
+      <div class="card">
+        <h2>Overdue due dates</h2>
+        <div class="stat-big warn" id="overdue-count">—</div>
+        <ul class="list-compact" id="overdue-list"></ul>
+      </div>
+    </div>
+
+    <div class="filters">
+      <label>Site
+        <select id="f-site"><option value="">All sites</option></select>
+      </label>
+      <label>Phase
+        <select id="f-phase"><option value="">All phases</option></select>
+      </label>
+      <label>Work type
+        <select id="f-work"><option value="">All types</option></select>
+      </label>
+      <label>Priority
+        <select id="f-priority"><option value="">All priorities</option></select>
+      </label>
+      <label>Status
+        <select id="f-status"><option value="">All statuses</option></select>
+      </label>
+      <label>Search
+        <input type="search" id="f-search" placeholder="Title, job ID, URL…" />
+      </label>
+    </div>
+    <div class="pill-row" id="result-count"></div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Site</th>
+            <th>Tab</th>
+            <th>Row / Job ID</th>
+            <th>Title</th>
+            <th>URL</th>
+            <th>Work type</th>
+            <th>Cluster</th>
+            <th>Priority</th>
+            <th>Phase</th>
+            <th>Status</th>
+            <th>Owner</th>
+            <th>Depends on</th>
+            <th>Blocking question</th>
+            <th>Due</th>
+            <th>Staging</th>
+            <th>Live</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <footer id="foot-rule"></footer>
+  </div>
+  <script>
+    const DONE = new Set(["Live", "Draft"]);
+    let DATA = null;
+
+    function isRemaining(status) {
+      return !DONE.has(status);
+    }
+
+    function uniq(vals) {
+      return [...new Set(vals.filter(Boolean))].sort();
+    }
+
+    function fillSelect(el, values, allLabel) {
+      el.innerHTML = `<option value="">${allLabel}</option>`;
+      values.forEach((v) => {
+        const o = document.createElement("option");
+        o.value = v;
+        o.textContent = v;
+        el.appendChild(o);
+      });
+    }
+
+    function renderPhaseBars(site, byPhase, phases) {
+      const host = document.createElement("div");
+      host.innerHTML = `<div style="font-weight:600;margin-bottom:6px;font-size:12px">${site.replace(/ \(.*\)/, "")}</div>`;
+      const box = document.createElement("div");
+      box.className = "phase-bars";
+      phases.forEach((ph) => {
+        const p = (byPhase[ph] || { done: 0, remaining: 0 });
+        const total = p.done + p.remaining || 1;
+        const row = document.createElement("div");
+        row.className = "phase-row";
+        row.innerHTML = `
+          <span>${ph}</span>
+          <div class="bar-wrap" title="Done ${p.done} / Remaining ${p.remaining}">
+            <div class="bar-done" style="width:${(100 * p.done) / total}%"></div>
+            <div class="bar-rem" style="width:${(100 * p.remaining) / total}%"></div>
+          </div>
+          <span style="color:var(--done)">${p.done}</span>
+          <span style="color:var(--remain)">${p.remaining}</span>`;
+        box.appendChild(row);
+      });
+      host.appendChild(box);
+      return host;
+    }
+
+    function renderSummary(data) {
+      const s = data.summary;
+      document.getElementById("meta-line").textContent =
+        `${data.meta.title} · ${s.generatedAt} · Plan ends ${s.planEnd} · ${data.rows.length} scoped rows`;
+      document.getElementById("foot-rule").textContent = data.meta.statusRule;
+
+      const host = document.getElementById("site-phase-summary");
+      host.innerHTML = "";
+      data.meta.sites.forEach((site) => {
+        host.appendChild(renderPhaseBars(site, s.bySitePhase[site] || {}, data.meta.phases));
+      });
+
+      document.getElementById("open-q-count").textContent = s.openQuestionsCount;
+      const oq = document.getElementById("open-q-list");
+      oq.innerHTML = s.openQuestions.slice(0, 8).map((q) =>
+        `<li title="${esc(q.question)}">${esc(shortSite(q.site))}: ${esc(trunc(q.question, 70))}</li>`
+      ).join("");
+
+      document.getElementById("blocked-count").textContent = s.blockedCount;
+      document.getElementById("blocked-list").innerHTML = s.blocked.slice(0, 8).map((b) =>
+        `<li>${esc(b.rowJobId || b.title)} — ${esc(trunc(b.title, 50))}</li>`
+      ).join("");
+
+      document.getElementById("overdue-count").textContent = s.overdueCount;
+      document.getElementById("overdue-list").innerHTML = s.overdue.slice(0, 8).map((o) =>
+        `<li>${esc(o.due)} ${esc(o.rowJobId)} — ${esc(trunc(o.title, 45))}</li>`
+      ).join("");
+    }
+
+    function esc(s) {
+      if (!s) return "";
+      const d = document.createElement("div");
+      d.textContent = s;
+      return d.innerHTML;
+    }
+    function trunc(s, n) { return s && s.length > n ? s.slice(0, n) + "…" : (s || ""); }
+    function shortSite(s) { return s.includes("Limousines") ? "Limo" : "Yacht"; }
+
+    function linkCell(url, label) {
+      if (!url) return "";
+      const href = url.startsWith("http") ? url : "";
+      if (href) return `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(label || url)}</a>`;
+      return esc(url);
+    }
+
+    function applyFilters() {
+      const fs = document.getElementById("f-site").value;
+      const fp = document.getElementById("f-phase").value;
+      const fw = document.getElementById("f-work").value;
+      const fpr = document.getElementById("f-priority").value;
+      const fst = document.getElementById("f-status").value;
+      const q = document.getElementById("f-search").value.trim().toLowerCase();
+
+      const rows = DATA.rows.filter((r) => {
+        if (fs && r.site !== fs) return false;
+        if (fp && r.phase !== fp) return false;
+        if (fw && r.workType !== fw) return false;
+        if (fpr && r.priority !== fpr) return false;
+        if (fst && r.status !== fst) return false;
+        if (q) {
+          const blob = [r.site, r.tab, r.rowJobId, r.title, r.url, r.cluster, r.owner, r.notes].join(" ").toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("result-count").innerHTML =
+        `<span class="pill">${rows.length} rows</span>` +
+        `<span class="pill" style="color:var(--done)">${rows.filter((r) => !isRemaining(r.status)).length} done/in progress</span>` +
+        `<span class="pill" style="color:var(--remain)">${rows.filter((r) => isRemaining(r.status)).length} remaining</span>`;
+
+      const tbody = document.getElementById("tbody");
+      tbody.innerHTML = rows.map((r) => `
+        <tr>
+          <td>${esc(shortSite(r.site))}</td>
+          <td>${esc(r.tab.replace(" Topical Map", ""))}</td>
+          <td>${esc(r.rowJobId)}</td>
+          <td title="${esc(r.title)}">${esc(trunc(r.title, 48))}</td>
+          <td>${linkCell(r.url, trunc(r.url, 36))}</td>
+          <td>${esc(r.workType)}</td>
+          <td title="${esc(r.cluster)}">${esc(trunc(r.cluster, 24))}</td>
+          <td>${esc(r.priority)}</td>
+          <td>${esc(r.phase)}</td>
+          <td class="st-${(r.status || "").replace(/\s/g, "-")}">${esc(r.status)}</td>
+          <td>${esc(r.owner)}</td>
+          <td title="${esc(r.dependsOn)}">${esc(trunc(r.dependsOn, 20))}</td>
+          <td title="${esc(r.blockingQuestion)}">${esc(trunc(r.blockingQuestion, 24))}</td>
+          <td>${esc(r.due || "")}</td>
+          <td>${linkCell(r.stagingUrl, "staging")}</td>
+          <td>${linkCell(r.liveUrl, "live")}</td>
+        </tr>`).join("");
+    }
+
+    function initFilters(data) {
+      const rows = data.rows;
+      fillSelect(document.getElementById("f-site"), data.meta.sites, "All sites");
+      fillSelect(document.getElementById("f-phase"), data.meta.phases, "All phases");
+      fillSelect(document.getElementById("f-work"), uniq(rows.map((r) => r.workType)), "All types");
+      fillSelect(document.getElementById("f-priority"), uniq(rows.map((r) => r.priority)), "All priorities");
+      fillSelect(document.getElementById("f-status"), uniq(rows.map((r) => r.status)), "All statuses");
+      ["f-site", "f-phase", "f-work", "f-priority", "f-status", "f-search"].forEach((id) => {
+        document.getElementById(id).addEventListener(id === "f-search" ? "input" : "change", applyFilters);
+      });
+    }
+
+    fetch("data.json")
+      .then((r) => r.json())
+      .then((data) => {
+        DATA = data;
+        renderSummary(data);
+        initFilters(data);
+        applyFilters();
+      })
+      .catch((e) => {
+        document.getElementById("meta-line").textContent = "Failed to load data.json — run scripts/build_data.py first.";
+        console.error(e);
+      });
+  </script>
+</body>
+</html>

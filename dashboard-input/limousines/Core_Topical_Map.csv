@@ -1,0 +1,246 @@
+Parent,Child,Processed H1 (optional),URL (optional),Status (node type),Status (publication),Owner,Staging URL,Live URL,Last updated (Dubai),Notes / [CONFIRM] open,Priority,Basis [layer]
+—,Limo Rental Dubai (Homepage),Dubai's #1 Limo Rental Service (live H1),/,CORE - Quality Node,Live,,,https://limousines.ae/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 21 Nov 2026. HTTP status not checked. PROTECTED: no direct edits. Root node for the central entity (limo rental Dubai). '#1' claim is unverifiable [CONFIRM keep].",P1,[Verified] live sitemap
+—,Chauffeur Service,Chauffeur Service in Dubai,/chauffeur-service-dubai/,CORE - Quality Node,Live,,,https://limousines.ae/chauffeur-service-dubai/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 23 Aug 2026. HTTP status not checked. Hub for chauffeur-by-city pages. Oldest money page in the sitemap; refresh due.",P1,[Verified] live sitemap
+—,Limo Service by City (Locations hub),Limousine and Chauffeur Service Across the UAE,/locations/,CORE candidate - Quality Node,Planned,,,,,Menu parent 'Locations' currently links to '#'. A hub gives the 13 city pages one parent and one internal-link target. Validate vs homepage before building.,P2,[Verified] menu placeholder; [Our methodology]
+—,Occasions and Events,"Our Services (live H1, split across two H1 tags)",/services/,CORE - Quality Node,Live,,,https://limousines.ae/services/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 30 Sep 2025. HTTP status not checked. Hub has no intro copy, a double H1, and two cards without links (Airport, City Night Tour). Rewrite as the occasions hub.",P1,[Verified] live sitemap
+—,Airport and City Transfers,Airport Transfer Dubai,/services/airport-transfer-dubai/,CORE - Quality Node,Live,,,https://limousines.ae/services/airport-transfer-dubai/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 17 Oct 2026. HTTP status not checked. Hub for airport + intercity transfers.",P1,[Verified] live sitemap
+—,Corporate and Business,Corporate Limo Service in Dubai,/services/corporate-limo-dubai/,CORE - Quality Node,Live,,,https://limousines.ae/services/corporate-limo-dubai/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 15 Oct 2026. HTTP status not checked. Blog /blog/corporate-limousine-service-in-dubai/ targets the same query (see Questions for Syed).",P1,[Verified] live sitemap
+—,Limo Tours,Dubai City Tours in a Limo,/services/dubai-city-tours-in-limo/,CORE - Quality Node,Live,,,https://limousines.ae/services/dubai-city-tours-in-limo/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 15 Oct 2026. HTTP status not checked.",P2,[Verified] live sitemap
+—,Fleet and Vehicle Types,Our Limo Fleet,/limo-fleet/,CORE - Quality Node,Live,,,https://limousines.ae/limo-fleet/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 02 Jun 2026. HTTP status not checked. Fleet hub links 24 PDPs. No vehicle-type category pages exist between hub and PDPs (gap).",P1,[Verified] live sitemap
+—,Limo by Capacity,Limo Rental by Group Size in Dubai,/limo-by-capacity-dubai/,CORE candidate - Quality Node,Planned,,,,,Mirrors the Mala Yachts capacity hub. Needs confirmed seat count per vehicle [CONFIRM].,P2,[Our methodology] yacht capacity pattern
+—,Limo Prices and Durations,Limo Rental Prices in Dubai,/limo-rental-prices-dubai/,CORE candidate - Quality Node,Blocked - rate card,,,,,High commercial intent ('limo price dubai'). Blocked until one owner-confirmed rate card exists (audit found 6 rate contradictions).,P1,[Verified] audit pricing conflicts
+—,Add-ons and Extras,Limo Add-ons and Extras in Dubai,/limo-add-ons-dubai/,Core candidate - Validate,Planned,,,,,"Only if Mala confirms which extras are sold (decoration, red carpet, photographer, child seats).",P3,[External research] competitor feature lists
+
+Added 26 Nov 2026 (crawl + new competitors)
+Airport and City Transfers,Inter-Emirates Transfers,Inter-Emirates Chauffeur Transfers,/inter-emirates-transfer/,CANDIDATE - Quality Node,Planned,,,,,"Hub for Dubai to Abu Dhabi, Sharjah, Ajman and RAK route pages. Dubai Limousine has this page. 'dubai to abu dhabi' has 4,400 searches/month (DataForSEO, 26 Nov 2026).",P2,[External research] dubailimousine.ae; [Verified] demand
+Airport and City Transfers,Ajman to Dubai and Sharjah Airport Transfer,Ajman to Dubai and Sharjah Airport Transfers,/ajman-to-dubai-airport-transfer/,CANDIDATE,Planned,,,,,"Renamed 26 Nov after review (was 'Ajman Airport Transfers', /ajman-airport-transfer/). Ajman has no passenger airport: never write 'Ajman Airport'. Page covers Ajman pickups to DXB and Sharjah Airport [CONFIRM DWC]. Las Vegas Limo DXB has an airport page per emirate.",P2,[External research] lasvegaslimodxb.ae
+Airport and City Transfers,Al Ain Airport Transfers,Al Ain Airport Transfers,/al-ain-airport-transfer/,CANDIDATE,Planned,,,,,Same per-emirate airport pattern. [CONFIRM] Al Ain pickups.,P3,[External research] lasvegaslimodxb.ae
+Occasions and Events,Night Club Limo,Night Out and Club Limo in Dubai,/services/night-club-limo-dubai/,VALIDATE,Planned,,,,,"Dubai Limousine has a night club page. Family-safe wording, no alcohol.",P3,[External research] dubailimousine.ae
+Occasions and Events,Concert Limo,Concert Limo in Dubai and Abu Dhabi,/services/concert-limo/,VALIDATE,Planned,,,,,Dubai Limousine has a concerts page; F1 weekend has after-race concerts.,P3,[External research] dubailimousine.ae
+Occasions and Events,Film and Photo Shoot,Limo Hire for Film and Photo Shoots,/services/film-photo-shoot-limo/,VALIDATE,Planned,,,,,Dubai Limousine has this page.,P3,[External research] dubailimousine.ae
+Fleet and Vehicle Types,Bus Rental,Bus Rental with Driver,,ON HOLD,Blocked - partner,,,,,"Real demand: 'bus rental sharjah' 590/mo, 'bus rental abu dhabi' 390/mo (DataForSEO, 26 Nov 2026). Mala has no coaches. Blocked on Syed (Questions tab: bus partner). Don't use Sprinter pages as a bus substitute.",—,[Verified] demand
+
+—,Chauffeur Service,Chauffeur Service in Dubai,/chauffeur-service-dubai/,CORE,Live,,,https://limousines.ae/chauffeur-service-dubai/,26 Nov 2026 (Dubai),Parent of the rows below.,P1,[Verified] live sitemap
+Chauffeur Service,Abu Dhabi,Chauffeur Service in Abu Dhabi,/chauffeur-service-abu-dhabi/,CHILD - Quality Node,Live,,,https://limousines.ae/chauffeur-service-abu-dhabi/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 17 Oct 2026. HTTP status not checked. Priority city.",P1,[Verified] live sitemap
+Chauffeur Service,Sharjah,Chauffeur Service in Sharjah,/chauffeur-service-sharjah/,CHILD - Quality Node,Live,,,https://limousines.ae/chauffeur-service-sharjah/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 19 Oct 2026. HTTP status not checked. Priority city.",P1,[Verified] live sitemap
+Chauffeur Service,Ajman,Chauffeur Service in Ajman,/chauffeur-service-in-ajman/,CHILD - Quality Node,Live,,,https://limousines.ae/chauffeur-service-in-ajman/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 17 Oct 2026. HTTP status not checked. Priority city. Phase 2: content rewrite (was copying Abu Dhabi). Slug pattern differs ('-in-ajman').",P1,[Verified] live sitemap
+Chauffeur Service,Umm Al Quwain,Chauffeur Service in Umm Al Quwain,/chauffeur-service-in-umm-al-quwain/,CHILD,Live,,,https://limousines.ae/chauffeur-service-in-umm-al-quwain/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 19 Oct 2026. HTTP status not checked.",P3,[Verified] live sitemap
+Chauffeur Service,Ras Al Khaimah,Chauffeur Service in Ras Al Khaimah,/chauffeur-service-ras-al-khaimah/,CHILD,Live,,,https://limousines.ae/chauffeur-service-ras-al-khaimah/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 14 Nov 2026. HTTP status not checked.",P3,[Verified] live sitemap
+Chauffeur Service,Al Ain,Chauffeur Service in Al Ain,/chauffeur-service-al-ain/,CANDIDATE,Planned,,,,,Limo page exists for Al Ain but no chauffeur page. Pilot & Car and Glide Limo both have one.,P3,"[External research] pilotandcar.ae, glidelimo.com"
+Chauffeur Service,Fujairah,Chauffeur Service in Fujairah,/chauffeur-service-fujairah/,CANDIDATE,Planned,,,,,Homepage claims 'all seven Emirates' but Fujairah has no page [CONFIRM service area].,P3,[Verified] homepage claim
+Chauffeur Service,Hourly Chauffeur,Hourly Chauffeur Service in Dubai,Same page,SUBTOPIC,,,,,,Section on hub.,,"[External research] SIXT, Blacklane hourly"
+Chauffeur Service,Full-Day Chauffeur,Full-Day Chauffeur Hire in Dubai,Same page,SUBTOPIC,,,,,,10-hour rates on homepage [CONFIRM].
+Chauffeur Service,Monthly Chauffeur,Monthly Chauffeur Service in Dubai,/monthly-chauffeur-service-dubai/,CANDIDATE,Planned,,,,,Only if offered [CONFIRM]. Swvl and others target monthly chauffeur.,P3,[External research] swvl.com
+Chauffeur Service,Car with Driver,Rent a Car with Driver in Dubai,/rent-a-car-with-driver-dubai/,VALIDATE - Quality Node,Planned,,,,,"All 4 local chauffeur competitors have this page (Pilot & Car, Glide, Luxury Ride, White Line). Homepage already has the H2. Check SERP overlap with chauffeur-service-dubai before building; option is a section, not a page.",P2,[External research] 4 competitors; [Koray's framework] avoid same-intent duplicates
+Chauffeur Service,Personal Driver,Personal Driver Service in Dubai,—,SUBTOPIC
+Chauffeur Service,Female Chauffeur,Female Chauffeur Service in Dubai,—,SUBTOPIC,,,,,,Only if available [CONFIRM]. Blacklane promotes male and female chauffeurs.
+Chauffeur Service,Multilingual Chauffeur,Multilingual Chauffeurs,—,SUBTOPIC,,,,,,[CONFIRM] languages spoken.
+Chauffeur Service,Rolls-Royce with Chauffeur,Rolls-Royce with Chauffeur in Dubai,/rolls-royce-ghost/,CROSS-LINK,,,,,,Optimise the PDP for this query instead of a new page (Pilot & Car has a dedicated page).
+Chauffeur Service,Mercedes with Driver,Mercedes S-Class with Driver in Dubai,/mercedes-benz-s-class/,CROSS-LINK,,,,,,Optimise PDP.
+
+—,Limo Rental by City,Limo Rental Across the UAE,/locations/,CORE,,,,,,Parent of rows below (hub candidate above).
+Limo Rental by City,Dubai,Limo Rental Dubai,/,Same page,Live,,,https://limousines.ae/,26 Nov 2026 (Dubai),Homepage owns Dubai. Never create /limo-rental-dubai/.,P1,[Verified]
+Limo Rental by City,Abu Dhabi,Limo Rental Abu Dhabi,/limo-rental-abu-dhabi/,CHILD - Quality Node,Live,,,https://limousines.ae/limo-rental-abu-dhabi/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 21 Nov 2026. HTTP status not checked. PROTECTED: no direct edits.",P1,[Verified] live sitemap
+Limo Rental by City,Sharjah,Limo Rental Sharjah,/limo-rental-sharjah/,CHILD - Quality Node,Live,,,https://limousines.ae/limo-rental-sharjah/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 21 Nov 2026. HTTP status not checked. Priority city.",P1,[Verified] live sitemap
+Limo Rental by City,Ajman,Limo Rental Ajman,/limo-rental-ajman/,CHILD - Quality Node,Live,,,https://limousines.ae/limo-rental-ajman/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 19 Oct 2026. HTTP status not checked. PROTECTED: no direct edits. Never claim an 'Ajman Airport' pickup.",P1,[Verified] live sitemap
+Limo Rental by City,Ras Al Khaimah,Limo Rental Ras Al Khaimah,/limo-rental-ras-al-khaimah/,CHILD,Live,,,https://limousines.ae/limo-rental-ras-al-khaimah/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 14 Nov 2026. HTTP status not checked.",P3,[Verified] live sitemap
+Limo Rental by City,Umm Al Quwain,Limo Rental Umm Al Quwain,/limo-rental-umm-al-quwain/,CHILD,Live,,,https://limousines.ae/limo-rental-umm-al-quwain/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 19 Oct 2026. HTTP status not checked.",P3,[Verified] live sitemap
+Limo Rental by City,Al Ain,Limo Rental Al Ain,/limo-rental-al-ain/,CHILD,Live,,,https://limousines.ae/limo-rental-al-ain/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 19 Oct 2026. HTTP status not checked.",P3,[Verified] live sitemap
+Limo Rental by City,Fujairah,Limo Rental Fujairah,/limo-rental-fujairah/,CANDIDATE,Planned,,,,,[CONFIRM] service area (homepage says all seven Emirates).,P3,[Verified] homepage claim
+Limo Rental by City,City pair rule,limo-rental-[city] vs chauffeur-service-[city],—,RULE,,,,,,"Proposed: limo-rental pages own stretch/Hummer/party/occasion intent; chauffeur-service pages own sedan/SUV hourly, business and transfer intent. Cross-link once each way. See Questions for Syed row 1.",,[Koray's framework] one intent per node
+
+Limo Rental by City,Abu Dhabi,Limo Rental Abu Dhabi,/limo-rental-abu-dhabi/,CORE,,,,,,Priority city cluster (rows below).
+Abu Dhabi,Abu Dhabi Airport,Abu Dhabi Airport Transfer (Zayed International),/abu-dhabi-airport-transfer/,CANDIDATE - Quality Node,Planned,,,,,Glide and Pilot & Car have AD airport pages. Live blog on AD airport terminals is the donor.,P1,"[External research] glidelimo.com, pilotandcar.ae"
+Abu Dhabi,Abu Dhabi City Tour,Abu Dhabi City Tour by Limo,/abu-dhabi-city-tour-limo/,CANDIDATE,Planned,,,,,Blog 'explore Abu Dhabi in 1 day' is the donor.,P2,"[External research] pilotandcar.ae, glidelimo.com"
+Abu Dhabi,F1 Abu Dhabi,Formula 1 Chauffeur Service Abu Dhabi,/services/formula-1-chauffeur-service-abu-dhabi/,CROSS-LINK,Live,,,https://limousines.ae/services/formula-1-chauffeur-service-abu-dhabi/,26 Nov 2026 (Dubai),Listed in sitemap 26 Nov 2026,,[Verified]
+Abu Dhabi,Wedding Limo Abu Dhabi,Wedding Limo in Abu Dhabi,Same page,SUBTOPIC,,,,,,Section on city page first.
+Abu Dhabi,Prom and Graduation Abu Dhabi,Prom and Graduation Limo in Abu Dhabi,Same page,SUBTOPIC,,,,,,June peak; June 2026 audit found the AD page had no prom/graduation copy.
+Abu Dhabi,Corporate Abu Dhabi,Corporate Chauffeur in Abu Dhabi (ADNEC events),Same page,SUBTOPIC
+Abu Dhabi,Dubai to Abu Dhabi,Dubai to Abu Dhabi Chauffeur Transfer,/dubai-to-abu-dhabi-chauffeur/,CROSS-LINK,,,,,,See Transfers block.
+
+Limo Rental by City,Sharjah,Limo Rental Sharjah,/limo-rental-sharjah/,CORE,,,,,,Priority city cluster.
+Sharjah,Sharjah Airport,Sharjah Airport Transfer,/sharjah-airport-transfer/,CANDIDATE,Planned,,,,,[CONFIRM] SHJ pickups offered.,P2,[External research] glidelimo.com
+Sharjah,Wedding Limo Sharjah,Wedding Limo in Sharjah,Same page,SUBTOPIC
+Sharjah,Sharjah rules,What guests should know in Sharjah,Same page,SUBTOPIC,,,,,,Content constraint: Sharjah has stricter public decency and alcohol rules; party copy must stay family-safe [CONFIRM wording].
+Limo Rental by City,Ajman,Limo Rental Ajman,/limo-rental-ajman/,CORE,,,,,,Priority city (protected page).
+Ajman,Wedding and Party Limo Ajman,Wedding and Party Limo in Ajman,Same page,SUBTOPIC
+Ajman,Ajman to Dubai Airport,Ajman to Dubai Airport Transfer,Same page,SUBTOPIC,,,,,,Ajman has no commercial passenger airport; pickups go to DXB/SHJ.
+Limo Rental by City,Ras Al Khaimah,Limo Rental RAK,/limo-rental-ras-al-khaimah/,CORE
+Ras Al Khaimah,RAK Airport,RAK Airport Transfer,Same page,SUBTOPIC,,,,,,[CONFIRM] offered.
+Ras Al Khaimah,Jebel Jais Day Trip,Jebel Jais Day Trip with Chauffeur,Same page,SUBTOPIC
+
+Limo Rental by City,Dubai Areas,Limo Service by Dubai Area,—,OUTER / CANDIDATE,,,,,,"White Line has 5 area pages (Downtown, Marina, Palm, DIFC, Business Bay). Build only with unique local content (venues, drop-off points, traffic); otherwise doorway risk.",P3,[External research] wllimo.com
+Dubai Areas,Dubai Marina,Limo Service in Dubai Marina,/limo-service-dubai-marina/,VALIDATE,Planned,,,,,Validate with search volume first.,P3,[External research] wllimo.com
+Dubai Areas,Downtown Dubai,Limo Service in Downtown Dubai,/limo-service-downtown-dubai/,VALIDATE,Planned,,,,,Validate with search volume first.,P3,[External research] wllimo.com
+Dubai Areas,Palm Jumeirah,Limo Service in Palm Jumeirah,/limo-service-palm-jumeirah/,VALIDATE,Planned,,,,,Validate with search volume first.,P3,[External research] wllimo.com
+Dubai Areas,Business Bay,Limo Service in Business Bay,/limo-service-business-bay/,VALIDATE,Planned,,,,,Validate with search volume first.,P3,[External research] wllimo.com
+Dubai Areas,DIFC,Limo Service in DIFC,/limo-service-difc/,VALIDATE,Planned,,,,,Validate with search volume first.,P3,[External research] wllimo.com
+Dubai Areas,JBR,Limo Service in JBR,/limo-service-jbr/,VALIDATE,Planned,,,,,Validate with search volume first.,P3,[External research] wllimo.com
+Dubai Areas,Deira,Limo Service in Deira,/limo-service-deira/,VALIDATE,Planned,,,,,Validate with search volume first.,P3,[External research] wllimo.com
+
+—,Occasions and Events,Occasions and Events,/services/,CORE,,,,,,Parent of rows below.
+Occasions and Events,Wedding,Wedding Limo Service in Dubai,/services/wedding-limo-services/,CORE - Quality Node,Live,,,https://limousines.ae/services/wedding-limo-services/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 15 Oct 2026. HTTP status not checked.",P1,[Verified] live sitemap
+Occasions and Events,Prom Night,Prom Night Limo in Dubai,/services/prom-night-limo/,CORE - Quality Node,Live,,,https://limousines.ae/services/prom-night-limo/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 15 Oct 2026. HTTP status not checked. Peak in June.",P1,[Verified] live sitemap
+Occasions and Events,Graduation,Graduation Limo in Dubai,/services/graduation-limo-dubai/,CANDIDATE - Quality Node,Planned,,,,,June 2026 audit: 'graduation' appears nowhere on the site; competitors rank for it. Option: retitle prom page 'Prom and Graduation Limo' instead [CONFIRM].,P1,[Verified] June 2026 audit
+Occasions and Events,Party,Party Limo Service in Dubai,/services/party-limo-services/,CORE - Quality Node,Live,,,https://limousines.ae/services/party-limo-services/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 19 Oct 2026. HTTP status not checked.",P1,[Verified] live sitemap
+Occasions and Events,Special Occasion,Special Occasion Limo Service in Dubai,/services/special-occasion-limo-services/,CORE - Quality Node,Live,,,https://limousines.ae/services/special-occasion-limo-services/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 19 Oct 2026. HTTP status not checked.",P2,[Verified] live sitemap
+Occasions and Events,Birthday,Birthday Limo in Dubai,/services/birthday-limo-dubai/,CANDIDATE - Quality Node,Planned,,,,,Dubai Exotic Limo and Airssist list birthday as an occasion. No birthday page on limousines.ae.,P1,"[External research] dubaiexoticlimo.ae, airssist.com"
+Occasions and Events,Bachelor and Bachelorette,Bachelorette and Bachelor Party Limo in Dubai,/services/bachelorette-limo-dubai/,CANDIDATE,Planned,,,,,Live blog 'bachelorette party ideas in Dubai' is the donor.,P2,[Verified] blog exists
+Occasions and Events,New Year's Eve,NYE Chauffeur Service Dubai,/services/nye-chauffeur-service-dubai/,SEASONAL - Quality Node,Live,,,https://limousines.ae/services/nye-chauffeur-service-dubai/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 19 Oct 2026. HTTP status not checked. Refresh before 31 Dec.",P1,[Verified] live sitemap
+Occasions and Events,Formula 1,Formula 1 Chauffeur Service Abu Dhabi,/services/formula-1-chauffeur-service-abu-dhabi/,SEASONAL - Quality Node,Live,,,https://limousines.ae/services/formula-1-chauffeur-service-abu-dhabi/,26 Nov 2026 (Dubai),"Listed in sitemap 26 Nov 2026, lastmod 17 Nov 2026. HTTP status not checked.",P1,[Verified] live sitemap
+Occasions and Events,Sporting Events,Limo Service for Sporting Events in Dubai,/services/sporting-event-limo-dubai/,OUTER / CANDIDATE,Planned,,,,,"Dubai World Cup, golf and tennis weeks. Dubai Exotic Limo lists sporting events; Airssist lists 'day at the races'.",P3,[External research]
+Occasions and Events,Concerts and Shows,Limo to Concerts and Shows in Dubai,—,SUBTOPIC,,,,,,Arenas and opera house [CONFIRM venue-naming rule].
+Occasions and Events,Seasonal,Seasonal Limo Bookings in the UAE,—,OUTER,,,,,,"UAE National Day, Eid, Valentine's, Ramadan, Christmas, Diwali. Sections on Special Occasion page first; standalone only where volume justifies."
+Seasonal,Eid,Eid Limo and Chauffeur Service,/services/eid-chauffeur-service/,SEASONAL CANDIDATE,Planned,,,,,,P3
+Seasonal,Valentine's Day,Valentine's Day Limo in Dubai,/services/valentines-limo-dubai/,SEASONAL CANDIDATE,Planned,,,,,,P3
+Seasonal,UAE National Day,UAE National Day Limo and Chauffeur,—,SEASONAL / SUBTOPIC
+Seasonal,Ramadan,Ramadan Iftar and Suhoor Chauffeur Service,—,SEASONAL / SUBTOPIC
+
+Occasions and Events,Wedding,Wedding Limo Service in Dubai,/services/wedding-limo-services/,CORE,,,,,,Children below.
+Wedding,Bridal Car,Bridal Car Hire in Dubai,—,SUBTOPIC
+Wedding,Wedding Car Decoration,Wedding Car Decoration,—,SUBTOPIC,,,,,,[CONFIRM] flowers/ribbons offered.
+Wedding,Wedding Guest Transport,Wedding Guest Transport (Sprinter and V-Class),—,SUBTOPIC,,,,,,Cross-link Sprinter and V-Class PDPs.
+Wedding,Groom Arrival,Groom Arrival Car,—,SUBTOPIC
+Wedding,Rolls-Royce Wedding Car,Rolls-Royce Wedding Car in Dubai,—,SUBTOPIC,,,,,,Cross-link /rolls-royce-ghost/.
+Wedding,Wedding Photoshoot Car,Wedding Photoshoot Car Hire,—,SUBTOPIC
+Wedding,Engagement,Engagement Limo in Dubai,—,SUBTOPIC
+Wedding,Henna and Mehndi Night,Henna and Mehndi Night Transport,—,SUBTOPIC,,,,,,Cultural subtopic; large South Asian and Arab wedding market.
+Wedding,Zaffa and Baraat Arrival,Zaffa and Baraat Arrival Cars,—,SUBTOPIC,,,,,,Cultural subtopic.
+Wedding,Wedding Package,Wedding Limo Packages,—,SUBTOPIC,,,,,,Coordinate with prices hub.
+
+Occasions and Events,Prom Night,Prom Night Limo in Dubai,/services/prom-night-limo/,CORE
+Prom Night,Group Prom Limo,Group Prom Limo Hire,—,SUBTOPIC
+Prom Night,Parent Safety,Prom Limo Safety for Parents,—,SUBTOPIC,,,,,,June audit: competitors have a parent-safety section; Mala does not.
+Prom Night,School Pickup,Prom Pickup from School or Home,—,SUBTOPIC
+Prom Night,Cost per Student,Prom Limo Cost per Student,—,SUBTOPIC,,,,,,Needs rate card [CONFIRM].
+Prom Night,Graduation,Graduation Limo,—,SUBTOPIC,,,,,,Child page candidate above.
+
+Occasions and Events,Party,Party Limo Service in Dubai,/services/party-limo-services/,CORE
+Party,Birthday,Birthday Limo in Dubai,—,SUBTOPIC,,,,,,Child page candidate above.
+Party,Kids Birthday,Kids Birthday Limo Ride,—,SUBTOPIC,,,,,,"[CONFIRM] policy for minors (adult on board, child seats)."
+Party,Hen Party,Hen Party Limo,—,SUBTOPIC,,,,,,Another term for bachelorette (UK guests).
+Party,Bachelor Party,Bachelor Party Limo,—,SUBTOPIC
+Party,Girls Night Out,Girls Night Out Limo,—,SUBTOPIC
+Party,Night Out,Night Out Limo in Dubai,—,SUBTOPIC
+Party,Party Bus,Party Bus / Sprinter Limo,—,SUBTOPIC,,,,,,Cross-link fleet party bus candidate.
+
+Occasions and Events,Special Occasion,Special Occasion Limo Service,/services/special-occasion-limo-services/,CORE
+Special Occasion,Anniversary,Anniversary Limo Ride,—,SUBTOPIC
+Special Occasion,Proposal,Proposal Limo Ride,—,SUBTOPIC,,,,,,Cross-link Mala Yachts proposal page.
+Special Occasion,Date Night,Date Night Limo,—,SUBTOPIC
+Special Occasion,Surprise Pickup,Surprise Limo Pickup,—,SUBTOPIC
+Special Occasion,Welcome Home Baby,Welcome Home Baby Limo,—,SUBTOPIC,,,,,,Validate demand.
+Special Occasion,Retirement and Farewell,Farewell Limo Ride,—,SUBTOPIC
+
+—,Airport and City Transfers,Airport Transfer Dubai,/services/airport-transfer-dubai/,CORE,,,,,,Children below.
+Airport and City Transfers,DXB,Dubai International Airport (DXB) Limo Transfer,Same page,Same page,,,,,,Two live blogs support this page (see Outer map).
+Airport and City Transfers,DWC,Al Maktoum Airport (DWC) Transfer,/services/al-maktoum-airport-transfer/,CANDIDATE,Planned,,,,,Homepage mentions DWC. White Line has a dedicated DWC page. DWC traffic grows as airlines move.,P2,[External research] wllimo.com
+Airport and City Transfers,Abu Dhabi Airport,Abu Dhabi Airport Transfer,/abu-dhabi-airport-transfer/,CROSS-LINK,,,,,,Row in Abu Dhabi block.
+Airport and City Transfers,Sharjah Airport,Sharjah Airport Transfer,/sharjah-airport-transfer/,CROSS-LINK,,,,,,Row in Sharjah block.
+Airport and City Transfers,Meet and Greet,Airport Meet and Greet Limo,—,SUBTOPIC,,,,,,[CONFIRM] name board and arrivals-hall meeting.
+Airport and City Transfers,Flight Tracking and Waiting Time,Flight Tracking and Free Waiting Time,—,SUBTOPIC,,,,,,Blacklane gives 1 hour free waiting. [CONFIRM] Mala's policy.
+Airport and City Transfers,VIP Arrival,VIP Airport Arrival by Limo,—,SUBTOPIC
+Airport and City Transfers,Point-to-Point,Point-to-Point Chauffeur Transfers in Dubai,/services/point-to-point-transfer-dubai/,VALIDATE,Planned,,,,,White Line has it.,P3,[External research] wllimo.com
+Airport and City Transfers,Dubai to Abu Dhabi,Dubai to Abu Dhabi Chauffeur Transfer,/dubai-to-abu-dhabi-chauffeur/,CANDIDATE - Quality Node,Planned,,,,,"Blacklane, White Line and Headout target this route. Supports the Abu Dhabi push.",P1,"[External research] blacklane.com, wllimo.com, headout.com"
+Airport and City Transfers,Abu Dhabi to Dubai,Abu Dhabi to Dubai Transfer,Same page,Same page
+Airport and City Transfers,Dubai to Sharjah,Dubai to Sharjah Chauffeur Transfer,/dubai-to-sharjah-transfer/,VALIDATE,Planned,,,,,Supports Sharjah push.,P2,[Our methodology]
+Airport and City Transfers,Dubai to Ras Al Khaimah,Dubai to RAK Chauffeur Transfer,/dubai-to-ras-al-khaimah-transfer/,VALIDATE,Planned,,,,,,P3
+Airport and City Transfers,Dubai to Al Ain,Dubai to Al Ain Chauffeur Transfer,/dubai-to-al-ain-transfer/,VALIDATE,Planned,,,,,,P3
+Airport and City Transfers,Hotel Transfers,Hotel Transfers by Limo,—,SUBTOPIC
+Airport and City Transfers,Cruise Terminal,Cruise Terminal Transfers in Dubai and Abu Dhabi,/services/cruise-terminal-transfer/,CANDIDATE,Planned,,,,,Cruise season Nov-Apr. SIXT mentions the cruise terminal.,P2,[External research] sixt.com
+Airport and City Transfers,Yacht Marina Transfer,Limo Transfer to Your Yacht in Dubai,/services/yacht-marina-limo-transfer/,CANDIDATE,Planned,,,,,Cross-brand: pairs with Mala Yachts 'VIP Transfers' row (yacht sheet). Blog 'luxury travel from limousines to yachts' is the donor.,P2,[Our methodology] cross-brand
+Airport and City Transfers,Dubai to Muscat,Dubai to Muscat Transfer,—,ON HOLD,,,,,,Do not build. No Oman service page exists and an Oman page was rejected in the Sep 2026 audit review [CONFIRM if ever offered].,,[Verified] earlier decision
+
+—,Corporate and Business,Corporate Limo Service in Dubai,/services/corporate-limo-dubai/,CORE,,,,,,Children below.
+Corporate and Business,Executive Chauffeur,Executive Chauffeur Service,Same page,SUBTOPIC
+Corporate and Business,Roadshow,Roadshow Chauffeur Service in Dubai,/services/roadshow-chauffeur-dubai/,OUTER / CANDIDATE,Planned,,,,,"Airssist sells 'financial roadshow' limo. Global players (Carey, EmpireCLS) build roadshow pages.",P3,[External research] airssist.com
+Corporate and Business,Exhibitions and Conferences,Exhibition and Conference Chauffeur in Dubai and Abu Dhabi,/services/exhibition-chauffeur-dubai/,CANDIDATE - Quality Node,Planned,,,,,"Peaks: GITEX, Gulfood, Dubai Airshow, ADIPEC. Venues: Dubai World Trade Centre, Expo City, ADNEC.",P2,[External research] SIXT 'trade fairs'
+Corporate and Business,VIP and Delegations,VIP and Delegation Transport,—,SUBTOPIC
+Corporate and Business,Event Shuttle,Corporate Event Shuttle (Sprinter),—,SUBTOPIC
+Corporate and Business,Corporate Accounts,Corporate Account Chauffeur Service,—,SUBTOPIC,,,,,,[CONFIRM] invoicing and account terms.
+Corporate and Business,Business Meetings,Business Meeting Transfers,—,SUBTOPIC,,,,,,Blog 'VIP business meeting in Dubai' is the donor.
+Corporate and Business,Hotel and Concierge Partners,Limo Service for Hotels and Concierge Desks,—,SUBTOPIC,,,,,,B2B angle.
+Corporate and Business,Film and Production,Film and Production Transport,—,SUBTOPIC,,,,,,Validate.
+
+—,Limo Tours,Dubai City Tours in a Limo,/services/dubai-city-tours-in-limo/,CORE,,,,,,Children below.
+Limo Tours,Dubai Night Tour,Dubai Night Tour by Limo,/services/dubai-night-limo-tour/,CANDIDATE,Planned,,,,,Services page shows a 'City Night Tour' card with no link.,P2,[Verified] services page
+Limo Tours,1 Hour Limo Ride,1 Hour Limo Ride in Dubai,/1-hour-limo-ride-dubai/,CANDIDATE - Quality Node,Planned,,,,,"Headout, Thrillophilia, Lokalee and Travelsaga all sell 1-2 hour limo rides; homepage minimum is 1 hour.",P1,[External research] OTA listings
+Limo Tours,2 Hour Limo Ride,2 Hour Limo Ride in Dubai,Same page,SUBTOPIC
+Limo Tours,Abu Dhabi City Tour,Abu Dhabi City Tour by Limo,/abu-dhabi-city-tour-limo/,CROSS-LINK
+Limo Tours,Shopping Tour,Shopping Tour by Limo,—,SUBTOPIC
+Limo Tours,Photo Stops,Dubai Photo Stops by Limo,—,SUBTOPIC
+Limo Tours,Hatta Day Trip,Hatta Day Trip with Chauffeur,—,SUBTOPIC,,,,,,Validate.
+Limo Tours,Desert Safari Pickup,Desert Safari Pickup by Luxury SUV,—,SUBTOPIC,,,,,,[CONFIRM] offered; Mala.ae tours may own this.
+Limo Tours,Sharjah Day Trip,Sharjah Heritage Day Trip,—,SUBTOPIC
+
+—,Fleet and Vehicle Types,Our Limo Fleet,/limo-fleet/,CORE,,,,,,Category pages below sit between the hub and the PDPs.
+Fleet and Vehicle Types,Stretch Limousine,Stretch Limo Rental in Dubai,/stretch-limo-dubai/,CANDIDATE - Quality Node,Planned,,,,,"Category page for Chrysler, Super Chrysler, Chevy and Challenger stretch PDPs.",P1,"[External research] Airssist, OTA listings"
+Fleet and Vehicle Types,Hummer Limo,Hummer Limo Rental in Dubai,/hummer-limo-dubai/,CANDIDATE - Quality Node,Planned,,,,,Single PDP today (/hummer-h2-0-limousine/). Decide: category page or optimise the PDP [CONFIRM how many Hummers].,P1,[External research]
+Fleet and Vehicle Types,SUV Limousine,SUV Limo Rental in Dubai,/suv-limo-dubai/,CANDIDATE - Quality Node,Planned,,,,,"Escalade limo, QX80, Patrol, Armada, Denali 2.0, Asanti and the Panther limos. Largest part of the fleet; no competitor owns 'SUV limo'.",P1,[Verified] product sitemap
+Fleet and Vehicle Types,Pink Limo,Pink Limo in Dubai,/pink-panther-gmc-limousine/,Optimise PDP,,,,,,'Pink limo' is a distinct bachelorette/birthday query. Optimise the Pink Panther PDP first; no new page.
+Fleet and Vehicle Types,Party Bus / Sprinter Limo,Party Bus Rental in Dubai,/party-bus-dubai/,CANDIDATE,Planned,,,,,"VIP Sprinter 16 and Luxury Sprinter 19 [CONFIRM party interior, lights, sound].",P2,[Verified] product sitemap
+Fleet and Vehicle Types,Luxury Sedans,Luxury Sedan with Chauffeur in Dubai,/luxury-sedan-chauffeur-dubai/,VALIDATE,Planned,,,,,"S-Class, Rolls-Royce Ghost.",P3
+Fleet and Vehicle Types,Luxury SUVs,Luxury SUV with Driver in Dubai,/luxury-suv-with-driver-dubai/,VALIDATE,Planned,,,,,"Escalade, Yukon, Prado, Highlander.",P3
+Fleet and Vehicle Types,Vans and MPVs,Van Rental with Driver in Dubai,/van-rental-with-driver-dubai/,CANDIDATE - Quality Node,Planned,,,,,"All 4 local chauffeur competitors have van rental pages. Fleet: V-Class, Kia Carnival, two Sprinters.",P2,[External research] 4 competitors
+Fleet and Vehicle Types,Bus and Coach,Bus Rental with Driver,—,ON HOLD,,,,,,No coaches in the fleet [CONFIRM]. Competitors have bus pages.
+Fleet and Vehicle Types,F550 Big Red,Ford F550 Big Red Limo (28 seats),—,ON HOLD,,,,,,PROTECTED: all F550 content. Not in product sitemap; business confirmation of fleet availability required first.,,[Verified] audit guardrail
+Fleet and Vehicle Types,Limo Types Compared,Limo Types Compared: Which Limo Should You Rent in Dubai?,/limo-types-dubai/,Core supporting page - Quality Node,Planned,,,,,Comparison node linking every category page.,P2,[Our methodology] yacht type comparison pattern
+
+Stretch Limousine,Chrysler Black,Chrysler Black Rental with Chauffeur in Dubai,/chrysler-black/,PDP,Live,,,https://limousines.ae/chrysler-black/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves. Audit: FAQ price mismatch [CONFIRM].,,[Verified] product sitemap
+Stretch Limousine,Super Chrysler Limousine,Super Chrysler Limousine Rental with Chauffeur in Dubai,/super-chrysler-limousine/,PDP,Live,,,https://limousines.ae/super-chrysler-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+Stretch Limousine,Chevy Limousine,Chevy Limousine Rental with Chauffeur in Dubai,/chevy-limousine-dubai/,PDP,Live,,,https://limousines.ae/chevy-limousine-dubai/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+Stretch Limousine,Dodge Challenger SRT Limousine,Dodge Challenger SRT Limousine Rental with Chauffeur in Dubai,/dodge-challenger-srt-limousine/,PDP,Live,,,https://limousines.ae/dodge-challenger-srt-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+
+Hummer Limo,Hummer H2 2.0 Limousine,Hummer H2 2.0 Limousine Rental with Chauffeur in Dubai,/hummer-h2-0-limousine/,PDP,Live,,,https://limousines.ae/hummer-h2-0-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+
+SUV Limousine,Cadillac Escalade Limo,Cadillac Escalade Limo Rental with Chauffeur in Dubai,/cadillac-escalade-limo/,PDP,Live,,,https://limousines.ae/cadillac-escalade-limo/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+SUV Limousine,Infiniti QX80 Limousine,Infiniti QX80 Limousine Rental with Chauffeur in Dubai,/infiniti-qx80-limousine/,PDP,Live,,,https://limousines.ae/infiniti-qx80-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+SUV Limousine,Nissan Patrol Limousine,Nissan Patrol Limousine Rental with Chauffeur in Dubai,/nissan-patrol-limousine/,PDP,Live,,,https://limousines.ae/nissan-patrol-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+SUV Limousine,Nissan Armada Limousine,Nissan Armada Limousine Rental with Chauffeur in Dubai,/nissan-armada-limousine/,PDP,Live,,,https://limousines.ae/nissan-armada-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+SUV Limousine,GMC Denali 2.0 Limousine,GMC Denali 2.0 Limousine Rental with Chauffeur in Dubai,/gmc-denali-2-0-limousine/,PDP,Live,,,https://limousines.ae/gmc-denali-2-0-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+SUV Limousine,GMC Asanti Limousine,GMC Asanti Limousine Rental with Chauffeur in Dubai,/gmc-asanti-limousine/,PDP,Live,,,https://limousines.ae/gmc-asanti-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+SUV Limousine,Black Panther Limousine,Black Panther Limousine Rental with Chauffeur in Dubai,/black-panther-limousine/,PDP,Live,,,https://limousines.ae/black-panther-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+SUV Limousine,White Panther Limousine,White Panther Limousine Rental with Chauffeur in Dubai,/white-panther-limousine/,PDP,Live,,,https://limousines.ae/white-panther-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+SUV Limousine,Pink Panther GMC Limousine,Pink Panther GMC Limousine Rental with Chauffeur in Dubai,/pink-panther-gmc-limousine/,PDP,Live,,,https://limousines.ae/pink-panther-gmc-limousine/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+
+Party Bus / Sprinter Limo,VIP Sprinter 16 Seater,VIP Sprinter 16 Seater Rental with Chauffeur in Dubai,/vip-sprinter-16-seater/,PDP,Live,,,https://limousines.ae/vip-sprinter-16-seater/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+Party Bus / Sprinter Limo,Luxury Sprinter 19 Seater,Luxury Sprinter 19 Seater Rental with Chauffeur in Dubai,/luxury-sprinter-19-seater/,PDP,Live,,,https://limousines.ae/luxury-sprinter-19-seater/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+
+Luxury Sedans,Mercedes-Benz S-Class,Mercedes-Benz S-Class Rental with Chauffeur in Dubai,/mercedes-benz-s-class/,PDP,Live,,,https://limousines.ae/mercedes-benz-s-class/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+Luxury Sedans,Rolls-Royce Ghost,Rolls-Royce Ghost Rental with Chauffeur in Dubai,/rolls-royce-ghost/,PDP,Live,,,https://limousines.ae/rolls-royce-ghost/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+
+Luxury SUVs,Cadillac Escalade,Cadillac Escalade Rental with Chauffeur in Dubai,/cadillac-escalade/,PDP,Live,,,https://limousines.ae/cadillac-escalade/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves. Audit: empty meta description; inverted package pricing [CONFIRM].,,[Verified] product sitemap
+Luxury SUVs,GMC Yukon,GMC Yukon Rental with Chauffeur in Dubai,/gmc-yukon/,PDP,Live,,,https://limousines.ae/gmc-yukon/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+Luxury SUVs,Toyota Prado,Toyota Prado Rental with Chauffeur in Dubai,/toyota-prado/,PDP,Live,,,https://limousines.ae/toyota-prado/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+Luxury SUVs,Toyota Highlander,Toyota Highlander Rental with Chauffeur in Dubai,/toyota-highlander/,PDP,Live,,,https://limousines.ae/toyota-highlander/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+
+Vans and MPVs,Mercedes-Benz V-Class,Mercedes-Benz V-Class Rental with Chauffeur in Dubai,/mercedes-benz-v-class/,PDP,Live,,,https://limousines.ae/mercedes-benz-v-class/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves. Homepage shows AED 199/hr sale price vs 'from AED 399' headline [CONFIRM].,,[Verified] product sitemap
+Vans and MPVs,Kia Carnival,Kia Carnival Rental with Chauffeur in Dubai,/kia-carnival/,PDP,Live,,,https://limousines.ae/kia-carnival/,26 Nov 2026 (Dubai),Listed in product-sitemap.xml 26 Nov 2026 (no lastmod). Add links to the occasion and city pages it serves.,,[Verified] product sitemap
+
+—,Limo by Capacity,Limo Rental by Group Size in Dubai,/limo-by-capacity-dubai/,CORE candidate,,,,,,Children below. Seats per vehicle [CONFIRM].
+Limo by Capacity,Up to 6 guests,Limo for 4 to 6 People in Dubai,/limo-for-6-people-dubai/,Subtopic - Validate,Planned,,,,,Section on capacity hub first; standalone only if volume confirms.,P3,[Our methodology] yacht capacity pattern
+Limo by Capacity,8-10 guests,Limo for 10 People in Dubai,/limo-for-10-people-dubai/,Subtopic - Validate,Planned,,,,,Section on capacity hub first; standalone only if volume confirms.,P2,[Our methodology] yacht capacity pattern
+Limo by Capacity,14-16 guests,Limo for 15 People in Dubai,/limo-for-15-people-dubai/,Subtopic - Validate,Planned,,,,,Section on capacity hub first; standalone only if volume confirms.,P3,[Our methodology] yacht capacity pattern
+Limo by Capacity,18-20 guests,Limo for 20 People in Dubai,/limo-for-20-people-dubai/,Subtopic - Validate,Planned,,,,,Section on capacity hub first; standalone only if volume confirms.,P2,[Our methodology] yacht capacity pattern
+Limo by Capacity,28 guests,Limo for 28 People (F550),—,ON HOLD,,,,,,F550 protected.
+
+—,Limo Prices and Durations,Limo Rental Prices in Dubai,/limo-rental-prices-dubai/,CORE candidate,,,,,,Blocked on rate card.
+Limo Prices and Durations,Hourly Rate,Hourly Limo Rental Rates,—,SUBTOPIC,,,,,,Min 1 hour on homepage [CONFIRM].
+Limo Prices and Durations,Half Day,Half-Day Limo Hire (4-5 hours),—,SUBTOPIC
+Limo Prices and Durations,Full Day,Full-Day Limo Hire (10 hours),—,SUBTOPIC,,,,,,"Homepage: Sedan AED 700, Luxury AED 800, SUV AED 900. Audit: full-day undercuts hourly [CONFIRM]."
+Limo Prices and Durations,Multi-Day,Multi-Day Chauffeur Hire,—,SUBTOPIC
+Limo Prices and Durations,Packages,"Limo Packages (wedding, prom, airport)",—,SUBTOPIC
+Limo Prices and Durations,What Is Included,"What Is Included in the Price (fuel, Salik, parking, waiting)",—,SUBTOPIC,,,,,,[CONFIRM] inclusions.
+
+—,Add-ons and Extras,Limo Add-ons and Extras in Dubai,/limo-add-ons-dubai/,Core candidate - Validate,,,,,,Every row [CONFIRM] offered.
+Add-ons and Extras,Decoration,Limo Decoration (flowers and ribbons),—,SUBTOPIC
+Add-ons and Extras,Red Carpet,Red Carpet Welcome,—,SUBTOPIC,,,,,,Common in competitor feature lists.
+Add-ons and Extras,Balloons and Birthday Decor,Birthday Decor in the Limo,—,SUBTOPIC
+Add-ons and Extras,Refreshments,Soft Drinks and Refreshments,—,SUBTOPIC,,,,,,Never mention alcohol (safest option; see Questions).
+Add-ons and Extras,Photographer,Photographer for Limo Arrivals,—,SUBTOPIC
+Add-ons and Extras,Child Seats,Child Seats on Request,—,SUBTOPIC
+Add-ons and Extras,Name Board,Airport Name Board,—,SUBTOPIC
+Add-ons and Extras,Wi-Fi and Charging,Wi-Fi and Phone Charging,—,SUBTOPIC
+
+—,Mala Group Cross-brand,Limo and Yacht Packages in Dubai,/limo-and-yacht-package-dubai/,VALIDATE,Planned,,,,,Limo transfer + yacht charter bundle with malayachts.ae. [CONFIRM] a bundled price exists.,P3,[Our methodology] cross-brand
+Mala Group Cross-brand,Self-drive Car Rental,Self-drive car rental,—,EXCLUDED,,,,,,Never on limousines.ae: chauffeur-only brand. Self-drive belongs to mala.ae.,,[Verified] audit defect 'with and without chauffeurs'

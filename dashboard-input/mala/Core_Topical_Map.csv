@@ -1,0 +1,407 @@
+Parent,Child,Processed H1 (optional),URL (optional),Status,Status,Owner,Staging URL,Live URL,Last updated (Dubai),Notes / [CONFIRM] open
+—,Yacht Events,Yacht Events in Dubai,/yacht-events-dubai/,CORE - Quality Node
+
+Yacht Events,Birthday,Birthday Yacht Party in Dubai,/birthday-yacht-party-dubai/,CORE - Quality Node
+Yacht Events,Wedding,Wedding Yacht Events in Dubai,/wedding-yacht-dubai/,CORE - Quality Node
+Yacht Events,Proposal,Proposal Yacht Experience in Dubai,/proposal-yacht-dubai/,CORE - Quality Node
+Yacht Events,Corporate,Corporate Yacht Events in Dubai,/corporate-yacht-dubai/,CORE - Quality Node,Live,,,https://malayachts.ae/corporate-yacht-charter-dubai/,15 Nov 2026,Live URL verified HTTP 200 on 15 Nov 2026 (Asia/Dubai). Sheet planned slug differs from the live hub URL.
+Yacht Events,Anniversary,Anniversary Yacht Experience in Dubai,/anniversary-yacht-dubai/,CORE - Quality Node
+Yacht Events,Private Party,Private Yacht Party in Dubai,/yacht-party-dubai/,CORE - Quality Node
+Yacht Events,Bachelor Party,Bachelor Yacht Party in Dubai,/bachelor-yacht-party-dubai/,CORE - Quality Node
+Yacht Events,Bachelorette Party,Bachelorette Yacht Party in Dubai,/bachelorette-yacht-party-dubai/,CORE - Quality Node
+Yacht Events,Baby Shower,Baby Shower Yacht Party in Dubai,/baby-shower-yacht-dubai/,CORE - Quality Node
+Yacht Events,Graduation,Graduation Yacht Party in Dubai,/graduation-yacht-party-dubai/,CORE - Quality Node
+Yacht Events,Engagement,Engagement Yacht Celebration in Dubai,/engagement-yacht-dubai/,CORE - Quality Node
+Yacht Events,Private Dinner,Private Dinner on a Yacht in Dubai,/private-yacht-dinner-dubai/,CORE - Quality Node
+Yacht Events,Family Celebration,Family Yacht Celebration in Dubai,/family-yacht-celebration-dubai/,CORE - Quality Node
+
+Yacht Events,Birthday,Birthday Yacht Party in Dubai,/birthday-yacht-party-dubai/,CORE
+Birthday,Birthday Party,Birthday Yacht Party,/birthday-yacht-party-dubai/,Same page
+Birthday,Birthday Celebration,Birthday Celebration on a Yacht,—,SUBTOPIC
+Birthday,Birthday Dinner,Birthday Dinner on a Yacht,—,SUBTOPIC
+Birthday,Birthday Cruise,Birthday Yacht Cruise,—,SUBTOPIC
+Birthday,Birthday Package,Birthday Yacht Package,/dubai-yacht-packages/birthday/,CHILD
+Birthday,Adult Birthday,Adult Birthday Yacht Party,—,SUBTOPIC
+Birthday,Children's Birthday,Children's Birthday Yacht Party,—,subtopic for kids birthday yacht party
+Birthday,Kids Birthday,Kids Birthday Yacht Celebration,/kids-birthday-yacht-dubai/,Child - Quality Node
+Birthday,Milestone Birthday,Milestone Birthday Yacht Party,—,SUBTOPIC
+Birthday,Surprise Birthday,Surprise Birthday Yacht Party,—,SUBTOPIC
+
+Yacht Events,Wedding,Wedding Yacht Dubai,/wedding-yacht-dubai/,CORE
+Wedding,Wedding Ceremony,Yacht Wedding Ceremony in Dubai,—,SUBTOPIC
+Wedding,Wedding Reception,Yacht Wedding Reception in Dubai,—,SUBTOPIC
+Wedding,Wedding Dinner,Wedding Dinner on a Yacht,—,SUBTOPIC
+Wedding,Wedding Party,Yacht Wedding Party,—,SUBTOPIC
+Wedding,Wedding Celebration,Yacht Wedding Celebration,—,SUBTOPIC
+Wedding,Wedding Photography,Yacht Wedding Photography,—,SUBTOPIC
+Wedding,Wedding Decoration,Yacht Wedding Decoration,—,SUBTOPIC
+Wedding,Wedding Catering,Yacht Wedding Catering,—,SUBTOPIC
+Wedding,Wedding Package,Wedding Yacht Package,/dubai-yacht-packages/wedding/,CHILD
+
+Wedding,Engagement,Engagement Yacht Celebration,/engagement-yacht-dubai/,OUTER
+Engagement,Engagement Party,Engagement Yacht Party,—,SUBTOPIC
+Engagement,Engagement Dinner,Engagement Dinner on a Yacht,—,SUBTOPIC
+Engagement,Engagement Celebration,Engagement Celebration on Yacht,—,SUBTOPIC
+
+Yacht Events,Proposal,Proposal Yacht Dubai,/proposal-yacht-dubai/,CORE
+Proposal,Marriage Proposal,Marriage Proposal on a Yacht,—,SUBTOPIC
+Proposal,Romantic Proposal,Romantic Yacht Proposal,—,SUBTOPIC
+Proposal,Proposal Dinner,Proposal Dinner on a Yacht,—,SUBTOPIC
+Proposal,Proposal Cruise,Proposal Yacht Cruise,—,SUBTOPIC
+Proposal,Surprise Proposal,Surprise Yacht Proposal,—,SUBTOPIC
+Proposal,Sunset Proposal,Sunset Yacht Proposal,—,SUBTOPIC
+Proposal,Proposal Decoration,Proposal Yacht Decoration,—,SUBTOPIC
+Proposal,Proposal Photography,Proposal Photography on Yacht,—,SUBTOPIC
+Proposal,Proposal Videography,Proposal Videography on Yacht,—,SUBTOPIC
+Proposal,Proposal Package,Proposal Yacht Package,/dubai-yacht-packages/proposal/,CHILD
+Proposal,Engagement Celebration,Engagement Celebration,/engagement-yacht-dubai/,RELATED CHILD
+
+Yacht Events,Corporate,Corporate Yacht Dubai,/corporate-yacht-events-dubai/,CORE,Live,,,https://malayachts.ae/corporate-yacht-charter-dubai/,15 Nov 2026,Live URL verified HTTP 200 on 15 Nov 2026 (Asia/Dubai). Sheet planned slug differs from the live hub URL.
+Corporate,Corporate Party,Corporate Yacht Party,—,SUBTOPIC
+Corporate,Team Building,Yacht Team Building in Dubai,/corporate-yacht-events-dubai/team-building/,OUTER,Live,,,https://malayachts.ae/team-building/,15 Nov 2026,Live URL verified HTTP 200 on 15 Nov 2026 (Asia/Dubai). Sheet planned slug differs; live page is /team-building/.
+Corporate,Corporate Dinner,Corporate Dinner on a Yacht,/corporate-yacht-events-dubai/corporate-dinner/,OUTER,Live,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/corporate-dinner/,https://malayachts.ae/corporate-yacht-charter-dubai/corporate-dinner/,23 Nov 2026 12:48 AM (Dubai),"Live 16 Nov 2026 (live post 32534; staging post 32898). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai). Earlier: Published on staging 15 Nov (post 32898, Default template, noindex); 18 [CONFIRM] items open"
+Corporate,Gala Dinner,Yacht Gala Dinner in Dubai,/corporate-yacht-events-dubai/gala-dinner/,OUTER,Live,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/gala-dinner/,https://malayachts.ae/corporate-yacht-charter-dubai/gala-dinner/,23 Nov 2026 12:48 AM (Dubai),"Live 16 Nov 2026 (live post 32536; staging post 32900). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai). Reference page for the standard 5-box trust bar. Earlier: Published on staging 15 Nov (post 32900, Default template, noindex); 21 [CONFIRM] items open"
+Corporate,Award Ceremony,Corporate Awards on a Yacht,/corporate-yacht-events-dubai/awards/,OUTER,Live,,,https://malayachts.ae/employees-award/,15 Nov 2026,Live URL verified HTTP 200 on 15 Nov 2026 (Asia/Dubai). Matches Employees Award. Sheet planned slug differs; live page is /employees-award/.
+Corporate,Networking,Corporate Networking Yacht Event,/corporate-yacht-events-dubai/networking/,OUTER,Live,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/networking/,https://malayachts.ae/corporate-yacht-charter-dubai/networking/,23 Nov 2026 12:48 AM (Dubai),Live 17 Nov 2026 (live post 32556; staging post 32925). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai). Sheet planned slug differs; live page is under /corporate-yacht-charter-dubai/.
+Corporate,Client Entertainment,Yacht Client Entertainment in Dubai,/corporate-yacht-events-dubai/client-entertainment/,OUTER,Live,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/client-entertainment/,https://malayachts.ae/corporate-yacht-charter-dubai/client-entertainment/,23 Nov 2026 12:48 AM (Dubai),Live 16 Nov 2026 (live post 32545; staging post 32918). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai). Links to Half-Day page with 'a midday team cruise' (about 76%).
+Corporate,Executive Meeting,Executive Meeting on a Yacht,/corporate-yacht-events-dubai/executive-meeting/,OUTER,Live,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/executive-meeting/,https://malayachts.ae/corporate-yacht-charter-dubai/executive-meeting/,23 Nov 2026 12:48 AM (Dubai),Live 17 Nov 2026 (live post 32558; staging post 32923). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai).
+Corporate,Board Meeting,Board Meeting on a Yacht,—,SUBTOPIC
+Corporate,Corporate Meeting,Corporate Meeting on a Yacht,—,SUBTOPIC
+Corporate,Seminar,Corporate Seminar on a Yacht,—,SUBTOPIC
+Corporate,Conference,Yacht Conference / Corporate Conference,—,SUBTOPIC,Live,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/conference/,https://malayachts.ae/corporate-yacht-charter-dubai/conference/,23 Nov 2026 12:48 AM (Dubai),Live 18 Nov 2026 (live post 32583; staging post 32973). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai).
+Corporate,Product Launch,Product Launch on a Yacht,/corporate-yacht-events-dubai/product-launch/,OUTER,Live,,,https://malayachts.ae/product-launch/,15 Nov 2026,Live URL verified HTTP 200 on 15 Nov 2026 (Asia/Dubai). Sheet planned slug differs; live page is /product-launch/.
+Corporate,Brand Activation,Yacht Brand Activation in Dubai,/corporate-yacht-events-dubai/brand-activation/,OUTER,Live,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/brand-activation/,https://malayachts.ae/corporate-yacht-charter-dubai/brand-activation/,23 Nov 2026 12:48 AM (Dubai),"Live 22 Nov 2026 (live post 32642; staging post 33214). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai). 23 Nov: hub link 'other company events on a yacht' moved from the formats intro (about 35%) to the end route note (about 66%), staging and live."
+Corporate,Brand Takeover,Luxury Yacht Brand Takeover,/corporate-yacht-events-dubai/brand-takeover/,OUTER,Live,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/brand-takeover/,https://malayachts.ae/corporate-yacht-charter-dubai/brand-takeover/,23 Nov 2026 12:48 AM (Dubai),"Live 22 Nov 2026 (live post 32644; staging post 33216). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai). 23 Nov: hub link 'other company events on a yacht' moved from the formats intro (about 35%) to the end route note (about 66%), staging and live."
+Corporate,Employee Celebration,Employee Celebration on a Yacht,—,SUBTOPIC
+Corporate,Employee Appreciation,Employee Appreciation Yacht Event,—,SUBTOPIC
+Corporate,Company Milestone,Company Milestone Yacht Celebration,—,SUBTOPIC,On staging – awaiting Syed review,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/company-milestone/,,23 Nov 2026 12:48 AM (Dubai),Published on staging 17 Nov 2026 (post 32983); staging URL verified HTTP 200 on 23 Nov 2026. Not on live yet.
+Corporate,Annual Party,Corporate Annual Party on Yacht,—,SUBTOPIC
+Corporate,Year End Party,Corporate Year End Yacht Party,—,SUBTOPIC
+Corporate,Incentive Trip,Corporate Incentive Yacht Experience,—,SUBTOPIC,Live,Omar,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/incentive-trip/,https://malayachts.ae/corporate-yacht-charter-dubai/incentive-trip/,23 Nov 2026 12:48 AM (Dubai),Live 18 Nov 2026 (live post 32601; staging post 32975). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai).
+Corporate,Executive Retreat,Executive Yacht Retreat,—,SUBTOPIC,Live,,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/executive-retreat/,https://malayachts.ae/corporate-yacht-charter-dubai/executive-retreat/,23 Nov 2026 12:48 AM (Dubai),Live 18 Nov 2026 (live post 32602; staging post 32977). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai).
+Corporate,VIP Event,VIP Corporate Yacht Event,—,SUBTOPIC
+Corporate,Press Event,Yacht Press Event,—,SUBTOPIC,On staging – awaiting Syed review,,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/press-event/,,23 Nov 2026 12:48 AM (Dubai),Published on staging 17 Nov 2026 (post 32979); staging URL verified HTTP 200 on 23 Nov 2026. Not on live yet.
+Corporate,Influencer Event,Influencer Yacht Event,—,SUBTOPIC
+Corporate,Half-Day Corporate Charter,Half-Day Corporate Yacht Charter in Dubai: The 3–4 Hour Team Lunch Cruise,/corporate-yacht-charter-dubai/half-day-corporate-yacht-charter/,OUTER,Live,,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/half-day-corporate-yacht-charter/,https://malayachts.ae/corporate-yacht-charter-dubai/half-day-corporate-yacht-charter/,23 Nov 2026 12:48 AM (Dubai),Live 22 Nov 2026 (live post 32646; staging post 33219). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai). Row added 23 Nov (page was missing from the map). Inbound: corporate-dinner 'a lunchtime company cruise' and client-entertainment 'a midday team cruise' (about 76%).
+Corporate,Corporate Celebration,Corporate Celebration on a Yacht in Dubai,/corporate-yacht-charter-dubai/corporate-celebration/,OUTER,On staging – awaiting Syed review,,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/corporate-celebration/,,23 Nov 2026 12:48 AM (Dubai),Published on staging 17 Nov 2026 (post 32981); staging URL verified HTTP 200 on 23 Nov 2026. Not on live yet. Row added 23 Nov (page was missing from the map).
+
+Yacht Events,Private Party,Private Yacht Party Dubai,/yacht-party-dubai/,CORE / OUTER
+Private Party,Friends Party,Friends Yacht Party in Dubai,—,SUBTOPIC
+Private Party,Family Party,Family Yacht Party in Dubai,—,SUBTOPIC
+Private Party,Group Celebration,Group Yacht Celebration,—,SUBTOPIC
+Private Party,Social Gathering,Private Yacht Social Gathering,—,SUBTOPIC
+Private Party,Reunion,Family/Friends Reunion on Yacht,—,SUBTOPIC
+Private Party,Farewell,Farewell Yacht Party,—,SUBTOPIC
+Private Party,Welcome Party,Welcome Yacht Party,—,SUBTOPIC
+Private Party,Housewarming Alternative,Yacht Celebration,—,SUBTOPIC
+Private Party,Night Party,Night Yacht Party,/night-yacht-party-dubai/,Core - Quality Node
+,Yacht Party AUH,Yacht Party Abu dhabi,/abu-dhabi-yacht-party/,Core - Quality Node
+
+Yacht Events,Private Dinner,Private Dinner on a Yacht in Dubai,/private-yacht-dinner-dubai/,OUTER
+Private Dinner,Romantic Dinner,Romantic Yacht Dinner in Dubai,/romantic-yacht-dinner-dubai/,Child - Quality Node
+Private Dinner,Couple Dinner,Couple Yacht Dinner,—,SUBTOPIC
+Private Dinner,Family Dinner,Family Dinner on Yacht,—,SUBTOPIC
+Private Dinner,Celebration Dinner,Celebration Dinner on Yacht,—,SUBTOPIC
+Private Dinner,Corporate Dinner,Corporate Yacht Dinner,/corporate-yacht-events-dubai/corporate-dinner/,CORPORATE CHILD,Live,,https://newstg.malayachts.ae/corporate-yacht-charter-dubai/corporate-dinner/,https://malayachts.ae/corporate-yacht-charter-dubai/corporate-dinner/,23 Nov 2026 12:48 AM (Dubai),Live 16 Nov 2026 (live post 32534; staging post 32898). Live URL verified HTTP 200 on 23 Nov 2026 (Asia/Dubai). Same page as row 62.
+Private Dinner,Birthday Dinner,Birthday Yacht Dinner,—,BIRTHDAY SUBTOPIC
+Private Dinner,Anniversary Dinner,Anniversary Yacht Dinner,—,ANNIVERSARY SUBTOPIC
+Private Dinner,Proposal Dinner,Proposal Yacht Dinner,—,PROPOSAL SUBTOPIC
+Private Dinner,Private Dinner AUH,Yacht Dinner Abu dhabi,/abu-dhabi-yacht-dinner/,Core - Quality Node,Brief ready,,,,15 Nov 2026,Brief ready: 02-dinner-cruise-brief.md (Abu-Dhabi-Expansion). Brief proposes https://malayachts.ae/abu-dhabi/dinner-cruise/; sheet planned slug is /abu-dhabi-yacht-dinner/.
+
+Yacht Events,Romantic Celebration,Romantic Yacht Experience in Dubai,/romantic-yacht-experience-dubai/,OUTER / CANDIDATE
+Romantic,Date Night,Yacht Date Night in Dubai,—,SUBTOPIC
+Romantic,Honeymoon,Honeymoon Yacht Experience Dubai,/honeymoon-yacht-dubai/,Child - Quality Node
+Romantic,Romantic Dinner,Romantic Yacht Dinner,/romantic-yacht-dinner-dubai/,CHILD
+Romantic,Couple Celebration,Couple Yacht Celebration,—,SUBTOPIC
+Romantic,Surprise,Romantic Surprise Yacht Experience,—,SUBTOPIC
+
+Yacht Events,Bridal Events,Bridal Yacht Events in Dubai,/bridal-yacht-events-dubai/,OUTER / CANDIDATE
+Bridal Events,Bridal Shower,Bridal Shower on a Yacht,/bridal-shower-yacht-dubai/,CANDIDATE - Quality Node
+Bridal Events,Bachelorette,Bachelorette Yacht Party,/bachelorette-yacht-party-dubai/,EXISTING CHILD
+Bridal Events,Engagement,Engagement Yacht Celebration,/engagement-yacht-dubai/,EXISTING CHILD
+Bridal Events,Hen Party,Hen Yacht Party,—,Another Term Used For Bachelorette
+
+Yacht Events,Cultural Celebrations,Cultural Yacht Celebrations in Dubai,—,OUTER / SUBTOPIC
+Cultural,Henna Night,Henna Night on a Yacht,/henna-night-yacht-dubai/,SUBTOPIC
+Cultural,Eid,Eid Yacht Celebration in Dubai,/eid-yacht-dubai/,SEASONAL CANDIDATE
+Cultural,Ramadan,Ramadan Yacht Iftar in Dubai,/ramadan-yacht-iftar-dubai/,SEASONAL CANDIDATE - Quality Node
+Cultural,National Day,UAE National Day Yacht Experience,/uae-national-day-yacht-dubai/,SEASONAL CANDIDATE
+
+Yacht Events,Seasonal Events,Seasonal Yacht Events in Dubai,/seasonal-yacht-events-dubai/,OUTER
+Seasonal,New Year's Eve,New Year's Eve Yacht Party Dubai,/new-years-eve-yacht-dubai/,SEASONAL - Quality Node
+Seasonal,Christmas,Christmas Yacht Party Dubai,/christmas-yacht-dubai/,SEASONAL - Quality Node
+Seasonal,Valentine's Day,Valentine's Yacht Experience Dubai,/valentines-yacht-dubai/,SEASONAL - Quality Node
+Seasonal,Ramadan,Ramadan Yacht Iftar Dubai,/ramadan-yacht-iftar-dubai/,SEASONAL
+Seasonal,Eid,Eid Yacht Celebration Dubai,/eid-yacht-dubai/,SEASONAL
+Seasonal,UAE National Day,UAE National Day Yacht Experience,/uae-national-day-yacht-dubai/,SEASONAL
+Seasonal,F1 aka Formula 1,Abu Dhabi Grand Prix Yacht Hospitality,/abu-dhabi-grand-prix-yacht/,SEASONAL / Abu Dhabi - Quality Node
+
+—,Yacht Tours,Yacht Tours in Dubai,/dubai-yacht-tours/,CORE / QUALITY NODE
+Yacht Tours,Private Yacht Tours,Private Yacht Tours in Dubai,/dubai-private-yacht-tours/,CORE / QUALITY NODE
+Yacht Tours,Shared Yacht Tours,Shared Yacht Tours in Dubai,/dubai-shared-yacht-tours/,CORE / QUALITY NODE
+
+Yacht Tours,Private Yacht Tours,Private Yacht Tours in Dubai,/dubai-private-yacht-tours/,CORE
+Private Tours,Private Sightseeing,Private Yacht Sightseeing Tour Dubai,/dubai-private-yacht-tours/sightseeing/,CORE/OUTER
+Private Tours,Private Cruise,Private Yacht Cruise Dubai,/dubai-private-yacht-tours/cruise/,CORE/OUTER
+Private Tours,Private Marina Tour,Private Dubai Marina Yacht Tour,/dubai-private-yacht-tours/marina/,CORE/OUTER
+Private Tours,Private Coastline Tour,Private Dubai Coastline Yacht Tour,/dubai-private-yacht-tours/coastline/,OUTER
+Private Tours,Private Sunset Tour,Private Sunset Yacht Tour Dubai,/dubai-private-yacht-tours/sunset/,CORE/OUTER
+Private Tours,Private Evening Tour,Private Evening Yacht Tour Dubai,/dubai-private-yacht-tours/evening/,OUTER
+Private Tours,Private Night Tour,Private Night Yacht Tour Dubai,/dubai-private-yacht-tours/night/,OUTER
+Private Tours,Private Dinner Cruise,Private Yacht Dinner Cruise Dubai,/dubai-private-yacht-tours/dinner/,OUTER
+Private Tours,Private Romantic Tour,Private Romantic Yacht Tour Dubai,/dubai-private-yacht-tours/romantic/,OUTER
+
+Private Sightseeing,Dubai Marina,Private Dubai Marina Yacht Sightseeing,/dubai-private-yacht-tours/marina/,SUBTOPIC
+Private Sightseeing,Ain Dubai,Private Yacht Tour to Ain Dubai,/dubai-private-yacht-tours/ain-dubai/,OUTER/CANDIDATE
+Private Sightseeing,Bluewaters,Private Yacht Tour to Bluewaters Island,/dubai-private-yacht-tours/bluewaters/,OUTER/CANDIDATE
+Private Sightseeing,JBR,Private Yacht Tour along JBR,/dubai-private-yacht-tours/jbr/,OUTER/CANDIDATE
+Private Sightseeing,Palm Jumeirah,Private Palm Jumeirah Yacht Tour,/dubai-private-yacht-tours/palm-jumeirah/,OUTER
+Private Sightseeing,Atlantis,Private Atlantis Yacht Tour,/dubai-private-yacht-tours/atlantis/,OUTER
+Private Sightseeing,Burj Al Arab,Private Burj Al Arab Yacht Tour,/dubai-private-yacht-tours/burj-al-arab/,OUTER
+
+Private Tours,1 Hour,1 Hour Yacht Tour Dubai,/1-hour-yacht-ride-dubai/,Child - Quality Node
+Private Tours,2 Hours,2 Hour Yacht Tour Dubai,/2-hour-yacht-ride-dubai/,Child - Quality Node
+Private Tours,3 Hours,3 Hour Yacht Tour Dubai,/3-hour-yacht-ride-dubai/,Child - Quality Node
+Private Tours,Half Day,Half Day Private Yacht Tour Dubai,—,SUBTOPIC - Private Yacht Tour
+Private Tours,Full Day,Full Day Private Yacht Tour Dubai,—,SUBTOPIC - Private Yacht Tour
+
+Private Tours,Sunset,Sunset Yacht Tour Dubai,/dubai-private-yacht-tours/sunset/,CORE - Quality Node
+Sunset,Sunset Cruise,Private Sunset Yacht Cruise,Same page,SUBTOPIC
+Sunset,Sunset Sightseeing,Sunset Yacht Sightseeing,Same page,SUBTOPIC
+Sunset,Sunset Photography,Sunset Yacht Photography,Same page,SUBTOPIC
+Sunset,Sunset Dinner,Sunset Yacht Dinner,Same page,SUBTOPIC
+Sunset,Golden Hour,Golden Hour Yacht Cruise,Same page,SUBTOPIC
+Sunset,Sunset Proposal,Sunset Proposal Yacht,Proposal page,CROSS-LINK
+Sunset,Sunset Birthday,Sunset Birthday Yacht,Birthday page,CROSS-LINK
+Sunset,Sunset Romantic,Romantic Sunset Yacht,Romantic page,CROSS-LINK
+
+Private Tours,Evening,Private Evening Yacht Tour Dubai,/dubai-private-yacht-tours/evening/,OUTER
+Private Tours,Night,Private Night Yacht Tour Dubai,/dubai-private-yacht-tours/night/,OUTER - Quality Node
+Night,Skyline,Dubai Night Skyline Yacht Cruise,—,SUBTOPIC
+Night,Dinner,Private Night Yacht Dinner,—,SUBTOPIC
+Night,Lights,Dubai Marina Night Yacht Cruise,—,SUBTOPIC
+Night,Romantic,Romantic Night Yacht Cruise,—,SUBTOPIC
+
+Yacht Tours,Shared Yacht Tours,Shared Yacht Tours in Dubai,/dubai-shared-yacht-tours/,CORE
+Shared Tours,Shared Marina Tour,Dubai Marina Shared Yacht Tour,/dubai-shared-yacht-tours/marina/,CORE
+Shared Tours,Shared Sightseeing,Shared Yacht Sightseeing Dubai,/dubai-shared-yacht-tours/sightseeing/,CORE/OUTER
+Shared Tours,Shared Coastline,Shared Dubai Coastline Yacht Tour,/dubai-shared-yacht-tours/coastline/,OUTER
+Shared Tours,Shared Sunset,Shared Sunset Yacht Tour Dubai,/dubai-shared-yacht-tours/sunset/,CORE/OUTER
+Shared Tours,Shared Dinner,Shared Yacht Dinner Cruise Dubai,/dubai-shared-yacht-tours/dinner/,OUTER
+Shared Tours,Shared BBQ,Shared Yacht BBQ Cruise Dubai,/dubai-shared-yacht-tours/bbq/,OUTER
+Shared Tours,Shared Breakfast,Shared Yacht Breakfast Cruise Dubai,/dubai-shared-yacht-tours/breakfast/,OUTER
+Shared Tours,Shared Evening,Shared Evening Yacht Tour Dubai,/dubai-shared-yacht-tours/evening/,OUTER
+Shared Tours,Shared Night,Shared Night Yacht Cruise Dubai,/dubai-shared-yacht-tours/night/,OUTER
+
+Shared Tours,Sightseeing,Shared Yacht Sightseeing Dubai,/dubai-shared-yacht-tours/sightseeing/,CORE/OUTER
+Sightseeing,Marina,Marina Sightseeing,Marina,CROSS-LINK
+Sightseeing,Ain Dubai,Ain Dubai Sightseeing,SUBTOPIC,—
+Sightseeing,Bluewaters,Bluewaters Sightseeing,SUBTOPIC,—
+Sightseeing,JBR,JBR Sightseeing,SUBTOPIC,—
+Sightseeing,Palm,Palm Jumeirah Sightseeing,SUBTOPIC,—
+Sightseeing,Atlantis,Atlantis Sightseeing,SUBTOPIC,—
+Sightseeing,Burj Al Arab,Burj Al Arab Sightseeing,SUBTOPIC,—
+
+Shared Tours,Coastline,Shared Dubai Coastline Yacht Tour,/dubai-shared-yacht-tours/coastline/,OUTER
+Coastline,Marina,Dubai Marina,SUBTOPIC,—
+Coastline,Bluewaters,Bluewaters Island,SUBTOPIC,—
+Coastline,JBR,JBR,SUBTOPIC,—
+Coastline,Palm,Palm Jumeirah,SUBTOPIC,—
+Coastline,Atlantis,Atlantis,SUBTOPIC,—
+Coastline,Burj,Burj Al Arab,SUBTOPIC,—
+
+Shared Tours,Sunset,Shared Sunset Yacht Tour Dubai,/dubai-shared-yacht-tours/sunset/,CORE/OUTER
+Sunset,Sunset Cruise,Shared Sunset Cruise,Same page,SUBTOPIC
+Sunset,Sunset Sightseeing,Sunset Sightseeing Yacht Tour,Same page,SUBTOPIC
+Sunset,Sunset BBQ,Sunset Yacht BBQ,Same page,SUBTOPIC
+Sunset,Sunset Dinner,Sunset Yacht Dinner,Same page,SUBTOPIC
+Sunset,Sunset Photography,Sunset Yacht Photo Opportunities,Same page,SUBTOPIC
+
+Shared Tours,Breakfast,Shared Yacht Breakfast Cruise,/dubai-shared-yacht-tours/breakfast/,OUTER
+Shared Tours,BBQ,Shared Yacht BBQ Cruise,/dubai-shared-yacht-tours/bbq/,OUTER
+Shared Tours,Dinner,Shared Yacht Dinner Cruise,/dubai-shared-yacht-tours/dinner/,OUTER
+Dinner,Sunset Dinner,Sunset Yacht Dinner,Sunset,CROSS-LINK
+Dinner,Evening Dinner,Evening Yacht Dinner,SUBTOPIC,—
+Dinner,Coastline Dinner,Burj Coastline Dinner Cruise,SUBTOPIC,—
+
+—,Yacht Capacity,Yacht Rental by Guest Capacity in Dubai,/yacht-rental-capacity-dubai/,CORE - Quality Node
+Yacht Capacity,2 guests,Yacht Rental for 2 People in Dubai,/rent-2-people-yacht-dubai/,Subtopic - Quality Node
+,,Yacht Rental For Couple,—,same as 2 people yacht
+Yacht Capacity,4 guests,Yacht Rental for 4 People in Dubai,/rent-4-people-yacht-dubai/,Subtopic - Quality Node
+Yacht Capacity,10-15 guests,Yacht Rental for 10 to 15 People in Dubai,/rent-10-15-people-yacht-dubai/,Subtopic - Quality Node
+Yacht Capacity,20 guests,Yacht Rental for 20 People in Dubai,/rent-20-people-yacht-dubai/,Subtopic - Quality Node
+Yacht Capacity,50-100 guests,Yacht Rental for 50 to 100 Person in Dubai,/rent-50-100-person-yacht-dubai/,Subtopic - Quality Node
+
+Yacht Types,—,Yacht Rental by Yacht Type in Dubai,/yacht-types-dubai/,Core candidate - Quality Node
+Motor Yachts,Yacht Types,Motor Yacht Rental in Dubai,/motor-yacht-rental-dubai/,Subtopic - Quality Node
+Superyachts,Yacht Types,Superyacht Charter in Dubai,/superyacht-charter-dubai/,Subtopic - Quality Node,On hold (Syed),Omar,,,24 Nov 2026 2:50 AM (Dubai),HOLD by Syed 24 Nov 2026: do not build. Reasons: may conflict with a major homepage keyword; the superyacht category is not well defined in Dubai as it is in Europe; risky to write. Claude research run (23 Nov 11:41 PM) not used.
+Megayachts,Yacht Types,Megayacht Charter in Dubai,/megayacht-charter-dubai/,Subtopic - Quality Node,On hold (Syed),,,,24 Nov 2026 2:50 AM (Dubai),HOLD by Syed 24 Nov 2026: do not build. Reasons: megayacht generally conflicts with the Lotus yacht brands; may conflict with a major homepage keyword; risky to write.
+Small Yachts,Yacht Types,Small Yacht Rental in Dubai,/small-yacht-rental-dubai/,Subtopic - Quality Node
+Speedboats,Yacht Types,Speedboat Rental in Dubai,/speedboat-rental-dubai/,Subtopic - Quality Node
+Catamarans,Yacht Types,Catamaran Rental in Dubai,/catamaran-rental-dubai/,Subtopic - Quality Node
+Fishing Boats and Yachts,Yacht Types,Fishing Boat and Yacht Rental in Dubai,/fishing-yacht-rental-dubai/,Coordinate with fishing branch
+Sailing Yachts,Yacht Types,Sailing Yacht Rental in Dubai,/sailing-yacht-rental-dubai/,Subtopic - Quality Node
+Flybridge Yachts,Yacht Types,Flybridge Yacht Rental in Dubai,/flybridge-yacht-rental-dubai/,Subtopic - Quality Node
+Open Yachts,Yacht Types,Open Yacht Rental in Dubai,/open-yacht-rental-dubai/,Subtopic - Quality Node
+Cabin Cruisers,Yacht Types,Cabin Cruiser Rental in Dubai,/cabin-cruiser-rental-dubai/,Subtopic - Quality Node
+
+Yacht Type Comparison,Yacht Types,Yacht Types Compared: Which Yacht Should You Rent in Dubai?,/yacht-types-comparison/,Core supporting page - Quality Node
+Motor Yacht vs Catamaran,Yacht Type Comparison,Motor Yacht vs Catamaran: Which Is Better for Your Trip?,/motor-yacht-vs-catamaran/,Outer candidate - Quality Node
+Superyacht vs Megayacht,Yacht Type Comparison,Superyacht vs Megayacht: Differences and Charter Options,/superyacht-vs-megayacht/,Outer candidate - Quality Node,On hold (Syed),,,,24 Nov 2026 2:50 AM (Dubai),"HOLD by Syed 24 Nov 2026 with the superyacht and megayacht pages: homepage keyword conflict, category not well defined in Dubai, megayacht conflicts with the Lotus yacht brands. Do not write."
+Yacht vs Speedboat,Yacht Type Comparison,Yacht vs Speedboat: Which Should You Choose in Dubai?,/yacht-vs-speedboat/,Outer candidate - Quality Node
+Sailing Yacht vs Motor Yacht,Yacht Type Comparison,Sailing Yacht vs Motor Yacht: Key Differences for Chartering,/sailing-yacht-vs-motor-yacht/,Outer candidate - Quality Node
+Small Yacht vs Large Yacht,Yacht Type Comparison,"Small Yacht vs Large Yacht: Capacity, Comfort and Cost",/small-vs-large-yacht/,Outer candidate - Quality Node
+Catamaran vs Speedboat,Yacht Type Comparison,"Catamaran vs Speedboat: Space, Comfort and Experience",/catamaran-vs-speedboat/,Outer candidate - Quality Node
+Fishing Boat vs Fishing Yacht,Yacht Type Comparison,Fishing Boat vs Fishing Yacht: Choosing a Fishing Charter,/fishing-boat-vs-fishing-yacht/,Outer candidate - Quality Node
+Flybridge Yacht vs Open Yacht,Yacht Type Comparison,Flybridge Yacht vs Open Yacht: Layout and Onboard Experience,/flybridge-vs-open-yacht/,Outer candidate - Quality Node
+Sport Yacht vs Motor Yacht,Yacht Type Comparison,Sport Yacht vs Motor Yacht: Features and Charter Uses,/sport-yacht-vs-motor-yacht,Outer candidate - Quality Node
+Cabin Cruiser vs Small Yacht,Yacht Type Comparison,Cabin Cruiser vs Small Yacht: Space and Trip Suitability,/cabin-cruiser-vs-small-yacht/,Outer candidate - Quality Node
+
+Yacht Services and Add-ons,—,Yacht Services and Add-ons in Dubai,/yacht-services-addons-dubai/,Core
+Food and Beverage,Yacht Services and Add-ons,Yacht Catering and Dining Services in Dubai,/yacht-catering-dubai/,Core candidate
+Private Chef and Live Cooking,Yacht Services and Add-ons,Private Chef and Live Cooking on a Yacht,/private-chef-yacht-dubai/,Core candidate
+BBQ and Grill,Yacht Services and Add-ons,Yacht BBQ and Grill Services in Dubai,/yacht-bbq-dubai/,Core candidate
+Cakes and Desserts,Yacht Services and Add-ons,Cakes and Desserts for Yacht Celebrations,/yacht-cakes-desserts-dubai/,Validate
+Decorations and Styling,Yacht Services and Add-ons,Yacht Decoration and Styling Services in Dubai,/yacht-decoration-dubai/,Core candidate
+Flowers and Balloons,Yacht Services and Add-ons,Flowers and Balloon Decorations for Yacht Charters,/yacht-flowers-balloons-dubai/,Validate overlap
+Music and Entertainment,Yacht Services and Add-ons,Yacht Music and Entertainment Services in Dubai,/yacht-entertainment-dubai/,Core candidate
+DJs and Live Performers,Yacht Services and Add-ons,DJs and Live Performers for Yacht Events,/yacht-dj-live-performers-dubai/,Validate
+Photography and Video,Yacht Services and Add-ons,Yacht Photography and Videography in Dubai,/yacht-photography-videography-dubai/,Validate separate intents
+Event Production and Setup,Yacht Services and Add-ons,Yacht Event Setup and Production in Dubai,/yacht-event-setup-dubai/,Core candidate
+Hospitality Staff,Yacht Services and Add-ons,Hospitality Staff for Yacht Charters in Dubai,/yacht-hospitality-staff-dubai/,Validate
+Bartender and Mixologist,Yacht Services and Add-ons,Bartender and Mixologist Services for Yacht Charters,/yacht-bartender-mixologist-dubai/,Validate
+VIP Transfers,Yacht Services and Add-ons,VIP Transfers to Yacht Marinas in Dubai,/yacht-vip-transfers-dubai/,Validate
+Security,Yacht Services and Add-ons,Yacht Security,/yacht-security/,Validate
+Abu Dhabi Services,Yacht Services and Add-ons,Yacht Services and Add-ons in Abu Dhabi,/yacht-services-addons-abu-dhabi/,Core candidate
+
+Yacht Catering,Food and Beverage,Yacht Catering Services in Dubai,/yacht-catering-dubai/,Primary page
+Private Chef,Food and Beverage,Private Chef on a Yacht in Dubai,/private-chef-yacht-dubai/,Primary page
+Live Cooking,Private Chef,Live Cooking and Chef Experiences on a Yacht,—,Subtopic
+BBQ Catering,Food and Beverage,BBQ Catering on a Yacht,/yacht-bbq-dubai/,Primary page
+Grill Stations,BBQ Catering,Live Grill Stations and Barbecue Menus,—,Subtopic
+Buffet Catering,Yacht Catering,Buffet Catering for Yacht Charters,—,Subtopic
+Plated Dining,Yacht Catering,Plated Dining and Multi-Course Yacht Meals,—,Subtopic
+Canapés and Finger Food,Yacht Catering,Canapés and Finger Food for Yacht Events,—,Subtopic
+Grazing Platters,Yacht Catering,Sharing Platters and Grazing Boards on Yachts,—,Subtopic
+Seafood Catering,Yacht Catering,Seafood Catering for Yacht Charters,—,Subtopic
+Sushi Catering,Yacht Catering,Sushi Catering for Yacht Experiences,—,Subtopic
+International Cuisine,Yacht Catering,International Cuisine for Yacht Charters,—,Subtopic
+Emirati Cuisine,Yacht Catering,Emirati Food Experiences on Yachts,—,Subtopic
+Vegetarian Catering,Yacht Catering,Vegetarian Catering on Yachts,—,Subtopic
+Vegan Catering,Yacht Catering,Vegan Catering on Yachts,—,Subtopic
+Special Dietary Requirements,Yacht Catering,Special-Diet Catering for Yacht Guests,—,Subtopic
+Breakfast Service,Yacht Catering,Breakfast on a Yacht in Dubai,—,Cross-link to Tours/Packages
+Brunch Service,Yacht Catering,Brunch Catering on a Yacht,—,Subtopic
+Lunch Service,Yacht Catering,Lunch Catering on a Yacht,—,Subtopic
+Dinner Service,Yacht Catering,Dinner Catering on a Yacht,—,Cross-link to Dining Experiences
+Private Dining,Yacht Catering,Private Dining Experiences on a Yacht,—,Cross-link to Experiences
+Birthday Cakes,Cakes and Desserts,Birthday Cakes for Yacht Parties,—,Cross-link to Birthday Events
+Custom Cakes,Cakes and Desserts,Custom Cakes for Yacht Celebrations,—,Subtopic
+Wedding Cakes,Cakes and Desserts,Wedding Cakes for Yacht Events,—,Cross-link to Wedding Events
+Desserts,Cakes and Desserts,Dessert Platters for Yacht Charters,—,Subtopic
+Soft Drinks and Refreshments,Food and Beverage,Soft Drinks and Refreshments on Yacht Charters,—,Subtopic
+Ice and Beverage Setup,Food and Beverage,Ice and Beverage Setup for Yacht Charters,—,Subtopic
+Beverage Packages,Food and Beverage,Beverage Packages for Yacht Charters,—,Subtopic
+
+Yacht Decoration,Decorations and Styling,Yacht Decoration Services in Dubai,/yacht-decoration-dubai/,Primary page
+Birthday Decoration,Yacht Decoration,Birthday Yacht Decoration,—,Cross-link to Birthday Events
+Proposal Decoration,Yacht Decoration,Marriage Proposal Decorations on a Yacht,—,Cross-link to Proposal Events
+Anniversary Decoration,Yacht Decoration,Anniversary Decorations on a Yacht,—,Cross-link to Anniversary Events
+Wedding Styling,Yacht Decoration,Wedding Yacht Decoration and Styling,—,Cross-link to Wedding Events
+Engagement Styling,Yacht Decoration,Engagement Yacht Decorations,—,Cross-link to Engagement Events
+Corporate Styling,Yacht Decoration,Corporate Yacht Event Styling,—,Cross-link to Corporate Events
+Themed Styling,Yacht Decoration,Themed Yacht Party Decorations,—,Subtopic
+Balloon Arches,Yacht Decoration,Balloon Arches for Yacht Parties,—,Subtopic
+Number and Name Balloons,Yacht Decoration,Personalized Number and Name Balloons,—,Subtopic
+Fresh Flowers,Yacht Decoration,Fresh Flower Arrangements for Yacht Charters,/yacht-flowers-dubai/,Validate
+Rose Arrangements,Fresh Flowers,Rose Arrangements for Yacht Celebrations,—,Subtopic
+Rose Petals,Fresh Flowers,Rose Petal Styling for Romantic Yacht Experiences,—,Subtopic
+Floral Installations,Fresh Flowers,Floral Installations for Yacht Events,—,Subtopic
+Personalized Backdrops,Yacht Decoration,Custom Backdrops for Yacht Celebrations,—,Subtopic
+Custom Signage,Yacht Decoration,Personalized Signs for Yacht Events,—,Subtopic
+LED Signage,Yacht Decoration,LED Signs for Yacht Celebrations,—,Subtopic
+Table Styling,Yacht Decoration,Yacht Table Styling and Place Settings,—,Subtopic
+Cake Table,Yacht Decoration,Decorated Cake Tables for Yacht Parties,—,Subtopic
+Red Carpet Welcome,Event Styling,Red Carpet Welcome for Yacht Events,—,Subtopic
+Gift and Surprise Setup,Yacht Decoration,Gift and Surprise Setup on a Yacht,—,Subtopic
+Decoration Setup Time,Yacht Decoration,Preparing Yacht Decorations Before Boarding,—,Supporting FAQ
+Decoration Packages,Yacht Decoration,Yacht Decoration Packages,—,Coordinate with Packages
+
+Yacht Entertainment,Music and Entertainment,Yacht Entertainment Services in Dubai,/yacht-entertainment-dubai/,Primary page
+DJ,Yacht Entertainment,DJ Services for Yacht Parties,/yacht-dj-dubai/,Validate standalone intent
+Live Music,Yacht Entertainment,Live Music on Yachts in Dubai,/live-music-yacht-dubai/,Validate
+Saxophonist,Live Music,Saxophone Performances on Yacht Charters,—,Subtopic
+Violinist,Live Music,Violin Performances on Yacht Charters,—,Subtopic
+Live Singer,Live Music,Live Singers for Yacht Events,—,Subtopic
+Instrumental Music,Live Music,Instrumental Music for Yacht Experiences,—,Subtopic
+Dancers,Yacht Entertainment,Dancers and Dance Performances for Yacht Events,—,Subtopic
+Magician,Yacht Entertainment,Magician for Yacht Parties and Private Events,—,Subtopic
+Event Host,Yacht Entertainment,Event Host and MC for Yacht Parties,—,Subtopic
+Karaoke,Yacht Entertainment,Karaoke on Yacht Charters,—,Subtopic
+Sound System,Yacht Entertainment,Yacht Sound System and Music Facilities,—,Usually a vessel feature
+LED Lighting,Yacht Entertainment,LED and Ambient Lighting for Yacht Events,—,Add-on
+Lighting Rig,Yacht Entertainment,DJ Lighting Rig for Yacht Parties,—,Subtopic
+Custom Playlist,Yacht Entertainment,Custom Music and Playlist Planning for Yacht Events,—,Supporting topic
+Entertainment Packages,Yacht Entertainment,Yacht Entertainment Packages,—,Coordinate with Packages
+
+Yacht Photography,Photography and Video,Yacht Photography Services in Dubai,/yacht-photography-dubai/,Primary page candidate
+Yacht Videography,Photography and Video,Yacht Videography Services in Dubai,/yacht-videography-dubai/,Validate separate intent
+Photo and Video Packages,Photography and Video,Yacht Photography and Videography Packages,—,Subtopic
+Birthday Photography,Yacht Photography,Birthday Yacht Photography,—,Cross-link to Birthday Events
+Proposal Photography,Yacht Photography,Proposal Photography on a Yacht,—,Cross-link to Proposal Events
+Wedding Photography,Yacht Photography,Wedding Yacht Photography,—,Cross-link to Wedding Events
+Couple Photoshoot,Yacht Photography,Couple Photoshoots on a Yacht,—,Cross-link to Romantic Experiences
+Family Photography,Yacht Photography,Family Photoshoots on a Yacht,—,Subtopic
+Corporate Photography,Yacht Photography,Corporate Yacht Event Photography,—,Cross-link to Corporate Events
+Lifestyle Photography,Yacht Photography,Lifestyle Photography on a Yacht,—,Subtopic
+Product Photography,Yacht Photography,Product Photography on a Yacht,—,Subtopic
+Brand Content,Photography and Video,Brand and Promotional Content Shoots on Yachts,—,Subtopic
+Cinematic Video,Yacht Videography,Cinematic Yacht Charter Videos,—,Subtopic
+Highlight Reel,Yacht Videography,Yacht Event Highlight Videos,—,Subtopic
+Drone Footage,Yacht Videography,Drone Footage for Yacht Experiences,—,Subtopic
+Edited Photo Gallery,Yacht Photography,Edited Photo Galleries for Yacht Charters,—,Subtopic
+Delivery Time,Photography and Video,Photo and Video Delivery Options,—,Supporting FAQ
+
+Hospitality Staff,Yacht Services and Add-ons,Hospitality Staff for Yacht Charters in Dubai,/yacht-hospitality-staff-dubai/,Validate
+Hostess,Hospitality Staff,Hostess Service on a Yacht,/yacht-hostess-dubai/,Validate
+Waiter Service,Hospitality Staff,Waiter Service on a Yacht,/yacht-waiter-service-dubai/,Validate
+Serving Staff,Hospitality Staff,Serving Staff for Yacht Events,—,Subtopic
+Event Coordinator,Hospitality Staff,Yacht Event Coordination Service,—,Subtopic
+Onboard Concierge,Hospitality Staff,Concierge Service for Yacht Charters,—,Subtopic
+Guest Welcome,Hospitality Staff,Guest Welcome and Boarding Assistance,—,Subtopic
+Tour Guide,Hospitality Staff,Tour Guide for Yacht Sightseeing,—,Coordinate with Tours
+VIP Guest Service,Hospitality Staff,VIP Guest Services for Yacht Charters,—,Subtopic
+Additional Crew,Hospitality Staff,Additional Onboard Service Staff,—,Subtopic
+Service Duration,Hospitality Staff,Hospitality Staff Booking Duration,—,Supporting FAQ
+Crew vs Service Staff,Hospitality Staff,Yacht Crew and Additional Hospitality Staff: Differences,—,Supporting information
+
+VIP Transfers,Yacht Services and Add-ons,VIP Transfers to Yacht Marinas in Dubai,/yacht-vip-transfers-dubai/,Validate
+Chauffeur Transfer,VIP Transfers,Chauffeur Transfers for Yacht Charters,—,Subtopic
+Luxury Sedan Transfer,VIP Transfers,Luxury Sedan Transfers to Yacht Marinas,—,Subtopic
+SUV Transfer,VIP Transfers,SUV Transfers to Yacht Marinas,—,Subtopic
+Group Transfers,VIP Transfers,Group Transportation for Yacht Charters,—,Subtopic
+Airport Pickup,VIP Transfers,Airport Transfers for Yacht Charter Guests,—,Subtopic
+Marina Pickup Coordination,VIP Transfers,Yacht Marina Pickup and Arrival Coordination,—,Subtopic
+Transfer and Yacht Packages,VIP Transfers,Yacht Charter Packages with VIP Transfers,—,Coordinate with Packages
+
+Water Sports Dubai,Jet Ski,Jet Ski Rental and Guided Jet Ski Experiences in Dubai,/jet-ski-dubai/,Child
+Water Sports Dubai,Banana Boat,Banana Boat Rides in Dubai for Families and Groups,/banana-boat-dubai/,Child
+Water Sports Dubai,Flyboard,Flyboarding in Dubai: Experience Flyboard on the Arabian Gulf,/flyboard-dubai/,Child
+Water Sports Dubai,Parasailing,Parasailing in Dubai: Experience the Arabian Gulf from Above,/parasailing-dubai/,Child
+Water Sports Dubai,Wakeboarding,Wakeboarding in Dubai: Guided Sessions for Beginners and Riders,/wakeboarding-dubai/,Child
+Water Sports Dubai,Donut Ride,Donut Boat Rides in Dubai for Families and Groups,/donut-ride-dubai/,Child
+Water Sports Dubai,Paddleboarding,Paddleboarding in Dubai: Stand-Up Paddleboard Experiences,/paddleboarding-dubai/,Child
+Water Sports Dubai,E-Foil,E-Foil Experiences in Dubai: Electric Hydrofoil Boarding,/e-foil-dubai/,Child
+Water Sports Dubai,Jet Car,Jet Car Experiences in Dubai: Drive on the Arabian Gulf,/jet-car-dubai/,Child
+Water Sports Dubai,Water Slide,Yacht Water Slide Experiences in Dubai,/yacht-water-slide-dubai/,Child
+Water Sports Dubai,Swimming Pool,Floating Swimming Pool Add-ons for Yacht Charters in Dubai,/floating-swimming-pool-dubai/,Child
+Water Sports Dubai,Fun Water,Fun Water Activities in Dubai for Families and Groups,/fun-water-dubai/,Child
+
+Yacht Rental by Duration,Half-Day Yacht Rental,Half-Day Yacht Rental in Dubai,/half-day-yacht-rental-dubai/,Validate
+Yacht Rental by Duration,Full-Day Yacht Rental,Full-Day Yacht Rental in Dubai,/full-day-yacht-rental-dubai/,Validate
+Yacht Rental by Duration,Overnight Yacht Charter,Overnight Yacht Charter in Dubai,/overnight-yacht-charter-dubai/,Validate service
+Yacht Rental by Duration,Weekly Yacht Charter,Weekly Yacht Charter in Dubai,/weekly-yacht-charter-dubai/,Validate service
+Yacht Rental by Duration,Multi-Day Yacht Charter,Multi-Day Yacht Charter in Dubai,/multi-day-yacht-charter-dubai/,Validate service
+Yacht Rental Duration Abu Dhabi,Half-Day Yacht Charter Abu Dhabi,Half-Day Yacht Charter in Abu Dhabi,/half-day-yacht-charter-abu-dhabi/,Validate
+Yacht Rental Duration Abu Dhabi,Full-Day Yacht Charter Abu Dhabi,Full-Day Yacht Charter in Abu Dhabi,/full-day-yacht-charter-abu-dhabi/,Validate
+Corporate,Dubai Marina Corporate Yacht Charter (hub),"Dubai Marina Yacht Charter for Companies: Boarding Your Group, Step by Step",https://malayachts.ae/dubai-marina-corporate-yacht-charter/,NEW - not in original map,On staging,Omar,https://newstg.malayachts.ae/dubai-marina-corporate-yacht-charter/,,24 Nov 2026,"New slug (not in original map). Staging post 33227, 8 CONFIRM tags, waits on Syed answers + photos. CETA link on live only after the CETA capacity live push."
