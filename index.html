@@ -185,11 +185,102 @@
     }
     .show-all:hover { background: #faf8f5; }
     .empty { color: #888; font-style: italic; font-size: 14px; margin: 0; }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .card-top .title { flex: 1; min-width: 0; }
+    .status-select {
+      flex-shrink: 0;
+      max-width: 118px;
+      font-size: 11px;
+      font: inherit;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid #e3ddd6;
+      background: #faf8f5;
+      color: #4a1c24;
+      cursor: pointer;
+    }
+    .status-select:focus { outline: 2px solid rgba(74,28,36,.25); outline-offset: 1px; }
+    .card.status-done {
+      opacity: 0.78;
+      background: #f8faf6;
+      border-color: #c9e4a5;
+    }
+    .card.status-done .title::after {
+      content: " ✓";
+      color: #5a8f3e;
+      font-weight: 700;
+    }
+    .card.status-blocked {
+      border-color: #c44;
+      box-shadow: inset 0 0 0 1px #c44;
+    }
+    .card.status-in-progress { border-left: 3px solid #4a6fa5; }
+    .dot.Done { background: #5a8f3e; }
+    .dot.In-progress { background: #4a6fa5; }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 22px;
+      max-width: 520px;
+    }
+    .filter-row input[type="search"] { flex: 1 1 200px; margin: 0; }
+    .filter-row select {
+      flex: 0 1 160px;
+      min-width: 130px;
+      border: 1px solid #e3ddd6;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 14px;
+      background: #fff;
+      color: #222;
+      font: inherit;
+    }
+    .status-io {
+      margin-top: 8px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(246,239,233,.2);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .status-io button {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      color: rgba(246,239,233,.92);
+      border: 1px solid rgba(246,239,233,.25);
+      border-radius: 6px;
+      padding: 7px 10px;
+      font-size: 12px;
+      cursor: pointer;
+      font: inherit;
+    }
+    .status-io button:hover { background: rgba(255,255,255,.1); }
+    .status-io input[type="file"] { display: none; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
     @media (max-width: 720px) {
       body { flex-direction: column; }
       aside { width: auto; }
       main { padding: 20px 16px; }
       .stat-row { grid-template-columns: 1fr; max-width: none; }
+      .status-select { max-width: 108px; font-size: 10px; }
     }
   </style>
 </head>
@@ -200,6 +291,12 @@
     <button type="button" class="nav" data-panel="limo">Limousines</button>
     <button type="button" class="nav" data-panel="yacht">Mala Yachts</button>
     <button type="button" class="nav" data-panel="blocked">Blocked on Syed</button>
+    <div class="status-io">
+      <button type="button" id="btn-export-status">Export statuses</button>
+      <button type="button" id="btn-import-status">Import statuses</button>
+      <input type="file" id="import-status-file" accept="application/json,.json" />
+      <button type="button" id="btn-reset-status">Reset statuses</button>
+    </div>
     <div id="aside-progress"></div>
   </aside>
 
@@ -218,6 +315,16 @@
       </section>
       <section class="group">
         <h3>This week</h3>
+        <div class="filter-row" style="max-width:420px;margin-bottom:14px;">
+          <label class="visually-hidden" for="filter-status-overview">Filter by status</label>
+          <select id="filter-status-overview" aria-label="Filter by status">
+            <option value="all">All statuses</option>
+            <option value="Remaining">Remaining</option>
+            <option value="In progress">In progress</option>
+            <option value="Done">Done</option>
+            <option value="Blocked">Blocked</option>
+          </select>
+        </div>
         <div class="grid" id="overview-week1"></div>
       </section>
     </div>
@@ -225,8 +332,15 @@
     <div class="panel" id="limo">
       <h2>Limousines</h2>
       <p class="note">All topical map and developer jobs for limousines.ae, grouped by plan phase.</p>
-      <div class="search-row">
+      <div class="filter-row">
         <input type="search" id="search-limo" placeholder="Search title, ID, URL…" autocomplete="off" />
+        <select id="filter-status-limo" aria-label="Filter by status">
+          <option value="all">All statuses</option>
+          <option value="Remaining">Remaining</option>
+          <option value="In progress">In progress</option>
+          <option value="Done">Done</option>
+          <option value="Blocked">Blocked</option>
+        </select>
       </div>
       <div id="limo-sections"></div>
     </div>
@@ -234,8 +348,15 @@
     <div class="panel" id="yacht">
       <h2>Mala Yachts</h2>
       <p class="note">All topical map and developer jobs for malayachts.ae, grouped by plan phase.</p>
-      <div class="search-row">
+      <div class="filter-row">
         <input type="search" id="search-yacht" placeholder="Search title, ID, URL…" autocomplete="off" />
+        <select id="filter-status-yacht" aria-label="Filter by status">
+          <option value="all">All statuses</option>
+          <option value="Remaining">Remaining</option>
+          <option value="In progress">In progress</option>
+          <option value="Done">Done</option>
+          <option value="Blocked">Blocked</option>
+        </select>
       </div>
       <div id="yacht-sections"></div>
     </div>
@@ -250,13 +371,71 @@
   </main>
 
   <script>
-    const DONE = new Set(["Live", "Draft"]);
     const PR = { P0: 0, P1: 1, P2: 2, P3: 3 };
     const LIMO = "Mala Limousines (limousines.ae)";
     const YACHT = "Mala Yacht Rental (malayachts.ae)";
     const CARD_CAP = 12;
+    const STATUSES = ["Remaining", "In progress", "Done", "Blocked"];
+    const STORAGE_KEY = "mapping-dashboard-45day-status-v1";
     let DATA = null;
     const expanded = new Set();
+    let statusStore = {};
+
+    function loadStatusStore() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        statusStore = raw ? JSON.parse(raw) : {};
+        if (!statusStore || typeof statusStore !== "object") statusStore = {};
+      } catch {
+        statusStore = {};
+      }
+    }
+
+    function saveStatusStore() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(statusStore));
+    }
+
+    function cardStableId(row) {
+      return `${row.site}::${row.rowJobId}`;
+    }
+
+    function dataStatusToUI(st) {
+      const s = (st || "").trim();
+      if (s === "Blocked") return "Blocked";
+      if (s === "Live") return "Done";
+      if (s === "Draft" || s === "Staging") return "In progress";
+      return "Remaining";
+    }
+
+    function getEffectiveStatus(row) {
+      const id = cardStableId(row);
+      const saved = statusStore[id];
+      if (saved && STATUSES.includes(saved)) return saved;
+      return dataStatusToUI(row.status);
+    }
+
+    function statusSlug(st) {
+      return (st || "Remaining").replace(/\s+/g, "-").toLowerCase();
+    }
+
+    function applyCardStatusClasses(cardEl, st) {
+      if (!cardEl) return;
+      STATUSES.forEach((s) => cardEl.classList.remove("status-" + statusSlug(s)));
+      cardEl.classList.add("status-" + statusSlug(st));
+      cardEl.dataset.status = st;
+      const dot = cardEl.querySelector(".meta .dot");
+      if (dot) {
+        dot.className = "dot " + statusClass(st);
+      }
+    }
+
+    function refreshStatsAndProgress() {
+      renderAsideProgress(DATA);
+      renderSiteStats(LIMO, "stats-limo");
+      renderSiteStats(YACHT, "stats-yacht");
+    }
+
+    loadStatusStore();
 
     document.querySelectorAll("aside button.nav").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -267,7 +446,6 @@
       });
     });
 
-    function isDone(status) { return DONE.has(status); }
     function esc(s) {
       if (!s) return "";
       const d = document.createElement("div");
@@ -293,16 +471,26 @@
       return row.liveUrl || row.stagingUrl || row.url || "";
     }
 
+    function statusOptionsHtml(selected) {
+      return STATUSES.map(
+        (s) => `<option value="${esc(s)}"${s === selected ? " selected" : ""}>${esc(s)}</option>`
+      ).join("");
+    }
+
     function itemCard(row) {
-      const st = row.status || "Remaining";
+      const st = getEffectiveStatus(row);
       const meta = [row.priority, row.workType, st].filter(Boolean).join(" · ");
       const href = absUrl(row.site, pickPageUrl(row));
       const link = href
         ? `<a class="btn-link" href="${esc(href)}" target="_blank" rel="noopener">Open page</a>`
         : `<span class="no-link">No live URL yet</span>`;
+      const id = cardStableId(row);
       return `
-        <article class="card">
-          <div class="title" title="${esc(row.title)}">${esc(row.title)}</div>
+        <article class="card status-${esc(statusSlug(st))}" data-card-id="${esc(id)}" data-status="${esc(st)}">
+          <div class="card-top">
+            <div class="title" title="${esc(row.title)}">${esc(row.title)}</div>
+            <select class="status-select" aria-label="Task status">${statusOptionsHtml(st)}</select>
+          </div>
           <div class="meta"><span class="dot ${esc(statusClass(st))}"></span>${esc(meta)}</div>
           ${link}
         </article>`;
@@ -314,8 +502,8 @@
 
     function renderSiteStats(site, hostId) {
       const rows = DATA.rows.filter((r) => r.site === site);
-      const done = rows.filter((r) => isDone(r.status)).length;
-      const blocked = rows.filter((r) => r.status === "Blocked").length;
+      const done = rows.filter((r) => getEffectiveStatus(r) === "Done").length;
+      const blocked = rows.filter((r) => getEffectiveStatus(r) === "Blocked").length;
       const remaining = rows.length - done;
       document.getElementById(hostId).innerHTML = `
         <div class="stat-card"><div class="num">${done}</div><div class="lbl">Done</div></div>
@@ -327,8 +515,10 @@
       const host = document.getElementById("aside-progress");
       host.innerHTML = "";
       data.meta.sites.forEach((site) => {
-        const t = data.summary.bySiteTotal[site] || { done: 0, total: 0 };
-        const total = t.total || 1;
+        const rows = data.rows.filter((r) => r.site === site);
+        const done = rows.filter((r) => getEffectiveStatus(r) === "Done").length;
+        const total = rows.length || 1;
+        const t = { done, total };
         const div = document.createElement("div");
         div.className = "site-mini";
         div.innerHTML = `
@@ -341,10 +531,16 @@
       });
     }
 
+    function statusFilterValue(id) {
+      return (document.getElementById(id)?.value || "all").trim();
+    }
+
     function renderOverviewWeek1() {
-      const cards = DATA.rows
+      const sf = statusFilterValue("filter-status-overview");
+      let cards = DATA.rows
         .filter((r) => r.phase === "Week 1")
         .sort((a, b) => priKey(a.priority) - priKey(b.priority) || a.title.localeCompare(b.title));
+      if (sf !== "all") cards = cards.filter((r) => getEffectiveStatus(r) === sf);
       const host = document.getElementById("overview-week1");
       if (!cards.length) {
         host.innerHTML = `<p class="empty">No Week 1 items.</p>`;
@@ -364,6 +560,8 @@
           .filter((r) => r.site === site && r.phase === phase)
           .sort((a, b) => priKey(a.priority) - priKey(b.priority) || a.title.localeCompare(b.title));
         if (q) rows = rows.filter((r) => rowSearchBlob(r).includes(q));
+        const sf = statusFilterValue(`filter-status-${siteKey}`);
+        if (sf !== "all") rows = rows.filter((r) => getEffectiveStatus(r) === sf);
         const key = sectionKey(siteKey, phase);
         const showAll = expanded.has(key);
         html += `<section class="group"><h3>${esc(phase)}${rows.length ? ` (${rows.length})` : ""}</h3>`;
@@ -447,14 +645,99 @@
       const renderYacht = () => renderSiteSections(YACHT, "yacht-sections", "yacht");
       document.getElementById("search-limo").addEventListener("input", renderLimo);
       document.getElementById("search-yacht").addEventListener("input", renderYacht);
+      document.getElementById("filter-status-limo").addEventListener("change", renderLimo);
+      document.getElementById("filter-status-yacht").addEventListener("change", renderYacht);
+      document.getElementById("filter-status-overview").addEventListener("change", renderOverviewWeek1);
       renderLimo();
       renderYacht();
+    }
+
+    function initStatusControls() {
+      document.addEventListener("change", (e) => {
+        if (!e.target.matches(".status-select")) return;
+        const card = e.target.closest(".card");
+        if (!card || !card.dataset.cardId) return;
+        const st = e.target.value;
+        if (!STATUSES.includes(st)) return;
+        const id = card.dataset.cardId;
+        statusStore[id] = st;
+        saveStatusStore();
+        const row = DATA.rows.find((r) => cardStableId(r) === id);
+        document.querySelectorAll(`.card[data-card-id="${id.replace(/"/g, '\\"')}"]`).forEach((el) => {
+          applyCardStatusClasses(el, st);
+          const selEl = el.querySelector(".status-select");
+          if (selEl && selEl !== e.target) selEl.value = st;
+          const metaEl = el.querySelector(".meta");
+          if (metaEl && row) {
+            const metaText = [row.priority, row.workType, st].filter(Boolean).join(" · ");
+            metaEl.innerHTML = `<span class="dot ${esc(statusClass(st))}"></span>${esc(metaText)}`;
+          }
+          const panel = el.closest(".panel");
+          if (panel) {
+            let sf = "all";
+            if (panel.id === "overview") sf = statusFilterValue("filter-status-overview");
+            if (panel.id === "limo") sf = statusFilterValue("filter-status-limo");
+            if (panel.id === "yacht") sf = statusFilterValue("filter-status-yacht");
+            el.hidden = sf !== "all" && sf !== st;
+          }
+        });
+        refreshStatsAndProgress();
+      });
+
+      document.getElementById("btn-export-status").addEventListener("click", () => {
+        const blob = new Blob([JSON.stringify(statusStore, null, 2)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "task-statuses.json";
+        a.click();
+        URL.revokeObjectURL(a.href);
+      });
+
+      const fileInput = document.getElementById("import-status-file");
+      document.getElementById("btn-import-status").addEventListener("click", () => fileInput.click());
+      fileInput.addEventListener("change", () => {
+        const file = fileInput.files && fileInput.files[0];
+        fileInput.value = "";
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(reader.result);
+            if (!parsed || typeof parsed !== "object") throw new Error("Invalid JSON object");
+            statusStore = {};
+            Object.keys(parsed).forEach((k) => {
+              if (STATUSES.includes(parsed[k])) statusStore[k] = parsed[k];
+            });
+            saveStatusStore();
+            renderHeader(DATA);
+            renderOverviewWeek1();
+            renderSiteSections(LIMO, "limo-sections", "limo");
+            renderSiteSections(YACHT, "yacht-sections", "yacht");
+          } catch (err) {
+            alert("Could not import statuses: invalid JSON file.");
+            console.error(err);
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      document.getElementById("btn-reset-status").addEventListener("click", () => {
+        if (!confirm("Reset all saved task statuses to defaults from data.json?")) return;
+        statusStore = {};
+        saveStatusStore();
+        localStorage.removeItem(STORAGE_KEY);
+        renderHeader(DATA);
+        renderOverviewWeek1();
+        renderSiteSections(LIMO, "limo-sections", "limo");
+        renderSiteSections(YACHT, "yacht-sections", "yacht");
+      });
     }
 
     fetch("data.json")
       .then((r) => r.json())
       .then((data) => {
         DATA = data;
+        initStatusControls();
         renderHeader(data);
         renderOverviewWeek1();
         renderBlocked(data);
