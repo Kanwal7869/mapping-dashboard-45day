@@ -17,7 +17,30 @@ SITE = "Mala Yacht Rental (malayachts.ae)"
 TAB = "Outer Topical Map"
 PLAN_START = date(2026, 12, 2)
 PLAN_END = date(2027, 1, 13)
-DONE_STATUSES = {"Live", "Draft", "Staging"}
+DONE_STATUSES = {"Live", "Draft", "Staging", "Done"}
+
+# Pre-marked complete (excluded from schedule)
+SEO_DONE_ROWS = [
+    {
+        "url": "/what-to-wear-and-bring-new-years-eve-yacht/",
+        "status": "Done",
+        "owner": "SEO team",
+        "notes": "Done by SEO team",
+    },
+]
+
+PINNED_BY_DAY: dict[str, list[str]] = {
+    "2026-12-02": [
+        "/minimum-yacht-rental-duration-dubai/",
+        "/winter-yacht-rental-dubai/",
+        "/what-to-wear-yacht-summer-winter/",
+        "/birthday-yacht-party-moments/",
+    ],
+}
+
+FORCED_DAILY_QUALITY_URL: dict[str, str] = {
+    "2026-12-03": "/yacht-prices-by-type-dubai/",
+}
 
 PHASE_RANGES = [
     ("Week 1", date(2026, 11, 30), date(2026, 12, 6)),
@@ -158,7 +181,7 @@ def pick_daily_quality(available: list[dict]) -> dict | None:
 
 def recompute_summary(data: dict) -> None:
     phases = data["meta"]["phases"]
-    DONE = {"Live", "Draft"}
+    DONE = {"Live", "Draft", "Done"}
 
     def bucket(st: str) -> str:
         return "done" if st in DONE else "remaining"
@@ -205,7 +228,21 @@ def run_schedule() -> dict:
     duplicates: list[dict] = []
     available: list[dict] = []
 
+    seo_urls = {norm_url(x["url"]) for x in SEO_DONE_ROWS}
+    seo_by_url = {norm_url(x["url"]): x for x in SEO_DONE_ROWS}
+
     for r in yacht_outer:
+        url = norm_url(r.get("url") or "")
+        if url in seo_by_url:
+            meta = seo_by_url[url]
+            r["status"] = meta["status"]
+            r["owner"] = meta.get("owner")
+            if meta.get("notes"):
+                r["notes"] = meta["notes"]
+            r["due"] = ""
+            r["phase"] = r.get("phase") or "Week 1"
+            r["qualityNode"] = is_topic_quality_node(r)
+            continue
         if r["status"] in DONE_STATUSES:
             r["qualityNode"] = is_topic_quality_node(r)
             continue
@@ -242,18 +279,50 @@ def run_schedule() -> dict:
     days = schedule_days()
     daily: dict[str, list[dict]] = {}
     pool = list(available)
+    url_to_row = {norm_url(r.get("url") or ""): r for r in pool}
+
+    def take_from_pool(row: dict) -> None:
+        if row in pool:
+            pool.remove(row)
+
+    def row_by_url(path: str) -> dict | None:
+        return url_to_row.get(norm_url(path))
 
     for i, day in enumerate(days):
+        due_str = day.isoformat()
+        if due_str in PINNED_BY_DAY:
+            day_rows: list[dict] = []
+            for path in PINNED_BY_DAY[due_str]:
+                row = row_by_url(path)
+                if row:
+                    take_from_pool(row)
+                    day_rows.append(row)
+            ph = phase_for_due(day)
+            for row in day_rows:
+                row["due"] = due_str
+                row["phase"] = ph
+                row["qualityNode"] = is_topic_quality_node(row)
+            daily[due_str] = day_rows
+            continue
+
         if not pool:
             daily[day.isoformat()] = []
             continue
         # 3 items on odd index days, 4 on even (1 QN + 2–3 others)
         target = 4 if i % 2 == 0 else 3
-        day_rows: list[dict] = []
+        day_rows = []
 
-        q = pick_daily_quality(pool)
+        forced = FORCED_DAILY_QUALITY_URL.get(due_str)
+        q = None
+        if forced:
+            q = row_by_url(forced)
+            if q and q in pool:
+                pool.remove(q)
+        if not q:
+            q = pick_daily_quality(pool)
+            if q:
+                pool.remove(q)
         if q:
-            pool.remove(q)
             day_rows.append(q)
 
         need = target - len(day_rows)
@@ -275,7 +344,6 @@ def run_schedule() -> dict:
             pick = pool.pop(0)
             day_rows.append(pick)
 
-        due_str = day.isoformat()
         ph = phase_for_due(day)
         for row in day_rows:
             row["due"] = due_str

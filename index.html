@@ -478,6 +478,7 @@
     function dataStatusToUI(st) {
       const s = (st || "").trim();
       if (s === "Blocked") return "Blocked";
+      if (s === "Done") return "Done";
       if (s === "Live") return "Done";
       if (s === "Draft" || s === "Staging") return "In progress";
       return "Remaining";
