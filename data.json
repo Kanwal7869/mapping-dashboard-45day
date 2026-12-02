@@ -15,10 +15,10 @@
     "statusRule": "Live or Draft = done or in progress; all other statuses = remaining."
   },
   "summary": {
-    "generatedAt": "2026-11-30",
+    "generatedAt": "2026-12-02",
     "planStart": "2026-11-30",
     "planEnd": "2027-01-13",
-    "dayOf45": 1,
+    "dayOf45": 3,
     "openQuestionsCount": 77,
     "blockedCount": 8,
     "awaitingCount": 3,
@@ -35,11 +35,6 @@
           "remaining": 12,
           "total": 15
         },
-        "Later": {
-          "done": 65,
-          "remaining": 236,
-          "total": 301
-        },
         "Weeks 3-4": {
           "done": 0,
           "remaining": 21,
@@ -49,33 +44,38 @@
           "done": 2,
           "remaining": 44,
           "total": 46
+        },
+        "Later": {
+          "done": 65,
+          "remaining": 236,
+          "total": 301
         }
       },
       "Mala Yacht Rental (malayachts.ae)": {
-        "Later": {
-          "done": 40,
-          "remaining": 332,
-          "total": 372
-        },
         "Week 1": {
           "done": 0,
-          "remaining": 4,
-          "total": 4
-        },
-        "Weeks 3-4": {
-          "done": 0,
-          "remaining": 10,
-          "total": 10
-        },
-        "Weeks 5-6": {
-          "done": 0,
-          "remaining": 123,
-          "total": 123
+          "remaining": 22,
+          "total": 22
         },
         "Week 2": {
           "done": 1,
-          "remaining": 3,
-          "total": 4
+          "remaining": 27,
+          "total": 28
+        },
+        "Weeks 3-4": {
+          "done": 0,
+          "remaining": 58,
+          "total": 58
+        },
+        "Weeks 5-6": {
+          "done": 0,
+          "remaining": 31,
+          "total": 31
+        },
+        "Later": {
+          "done": 40,
+          "remaining": 334,
+          "total": 374
         }
       }
     },
@@ -20713,7 +20713,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-07-18 (sitemap), author unknown (not exposed); near-exact match (existing post to be refreshed, not a new blog)"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-07-18 (sitemap), author unknown (not exposed); near-exact match (existing post to be refreshed, not a new blog)",
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20736,7 +20737,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-09-25 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-09-25 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20747,7 +20749,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 3-4",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -20757,9 +20759,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-02",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20782,7 +20785,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20805,7 +20809,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20828,7 +20833,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20839,7 +20845,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -20849,9 +20855,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-03",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20874,7 +20881,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "25 Nov 2026 11:00 AM (Dubai)",
-      "notes": "LIVE post 32656 (Syed OK 25 Nov 10:54 AM). index,follow, self-canonical, BlogPosting + FAQPage 12, 0 CONFIRM (4 from approved 17 Nov payment terms, 9 neutral wording). GSC Request Indexing done. Staging 33224 synced. Quality Node: deep revision pass due after mapping sheet completes."
+      "notes": "LIVE post 32656 (Syed OK 25 Nov 10:54 AM). index,follow, self-canonical, BlogPosting + FAQPage 12, 0 CONFIRM (4 from approved 17 Nov payment terms, 9 neutral wording). GSC Request Indexing done. Staging 33224 synced. Quality Node: deep revision pass due after mapping sheet completes.",
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20885,7 +20893,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -20895,9 +20903,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-04",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20908,7 +20917,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -20918,9 +20927,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-05",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20931,7 +20941,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -20941,9 +20951,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-07",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20964,9 +20975,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-30",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -20977,7 +20989,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -20987,9 +20999,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-06",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21000,7 +21013,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21010,9 +21023,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-25",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21023,7 +21037,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21033,9 +21047,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-26",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21046,7 +21061,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21056,9 +21071,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-26",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21069,7 +21085,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21079,9 +21095,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-24",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21092,7 +21109,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21102,9 +21119,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-24",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21115,7 +21133,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21125,9 +21143,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-25",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21138,7 +21157,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21148,9 +21167,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-25",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21161,7 +21181,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": "",
       "dependsOn": "",
@@ -21171,9 +21191,10 @@
       "liveUrl": "",
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-22",
       "lastUpdated": "24 Nov 2026 2:50 AM (Dubai)",
-      "notes": "HOLD by Syed 24 Nov 2026 with the superyacht and megayacht pages: homepage keyword conflict, category not well defined in Dubai, megayacht conflicts with the Lotus yacht brands. Do not write."
+      "notes": "HOLD by Syed 24 Nov 2026 with the superyacht and megayacht pages: homepage keyword conflict, category not well defined in Dubai, megayacht conflicts with the Lotus yacht brands. Do not write.",
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21194,9 +21215,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2027-01-02",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21207,7 +21229,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21217,9 +21239,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-22",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21230,7 +21253,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21240,9 +21263,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-27",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21265,7 +21289,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-07-19 (sitemap), author unknown (not exposed); exact match (live title says Dubai guide)"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-07-19 (sitemap), author unknown (not exposed); exact match (live title says Dubai guide)",
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21276,7 +21301,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21286,9 +21311,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-02",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21309,9 +21335,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-31",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21332,9 +21359,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-31",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21355,9 +21383,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-28",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21368,7 +21397,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21378,9 +21407,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-27",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21401,9 +21431,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-31",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21424,9 +21455,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-29",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21447,9 +21479,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-28",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21460,7 +21493,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21470,9 +21503,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-22",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21483,7 +21517,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21493,9 +21527,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-18",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21506,7 +21541,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21516,9 +21551,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-18",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21539,9 +21575,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-30",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21552,7 +21589,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21562,9 +21599,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-21",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21575,7 +21613,7 @@
       "workType": "Section (no URL)",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21585,9 +21623,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-11",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21608,9 +21647,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2027-01-02",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21631,9 +21671,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2027-01-02",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21654,9 +21695,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2027-01-01",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21677,9 +21719,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2027-01-01",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21690,7 +21733,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21700,9 +21743,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-15",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21713,7 +21757,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21723,9 +21767,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-13",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21736,7 +21781,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21746,9 +21791,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-23",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21759,7 +21805,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21769,9 +21815,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-16",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21782,7 +21829,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21792,9 +21839,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-14",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21815,9 +21863,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-30",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21828,7 +21877,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21838,9 +21887,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-21",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21851,7 +21901,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21861,9 +21911,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-02",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21874,7 +21925,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21884,9 +21935,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-13",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21897,7 +21949,7 @@
       "workType": "Section (no URL)",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21907,9 +21959,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-12",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21920,7 +21973,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21930,9 +21983,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-12",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21955,7 +22009,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 7:45 PM (Dubai)",
-      "notes": "Live post 32652 (Syed OK 7:06 PM); curl verified: 200, index,follow, self-canonical, 1 H1, FAQPage 12 + BlogPosting, 4 links, hero. GSC Request Indexing done 7:45 PM (priority crawl queue). Claude suggested 3 inbound links (Small Yacht blog, Gala Dinner, Corporate Events guide), not applied, awaiting Syed OK."
+      "notes": "Live post 32652 (Syed OK 7:06 PM); curl verified: 200, index,follow, self-canonical, 1 H1, FAQPage 12 + BlogPosting, 4 links, hero. GSC Request Indexing done 7:45 PM (priority crawl queue). Claude suggested 3 inbound links (Small Yacht blog, Gala Dinner, Corporate Events guide), not applied, awaiting Syed OK.",
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21966,7 +22021,7 @@
       "workType": "Section (no URL)",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21976,9 +22031,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-12",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -21989,7 +22045,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21999,9 +22055,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-14",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22012,7 +22069,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22022,9 +22079,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-08",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22035,7 +22093,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Later",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22047,7 +22105,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": null,
-      "notes": null
+      "notes": "possible duplicate of How Much Does It Cost to Rent a Yacht for a Week?",
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22058,7 +22117,7 @@
       "workType": "Section (no URL)",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22068,9 +22127,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-12",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22081,7 +22141,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22091,9 +22151,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-17",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22104,7 +22165,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22114,9 +22175,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-27",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22127,7 +22189,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22137,9 +22199,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-15",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": true
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22162,7 +22225,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22185,7 +22249,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-20 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-20 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22208,7 +22273,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-20 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-20 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22231,7 +22297,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22242,7 +22309,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22252,9 +22319,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-02",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22277,7 +22345,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22300,7 +22369,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22323,7 +22393,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22346,7 +22417,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22369,7 +22441,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "23 Nov 2026 (Dubai)",
-      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match"
+      "notes": "Verified 200 on 23 Nov 2026; published date not exposed publicly, modified 2026-11-19 (sitemap), author unknown (not exposed); exact match",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22380,7 +22453,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22390,9 +22463,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-05",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22403,7 +22477,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22413,9 +22487,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-07",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22426,7 +22501,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22436,9 +22511,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-06",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22449,7 +22525,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22459,9 +22535,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-04",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22484,7 +22561,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "26 Nov 2026 6:20 PM (Dubai)",
-      "notes": "LIVE 26 Nov (post 32673, media 32674; staging 33291/33292). 1,611 words, 12 FAQs. Homepage anchor 'boat rental in Dubai'. Curl OK: 200, canonical OK, links correct, 0 banned words. GSC requested 26 Nov."
+      "notes": "LIVE 26 Nov (post 32673, media 32674; staging 33291/33292). 1,611 words, 12 FAQs. Homepage anchor 'boat rental in Dubai'. Curl OK: 200, canonical OK, links correct, 0 banned words. GSC requested 26 Nov.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22495,7 +22573,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22505,9 +22583,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-06",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22530,7 +22609,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "27 Nov 2026 10:26 AM (Dubai)",
-      "notes": "LIVE 27 Nov ~10:22 AM (post 32682; staging post 33300); WhatsApp sent by Sarah 10:24 AM. H1 'Night Yacht Birthday Party Ideas in Dubai'. 1,571 words, 12 FAQs, 4 links. Homepage anchor 'Dubai yacht charters'. NO HERO YET (FLUX 3 quota out): schema image URL /wp-content/uploads/2026/11/night-yacht-birthday-party-ideas.webp returns 404 and must be fixed when the image is uploaded."
+      "notes": "LIVE 27 Nov ~10:22 AM (post 32682; staging post 33300); WhatsApp sent by Sarah 10:24 AM. H1 'Night Yacht Birthday Party Ideas in Dubai'. 1,571 words, 12 FAQs, 4 links. Homepage anchor 'Dubai yacht charters'. NO HERO YET (FLUX 3 quota out): schema image URL /wp-content/uploads/2026/11/night-yacht-birthday-party-ideas.webp returns 404 and must be fixed when the image is uploaded.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22541,7 +22621,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22551,9 +22631,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-04",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22576,7 +22657,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "27 Nov 2026 10:56 AM (Dubai)",
-      "notes": "LIVE 27 Nov ~10:54 AM (post 32684; staging post 33302); Sarah WhatsApp requested 10:56 AM. H1 'Luxury Milestone Birthday Ideas in Dubai'. 1,683 words, 12 FAQs, 4 links. Homepage anchor 'renting a boat in Dubai'. NO HERO YET: schema has no image node (nothing 404s); add the hero later, set IMAGE_URL in build_package.py, re-run and re-paste the schema."
+      "notes": "LIVE 27 Nov ~10:54 AM (post 32684; staging post 33302); Sarah WhatsApp requested 10:56 AM. H1 'Luxury Milestone Birthday Ideas in Dubai'. 1,683 words, 12 FAQs, 4 links. Homepage anchor 'renting a boat in Dubai'. NO HERO YET: schema has no image node (nothing 404s); add the hero later, set IMAGE_URL in build_package.py, re-run and re-paste the schema.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22587,7 +22669,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22597,9 +22679,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-05",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22610,7 +22693,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22620,9 +22703,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-03",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22633,7 +22717,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22643,9 +22727,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-06",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22656,7 +22741,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22666,9 +22751,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-07",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22679,7 +22765,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22689,9 +22775,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-04",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22714,7 +22801,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "26 Nov 2026 6:20 PM (Dubai)",
-      "notes": "LIVE 26 Nov (post 32676, media 32677; staging 33294/33295). 1,537 words, 12 FAQs. Homepage anchor 'yacht hire in Dubai'. Curl OK: 200, canonical OK, links correct, 0 banned words. GSC requested 26 Nov."
+      "notes": "LIVE 26 Nov (post 32676, media 32677; staging 33294/33295). 1,537 words, 12 FAQs. Homepage anchor 'yacht hire in Dubai'. Curl OK: 200, canonical OK, links correct, 0 banned words. GSC requested 26 Nov.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22725,7 +22813,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22735,9 +22823,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-09",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22758,9 +22847,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-28",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22771,7 +22861,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22781,9 +22871,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-10",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22794,7 +22885,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22804,9 +22895,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-08",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22817,7 +22909,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22827,9 +22919,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-10",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22852,7 +22945,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "27 Nov 2026 11:02 AM (Dubai)",
-      "notes": "LIVE 27 Nov ~11:00 AM (post 32686; staging post 33304); Sarah WhatsApp requested 11:01 AM. H1 'How to Plan a Yacht Proposal While Visiting Dubai'. 1,531 words, 12 FAQs, 4 links. Homepage anchor 'hire a boat in Dubai'. NO HERO YET: schema has no image node; add the hero later (set IMAGE_URL, re-run build_package.py, re-paste schema). Balloons left out pending Questions row 47."
+      "notes": "LIVE 27 Nov ~11:00 AM (post 32686; staging post 33304); Sarah WhatsApp requested 11:01 AM. H1 'How to Plan a Yacht Proposal While Visiting Dubai'. 1,531 words, 12 FAQs, 4 links. Homepage anchor 'hire a boat in Dubai'. NO HERO YET: schema has no image node; add the hero later (set IMAGE_URL, re-run build_package.py, re-paste schema). Balloons left out pending Questions row 47.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22863,7 +22957,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22873,9 +22967,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-10",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22886,7 +22981,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22896,9 +22991,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-09",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22909,7 +23005,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22919,9 +23015,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-11",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22932,7 +23029,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22942,9 +23039,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-08",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22967,7 +23065,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "27 Nov 2026 11:02 AM (Dubai)",
-      "notes": "ON STAGING 27 Nov (staging post 33306), legal-line version (package/). LIVE BLOCKED on Questions row 42 (legal line): if Syed says YES, publish this version; if NO, use package-no-legal/ (line removed, FAQ 4 = bridal cabin). Homepage anchor 'private boat charter in Dubai'. No hero yet (schema has no image node)."
+      "notes": "ON STAGING 27 Nov (staging post 33306), legal-line version (package/). LIVE BLOCKED on Questions row 42 (legal line): if Syed says YES, publish this version; if NO, use package-no-legal/ (line removed, FAQ 4 = bridal cabin). Homepage anchor 'private boat charter in Dubai'. No hero yet (schema has no image node).",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -22990,7 +23089,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "26 Nov 2026 11:46 AM (Dubai)",
-      "notes": "LIVE post 32662 (staging 33280), outer-round auto production per Syed 26 Nov. Curl verified: 200, index,follow, self-canonical, 1 H1, BlogPosting + FAQPage 12, 6 links (homepage first 45%, CETA 79%), hero 200. GSC Request Indexing done 26 Nov 12:13 PM (priority crawl queue). CETA Link Map updated (fix K11: 3 near-exact anchors). Decisions in Questions for Syed rows 15-22."
+      "notes": "LIVE post 32662 (staging 33280), outer-round auto production per Syed 26 Nov. Curl verified: 200, index,follow, self-canonical, 1 H1, BlogPosting + FAQPage 12, 6 links (homepage first 45%, CETA 79%), hero 200. GSC Request Indexing done 26 Nov 12:13 PM (priority crawl queue). CETA Link Map updated (fix K11: 3 near-exact anchors). Decisions in Questions for Syed rows 15-22.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23011,9 +23111,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2027-01-01",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23024,7 +23125,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23034,9 +23135,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-09",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23047,7 +23149,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23057,9 +23159,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-10",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23070,7 +23173,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23080,9 +23183,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-11",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23093,7 +23197,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23103,9 +23207,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-19",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23128,7 +23233,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "27 Nov 2026 10:11 AM (Dubai)",
-      "notes": "LIVE 27 Nov (post 32679, media 32680; staging post 33297). 1,521 words, 12 FAQs, 4 links (all 200), indexable. Homepage anchor 'chartering a yacht in Dubai'. Also covers row 127 (first-time tour)."
+      "notes": "LIVE 27 Nov (post 32679, media 32680; staging post 33297). 1,521 words, 12 FAQs, 4 links (all 200), indexable. Homepage anchor 'chartering a yacht in Dubai'. Also covers row 127 (first-time tour).",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23139,7 +23245,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Later",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23151,7 +23257,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": null,
-      "notes": null
+      "notes": "possible duplicate of Private vs Shared Yacht Tours in Dubai: Cost and Value",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23162,7 +23269,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23172,9 +23279,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-24",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23197,7 +23305,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "26 Nov 2026 12:55 PM (Dubai)",
-      "notes": "LIVE 26 Nov. GSC Request Indexing done 26 Nov ~12:50 PM (priority crawl queue). CETA Link Map updated (K12). Homepage anchor changed to 'boat hire in Dubai' (live + staging) 26 Nov 12:52 PM."
+      "notes": "LIVE 26 Nov. GSC Request Indexing done 26 Nov ~12:50 PM (priority crawl queue). CETA Link Map updated (K12). Homepage anchor changed to 'boat hire in Dubai' (live + staging) 26 Nov 12:52 PM.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23208,7 +23317,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23218,9 +23327,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-13",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23241,9 +23351,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-29",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23266,7 +23377,8 @@
       "checks": "",
       "due": "",
       "lastUpdated": "26 Nov 2026 1:25 PM (Dubai)",
-      "notes": "LIVE 26 Nov (post 32670; staging 33289). 1,502 words, 12 FAQs. Links: homepage 'yacht charter in Dubai', /dubai-yachts/ 'private yachts in Dubai', how-to-book, yacht-vs-dhow. Curl OK. GSC Request Indexing done 26 Nov ~1:24 PM (priority crawl queue). CETA Link Map updated (K13; 3 inbound suggestions not applied)."
+      "notes": "LIVE 26 Nov (post 32670; staging 33289). 1,502 words, 12 FAQs. Links: homepage 'yacht charter in Dubai', /dubai-yachts/ 'private yachts in Dubai', how-to-book, yacht-vs-dhow. Curl OK. GSC Request Indexing done 26 Nov ~1:24 PM (priority crawl queue). CETA Link Map updated (K13; 3 inbound suggestions not applied).",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23277,7 +23389,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": "",
       "dependsOn": "",
@@ -23287,9 +23399,10 @@
       "liveUrl": "",
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-16",
       "lastUpdated": "27 Nov 2026 10:11 AM (Dubai)",
-      "notes": "Covered by row 120: https://malayachts.ae/blog/what-to-expect-yacht-tour-dubai/ (live 27 Nov, post 32679). No separate post, to avoid cannibalisation."
+      "notes": "Covered by row 120: https://malayachts.ae/blog/what-to-expect-yacht-tour-dubai/ (live 27 Nov, post 32679). No separate post, to avoid cannibalisation.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23310,9 +23423,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2027-01-03",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23323,7 +23437,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23333,9 +23447,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-22",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23346,7 +23461,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23356,9 +23471,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-20",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23369,7 +23485,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23379,9 +23495,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-15",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23392,7 +23509,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23402,9 +23519,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-17",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23415,7 +23533,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23425,9 +23543,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-20",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23438,7 +23557,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23448,9 +23567,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-14",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23461,7 +23581,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23471,9 +23591,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-20",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23494,9 +23615,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-29",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23507,7 +23629,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23517,9 +23639,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-24",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23530,7 +23653,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23540,9 +23663,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-26",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23553,7 +23677,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23563,9 +23687,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-18",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23576,7 +23701,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 1",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23586,9 +23711,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-03",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23599,7 +23725,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23609,9 +23735,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-18",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23622,7 +23749,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23632,9 +23759,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-08",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23645,7 +23773,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": "",
       "dependsOn": "",
@@ -23655,9 +23783,10 @@
       "liveUrl": "",
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-14",
       "lastUpdated": "26 Nov 2026 11:12 AM (Dubai)",
-      "notes": "HOLD by Syed 26 Nov 2026: conflicts with the existing live Yacht Catering Dubai page https://malayachts.ae/yacht-catering-dubai/ (about 1,544 words, 26 corporate event mentions, heading on catering for corporate events). A separate Corporate Catering blog would compete with it. Do not publish. Merged draft kept in /workspace/seo/blogs/outer-round/corporate-yacht-catering/."
+      "notes": "HOLD by Syed 26 Nov 2026: conflicts with the existing live Yacht Catering Dubai page https://malayachts.ae/yacht-catering-dubai/ (about 1,544 words, 26 corporate event mentions, heading on catering for corporate events). A separate Corporate Catering blog would compete with it. Do not publish. Merged draft kept in /workspace/seo/blogs/outer-round/corporate-yacht-catering/.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23668,7 +23797,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23678,9 +23807,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-16",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23701,9 +23831,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-30",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23714,7 +23845,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23724,9 +23855,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-20",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23737,7 +23869,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23747,9 +23879,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-26",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23760,7 +23893,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": "",
       "dependsOn": "",
@@ -23770,9 +23903,10 @@
       "liveUrl": "",
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-17",
       "lastUpdated": "15 Nov 2026",
-      "notes": "Brief ready: 04-abu-dhabi-yacht-rental-prices-blog-brief.md (Abu-Dhabi-Expansion). Brief recommends https://malayachts.ae/blog/abu-dhabi-yacht-rental-prices/; sheet planned slug is /yacht-rental-cost-abu-dhabi/."
+      "notes": "Brief ready: 04-abu-dhabi-yacht-rental-prices-blog-brief.md (Abu-Dhabi-Expansion). Brief recommends https://malayachts.ae/blog/abu-dhabi-yacht-rental-prices/; sheet planned slug is /yacht-rental-cost-abu-dhabi/.",
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23783,7 +23917,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23793,9 +23927,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-21",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23806,7 +23941,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23816,9 +23951,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-19",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23829,7 +23965,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23839,9 +23975,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-16",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23852,7 +23989,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23862,9 +23999,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-23",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23875,7 +24013,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23885,9 +24023,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-23",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23908,9 +24047,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2027-01-01",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23921,7 +24061,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23931,9 +24071,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-19",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     },
     {
       "site": "Mala Yacht Rental (malayachts.ae)",
@@ -23954,9 +24095,10 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "",
+      "due": "2026-12-28",
       "lastUpdated": null,
-      "notes": null
+      "notes": null,
+      "qualityNode": false
     }
   ]
 }

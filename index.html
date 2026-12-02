@@ -192,6 +192,20 @@
       gap: 8px;
     }
     .card-top .title { flex: 1; min-width: 0; }
+    .qn-badge {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #4a1c24;
+      background: #efe4c8;
+      border: 1px solid #dcc99a;
+      border-radius: 4px;
+      padding: 2px 6px;
+      line-height: 1.2;
+    }
     .status-cycle-wrap {
       flex-shrink: 0;
       display: flex;
@@ -612,10 +626,16 @@
         ? `<a class="btn-link" href="${esc(href)}" target="_blank" rel="noopener">Open page</a>`
         : `<span class="no-link">No live URL yet</span>`;
       const id = cardStableId(row);
+      const qn = row.qualityNode
+        ? `<span class="qn-badge" title="Sheet quality node topic">Quality node</span>`
+        : "";
       return `
         <article class="card status-${esc(statusSlug(st))}" data-card-id="${esc(id)}" data-status="${esc(st)}">
           <div class="card-top">
-            <div class="title" title="${esc(row.title)}">${esc(row.title)}</div>
+            <div>
+              <div class="title" title="${esc(row.title)}">${esc(row.title)}</div>
+              ${qn}
+            </div>
             ${statusButtonHtml(st)}
           </div>
           <div class="meta"><span class="dot ${esc(statusClass(st))}"></span>${esc(meta)}</div>
