@@ -34,6 +34,9 @@ def daily_quality_title(rows: list[dict]) -> str:
 
 def main(commit_hash: str = "", push_ok: str = "pending") -> None:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    def esc_cell(s: str) -> str:
+        return (s or "").replace("|", "\\|")
+
     rows = [
         r
         for r in data["rows"]
@@ -51,8 +54,7 @@ def main(commit_hash: str = "", push_ok: str = "pending") -> None:
         if r["site"] == SITE
         and r["tab"] == TAB
         and r["status"] == "Remaining"
-        and (r.get("notes") or "").startswith("possible duplicate")
-        or "possible duplicate of" in (r.get("notes") or "")
+        and "possible duplicate of" in (r.get("notes") or "")
     ]
 
     days = schedule_days()
@@ -93,7 +95,7 @@ def main(commit_hash: str = "", push_ok: str = "pending") -> None:
         from reschedule_mala_outer import phase_for_due
 
         lines.append(
-            f"| {due} | {phase_for_due(day)} | {q['title']} | {'; '.join(others)} |"
+            f"| {due} | {phase_for_due(day)} | {esc_cell(q['title'])} | {esc_cell('; '.join(others))} |"
         )
     lines.append("")
 

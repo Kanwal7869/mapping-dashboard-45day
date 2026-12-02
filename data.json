@@ -69,13 +69,13 @@
         },
         "Weeks 5-6": {
           "done": 0,
-          "remaining": 31,
-          "total": 31
+          "remaining": 27,
+          "total": 27
         },
         "Later": {
           "done": 40,
-          "remaining": 334,
-          "total": 374
+          "remaining": 338,
+          "total": 378
         }
       }
     },
@@ -20975,7 +20975,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-30",
+      "due": "2026-12-29",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21023,7 +21023,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-25",
+      "due": "2026-12-24",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21047,7 +21047,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-26",
+      "due": "2026-12-25",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21071,7 +21071,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-26",
+      "due": "2026-12-24",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21095,7 +21095,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-24",
+      "due": "2026-12-23",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21119,7 +21119,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-24",
+      "due": "2026-12-23",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21143,7 +21143,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-25",
+      "due": "2026-12-24",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21167,7 +21167,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-25",
+      "due": "2026-12-24",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21191,7 +21191,7 @@
       "liveUrl": "",
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-22",
+      "due": "2026-12-20",
       "lastUpdated": "24 Nov 2026 2:50 AM (Dubai)",
       "notes": "HOLD by Syed 24 Nov 2026 with the superyacht and megayacht pages: homepage keyword conflict, category not well defined in Dubai, megayacht conflicts with the Lotus yacht brands. Do not write.",
       "qualityNode": true
@@ -21215,7 +21215,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2027-01-02",
+      "due": "2027-01-01",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21239,7 +21239,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-22",
+      "due": "2026-12-21",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21263,7 +21263,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-27",
+      "due": "2026-12-26",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21335,7 +21335,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-31",
+      "due": "2026-12-30",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21359,7 +21359,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-31",
+      "due": "2026-12-30",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21373,7 +21373,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21383,7 +21383,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-28",
+      "due": "2026-12-27",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21407,7 +21407,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-27",
+      "due": "2026-12-26",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21431,7 +21431,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-31",
+      "due": "2026-12-30",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21455,7 +21455,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-29",
+      "due": "2026-12-28",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21469,7 +21469,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21479,7 +21479,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-28",
+      "due": "2026-12-27",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21503,7 +21503,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-22",
+      "due": "2026-12-21",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21527,7 +21527,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-18",
+      "due": "2026-12-17",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21551,7 +21551,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-18",
+      "due": "2026-12-17",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21575,7 +21575,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-30",
+      "due": "2026-12-29",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21599,7 +21599,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-21",
+      "due": "2026-12-20",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21613,7 +21613,7 @@
       "workType": "Section (no URL)",
       "cluster": "",
       "priority": "",
-      "phase": "Week 2",
+      "phase": "Later",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21623,7 +21623,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-11",
+      "due": "",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -21647,7 +21647,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2027-01-02",
+      "due": "2027-01-01",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21671,7 +21671,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2027-01-02",
+      "due": "2027-01-01",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21695,7 +21695,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2027-01-01",
+      "due": "2026-12-31",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21719,7 +21719,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2027-01-01",
+      "due": "2026-12-31",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21743,7 +21743,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-15",
+      "due": "2026-12-14",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21767,7 +21767,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-13",
+      "due": "2026-12-12",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21791,7 +21791,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-23",
+      "due": "2026-12-22",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21815,7 +21815,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-16",
+      "due": "2026-12-15",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21829,7 +21829,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 3-4",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21839,7 +21839,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-14",
+      "due": "2026-12-12",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21863,7 +21863,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-30",
+      "due": "2026-12-29",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21887,7 +21887,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-21",
+      "due": "2026-12-20",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21935,7 +21935,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-13",
+      "due": "2026-12-12",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -21949,7 +21949,7 @@
       "workType": "Section (no URL)",
       "cluster": "",
       "priority": "",
-      "phase": "Week 2",
+      "phase": "Later",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -21959,7 +21959,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-12",
+      "due": "",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -21983,7 +21983,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-12",
+      "due": "2026-12-11",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -22021,7 +22021,7 @@
       "workType": "Section (no URL)",
       "cluster": "",
       "priority": "",
-      "phase": "Week 2",
+      "phase": "Later",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22031,7 +22031,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-12",
+      "due": "",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -22045,7 +22045,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 3-4",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22055,7 +22055,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-14",
+      "due": "2026-12-13",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -22117,7 +22117,7 @@
       "workType": "Section (no URL)",
       "cluster": "",
       "priority": "",
-      "phase": "Week 2",
+      "phase": "Later",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22127,7 +22127,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-12",
+      "due": "",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -22151,7 +22151,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-17",
+      "due": "2026-12-16",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -22175,7 +22175,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-27",
+      "due": "2026-12-26",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -22199,7 +22199,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-15",
+      "due": "2026-12-14",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": true
@@ -22837,7 +22837,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -22847,7 +22847,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-28",
+      "due": "2026-12-26",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23111,7 +23111,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2027-01-01",
+      "due": "2026-12-30",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23207,7 +23207,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-19",
+      "due": "2026-12-18",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23279,7 +23279,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-24",
+      "due": "2026-12-22",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23327,7 +23327,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-13",
+      "due": "2026-12-12",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23351,7 +23351,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-29",
+      "due": "2026-12-28",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23399,7 +23399,7 @@
       "liveUrl": "",
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-16",
+      "due": "2026-12-15",
       "lastUpdated": "27 Nov 2026 10:11 AM (Dubai)",
       "notes": "Covered by row 120: https://malayachts.ae/blog/what-to-expect-yacht-tour-dubai/ (live 27 Nov, post 32679). No separate post, to avoid cannibalisation.",
       "qualityNode": false
@@ -23423,7 +23423,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2027-01-03",
+      "due": "2027-01-01",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23447,7 +23447,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-22",
+      "due": "2026-12-21",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23471,7 +23471,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-20",
+      "due": "2026-12-19",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23495,7 +23495,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-15",
+      "due": "2026-12-14",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23519,7 +23519,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-17",
+      "due": "2026-12-16",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23543,7 +23543,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-20",
+      "due": "2026-12-19",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23557,7 +23557,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 3-4",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -23567,7 +23567,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-14",
+      "due": "2026-12-13",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23591,7 +23591,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-20",
+      "due": "2026-12-19",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23615,7 +23615,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-29",
+      "due": "2026-12-28",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23639,7 +23639,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-24",
+      "due": "2026-12-23",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23663,7 +23663,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-26",
+      "due": "2026-12-25",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23687,7 +23687,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-18",
+      "due": "2026-12-16",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23735,7 +23735,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-18",
+      "due": "2026-12-17",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23773,7 +23773,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 3-4",
+      "phase": "Week 2",
       "status": "Remaining",
       "owner": "",
       "dependsOn": "",
@@ -23783,7 +23783,7 @@
       "liveUrl": "",
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-14",
+      "due": "2026-12-13",
       "lastUpdated": "26 Nov 2026 11:12 AM (Dubai)",
       "notes": "HOLD by Syed 26 Nov 2026: conflicts with the existing live Yacht Catering Dubai page https://malayachts.ae/yacht-catering-dubai/ (about 1,544 words, 26 corporate event mentions, heading on catering for corporate events). A separate Corporate Catering blog would compete with it. Do not publish. Merged draft kept in /workspace/seo/blogs/outer-round/corporate-yacht-catering/.",
       "qualityNode": false
@@ -23807,7 +23807,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-16",
+      "due": "2026-12-14",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23831,7 +23831,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-30",
+      "due": "2026-12-28",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23855,7 +23855,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-20",
+      "due": "2026-12-18",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23879,7 +23879,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-26",
+      "due": "2026-12-25",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23903,7 +23903,7 @@
       "liveUrl": "",
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-17",
+      "due": "2026-12-16",
       "lastUpdated": "15 Nov 2026",
       "notes": "Brief ready: 04-abu-dhabi-yacht-rental-prices-blog-brief.md (Abu-Dhabi-Expansion). Brief recommends https://malayachts.ae/blog/abu-dhabi-yacht-rental-prices/; sheet planned slug is /yacht-rental-cost-abu-dhabi/.",
       "qualityNode": false
@@ -23927,7 +23927,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-21",
+      "due": "2026-12-20",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23951,7 +23951,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-19",
+      "due": "2026-12-18",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23975,7 +23975,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-16",
+      "due": "2026-12-15",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -23999,7 +23999,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-23",
+      "due": "2026-12-22",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -24023,7 +24023,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-23",
+      "due": "2026-12-22",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -24047,7 +24047,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2027-01-01",
+      "due": "2026-12-31",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -24071,7 +24071,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-19",
+      "due": "2026-12-18",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false
@@ -24085,7 +24085,7 @@
       "workType": "Content",
       "cluster": "",
       "priority": "",
-      "phase": "Weeks 5-6",
+      "phase": "Weeks 3-4",
       "status": "Remaining",
       "owner": null,
       "dependsOn": "",
@@ -24095,7 +24095,7 @@
       "liveUrl": null,
       "liveApproval": "",
       "checks": "",
-      "due": "2026-12-28",
+      "due": "2026-12-27",
       "lastUpdated": null,
       "notes": null,
       "qualityNode": false

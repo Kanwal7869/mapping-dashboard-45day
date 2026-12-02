@@ -212,6 +212,12 @@ def run_schedule() -> dict:
         if r["status"] != "Remaining":
             r["qualityNode"] = is_topic_quality_node(r)
             continue
+        title = (r.get("title") or "").strip()
+        if not title or title == "(row)" or (r.get("rowJobId") or "").strip() == "(row)":
+            r["qualityNode"] = False
+            r["due"] = ""
+            r["phase"] = "Later"
+            continue
         url = norm_url(r.get("url") or "")
         dup_title = None
         for dup_url, existing_title in EXPLICIT_DUPLICATES:
